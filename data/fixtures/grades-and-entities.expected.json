@@ -1,0 +1,94 @@
+{
+  "chapter": {
+    "id": "test",
+    "name": "Test",
+    "slug": "test",
+    "sourceUrl": "http://homeoint.org/books/kentrep/kenttest.htm",
+    "rubricCount": 3
+  },
+  "pages": [
+    1
+  ],
+  "rubrics": [
+    {
+      "id": "test-1-01",
+      "chapterId": "test",
+      "depth": 0,
+      "path": [
+        "TEST",
+        "ANXIETY"
+      ],
+      "text": "ANXIETY",
+      "page": 1,
+      "sourceUrl": "http://homeoint.org/books/kentrep/kent0001.htm#P1",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Acon.",
+          "grade": 1
+        },
+        {
+          "abbr": "Bell.",
+          "grade": 2
+        },
+        {
+          "abbr": "Calc.",
+          "grade": 3
+        },
+        {
+          "abbr": "Nat-m.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "test-1-02",
+      "chapterId": "test",
+      "depth": 1,
+      "path": [
+        "TEST",
+        "ANXIETY",
+        "night air"
+      ],
+      "text": "night air",
+      "page": 1,
+      "sourceUrl": "http://homeoint.org/books/kentrep/kent0001.htm#P1",
+      "parentId": "test-1-01",
+      "remedies": [
+        {
+          "abbr": "Acon.",
+          "grade": 2
+        },
+        {
+          "abbr": "Puls.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "test-1-03",
+      "chapterId": "test",
+      "depth": 1,
+      "path": [
+        "TEST",
+        "ANXIETY",
+        "otorrhœa & pain (See Ear)"
+      ],
+      "text": "otorrhœa & pain (See Ear)",
+      "page": 1,
+      "sourceUrl": "http://homeoint.org/books/kentrep/kent0001.htm#P1",
+      "parentId": "test-1-01",
+      "remedies": [
+        {
+          "abbr": "Merc.",
+          "grade": 3
+        },
+        {
+          "abbr": "Ars.",
+          "grade": 1
+        }
+      ]
+    }
+  ],
+  "report": []
+}
