@@ -39,19 +39,40 @@ Append new entries at the end of the relevant section.
 - `public/index.html` is a no-JS, no-CSS, Bangla-first placeholder (`lang="bn"`, Bangla heading + short English line).
 - No visual design is invented here. The design checkpoint (2–3 directions in `docs/DESIGN.md`, user picks one) happens in Phase 3 before any UI shell is built.
 
+### D-006 — Phase 1 crawler and raw cache layout (Phase 1, 2026-12-28) — Decided
+
+- Raw HTML cache mirrors the source URL path under `data/raw/` (for example `data/raw/books/kentrep/index.htm`, `data/raw/books/kentrep1/kent0320.htm`, `data/raw/robots.txt`), so paths are predictable, collision-free and safe to check into local storage only. `data/raw/` stays git-ignored.
+- Crawler is cache-first (a cached file is never re-requested), sequential, honours `robots.txt` (longest matching rule), waits `DEFAULT_DELAY_MS = 2000` ms between requests, backs off on 429/5xx/network errors (honouring `Retry-After` when present) and is idempotent. A pilot run of `node scripts/crawl.js --chapters hearing,vertigo` fetched 8 files (208,874 bytes) in ~16.7 s with 0 cache hits; an immediate re-run would fetch 0 because all are cached.
+- Pilot chapters: Hearing (pp. 321–323, page file `books/kentrep1/kent0320.htm`) and Vertigo (pp. 96–106, page files `books/kentrep/kent0095.htm`, `kent0100.htm`, `kent0105.htm`). Page files overlap at page boundaries (p. 100 and p. 105 are each present in two files); the parser keeps the first copy in TOC/file order and records one `duplicate_page` report item per repeated page instead of emitting duplicate rubrics. All 3/11 expected pages for Hearing/Vertigo were found; missing pages are reported as `missing_page`.
+- User-Agent is currently the placeholder `KentRepertoryBot/0.1 (+https://github.com/HasnainReza2010/kent-repertory; phase-1-pilot)` documented here until O-002 provides the contact to use.
+
+### D-007 — Processed data schema, IDs, paths and malformed nesting (Phase 1, 2026-12-28) — Decided
+
+- `scripts/parse.js` reads only the raw cache (never the network) and writes one `<chapter-id>.json` per chapter (`{ chapter, rubrics }`), plus `parse-report.json` and `manifest.json`.
+- Chapter object: `{ id, name, slug, sourceUrl, rubricCount }` (`id === slug`, derived from the index name; `sourceUrl` is the chapter TOC URL). Rubric object: `{ id, chapterId, depth, path, text, page, sourceUrl, parentId, remedies }`, where `remedies` is a list of `{ abbr, grade }` (grade integer 1/2/3 only) and `sourceUrl` ends with `#P<page>`.
+- Rubric IDs are deterministic: `<chapter-id>-<page>-<seqOnPage>` with `seqOnPage` padded to two digits (for example `hearing-321-01`), in source order after page sorting.
+- `path` starts with the chapter name uppercased (`HEARING`, `VERTIGO`), followed by each ancestor label and the rubric's own label, so `path.length === depth + 2`; `text` is the last path segment. Only whitespace is trimmed/collapsed; remedy casing/punctuation is preserved.
+- `depth` is the `<dir>` nesting relative to the page-marker block. The source sometimes has malformed extra `<dir>` nesting (for example Vertigo p. 100 `amel.` under `HOUSE, in`; p. 102 `aloud`, `too long`, `walking amel.` under `READING, while`). When a block's source nesting skips a level, depth is clamped to parent + 1 and a `depth_clamped` report item records the page, position, snippet and original depth; no rubric is dropped. Stack state continues across page boundaries, so children that continue at the top of the next page still attach to the preceding page's parent (for example `HEAT, during the` children under Vertigo `HEAT, from`).
+- Rubrics with no remedies are retained with `remedies: []` when the source has a cross-reference (for example `mechanical injuries (See Concussion)`), and non-empty remedy text that cannot be parsed is reported rather than coerced.
+
+### D-008 — Manifest determinism (deviation from "generation date") (Phase 1, 2026-12-28) — Decided
+
+- The data-ingestion pipeline description mentions a generation date in `manifest.json`, but deterministic, byte-identical re-runs are required for diff-friendly ingestion and tests. `manifest.json` therefore omits wall-clock `generatedAt` and contains `parserVersion`, `indexUrl`, `indexChapterCount`, `scope` (`partial`/`full`), `chapters`, `totals` (chapters/rubrics/remedies/gradeHistogram) and `parseReport` metadata. Re-running `scripts/parse.js` on the same cache produces byte-identical chapter JSON, manifest and parse report.
+- `parse-report.json` contains `parserVersion`, `itemCount` and `items` with `{ chapter, file, page, position, kind, snippet, detail }`; items are deterministically sorted by page, position, kind and snippet.
+
 ## Open questions (need user input)
 
 ### O-001 — Should `data/processed/` be committed? (needed before Phase 1 ends)
 
-Decide after the pilot crawl when total size is known (GitHub per-file and repo-size limits vs cloneability). Default plan: measure first, then ask.
+Pilot size measured (2 chapters, 575 rubrics, 5,044 remedies): `hearing.json` 112,322 bytes + `vertigo.json` 449,966 bytes + `parse-report.json` 1,919 bytes + `manifest.json` 756 bytes = **~565 KB**, about **0.98 KB per rubric** with pretty-printed JSON. A rough linear extrapolation to the PRD's ~91,999 rubrics is **~80–90 MB** of processed JSON (actual size will depend on the full chapter distribution and is not yet known). Options to decide: (a) commit `data/processed/` after the full crawl (still under GitHub's 100 MB per-file limit, but large for clone/push), (b) keep `data/processed/` git-ignored and regenerate from a full crawl locally/build, or (c) commit a compact/processed format instead. Currently the pilot output is left untracked and nothing in `data/processed/` is committed.
 
 ### O-002 — Crawler contact for the User-Agent (needed in Phase 1)
 
-The data-ingestion skill requires a descriptive User-Agent (project name + contact) documented in `docs/`. What contact (email or URL) may the crawler use?
+The data-ingestion skill requires a descriptive User-Agent (project name + contact) documented in `docs/`. The current placeholder is `KentRepertoryBot/0.1 (+https://github.com/HasnainReza2010/kent-repertory; phase-1-pilot)` (see D-006). What contact (email or URL) may the crawler use before the full crawl?
 
-### O-003 — Grade encoding (resolved only by the Phase 1 pilot)
+### O-003 — Grade encoding (pilot complete; awaiting approval)
 
-Unknown until the pilot. It will be documented with examples in `docs/GRADE_ENCODING.md` and approved by the user before any full crawl.
+Pilot findings are documented with examples in `docs/GRADE_ENCODING.md`: grade 1 = plain, grade 2 = italic + blue `#0000ff`, grade 3 = bold + red `#ff0000`; 5,044 pilot remedy tokens, 0 remedy-style anomalies across Hearing and Vertigo. **Please approve this document before the full crawl starts.**
 
 ### O-004 — Vercel project link and production deploy evidence (Phase 0 done-when)
 
@@ -60,3 +81,4 @@ Unknown until the pilot. It will be documented with examples in `docs/GRADE_ENCO
 - `vercel.json` validates against the official schema (`https://openapi.vercel.sh/vercel.json`: `outputDirectory` and `headers` are valid top-level keys).
 - `https://kent-repertory.vercel.app/` and `/api/health` currently return Vercel `404 NOT_FOUND` because the new commits are not pushed/deployed yet.
 - Needs the user: push `main` (e.g. `git push origin main` with their GitHub credentials) and confirm the Vercel project is linked to `HasnainReza2010/kent-repertory` with no build command. Then open `https://kent-repertory.vercel.app/` (placeholder page) and `https://kent-repertory.vercel.app/api/health` (expects `{"status":"ok","service":"kent-repertory"}`).
+- Still open at the end of the Phase 1 pilot: no GitHub credentials are available here, so all Phase 1 commits remain local on `main`.
