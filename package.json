@@ -1,0 +1,15 @@
+{
+  "name": "kent-repertory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bilingual (Bangla/English) homeopathic repertorization web app built on Kent's Repertory.",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

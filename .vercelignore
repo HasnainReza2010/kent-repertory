@@ -1,0 +1,17 @@
+# Keep the deployment bundle small: only public/, api/, lib/ and processed data
+# (plus package.json / vercel.json) are needed by Vercel.
+.git
+.gitignore
+.opencode
+kent-repertory-agent-setup
+docs
+scripts
+test
+data/raw
+data/fixtures
+data/dictionary
+node_modules
+.env
+.env.*
+README.md
+AGENTS.md

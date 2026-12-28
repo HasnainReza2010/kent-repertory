@@ -1,0 +1,16 @@
+# Raw crawled HTML cache (large, never committed; always re-downloadable)
+data/raw/
+
+# Environment and secrets (no secrets are needed in the MVP)
+.env
+.env.*
+!.env.example
+
+# Dependencies (zero-dependency project; guard anyway)
+node_modules/
+
+# Logs and OS/editor clutter
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
