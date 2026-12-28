@@ -47,19 +47,22 @@ test('parseChapterToc resolves relative page links, keeps entries and dedupes pa
   const html = `<html><head><title>Kent repertory : VERTIGO</title></head><body>
   <p>Vertigo (<a href="kent0095.htm#P96">p. 96</a>)<br>
   Vertigo (<a href="kent0095.htm#P100">p. 100</a>)<br>
-  Vertigo (<a href="../kentrep1/kent0100.htm#P101">p. 101</a>)</p>
+  Vertigo (<a href="../kentrep1/kent0100.htm#P101">p. 101</a>)<br>
+  Boundary heading (<a href="../kentrep1/kent0090.htm#BOUNDARY">p. 90</a>)</p>
   <p><a href="index.htm">KENT</a></p></body></html>`;
   const toc = parseChapterToc(html, 'http://homeoint.org/books/kentrep/kentvert.htm');
   assert.equal(toc.title, 'Kent repertory : VERTIGO');
-  assert.equal(toc.entries.length, 3);
+  assert.equal(toc.entries.length, 4);
   assert.deepEqual(toc.entries[2], {
     href: '../kentrep1/kent0100.htm#P101',
     url: 'http://homeoint.org/books/kentrep1/kent0100.htm#P101',
     anchor: 'P101',
   });
+  assert.equal(toc.entries[3].anchor, 'BOUNDARY');
   assert.deepEqual(toc.pageFiles, [
     'http://homeoint.org/books/kentrep/kent0095.htm',
     'http://homeoint.org/books/kentrep1/kent0100.htm',
+    'http://homeoint.org/books/kentrep1/kent0090.htm',
   ]);
 });
 
@@ -286,6 +289,71 @@ test('spot-check list of 50 manually verified pilot rubrics matches parsed outpu
     assert.deepEqual(rubric.remedies.slice(0, 4), item.firstRemedies);
     assert.deepEqual(rubric.remedies.slice(-2), item.lastRemedies);
   }
+});
+
+test('multiple colons: separator is the last colon outside parentheses', () => {
+  const html = `<html><body><dir><dir>
+  <p><a href="kenttest.htm">TEST</a> <a NAME="P1">p. 1</a></p>
+  <p>TEST</p><p>----------</p>
+  <p>HEADACHE</b> : <i><font COLOR="#0000ff">Acon.</p>
+  <p>afternoon, increasing until midnight: every third attack alternately more or less violent : <i><font COLOR="#0000ff">Lob.</p>
+  <p>slow (See <a HREF="kent0655.htm#feeblestream">Feeble</a>: <a HREF="kent0660.htm#thinstream">Thin Stream</a>, <a HREF="kent0660.htm#urinationretarded">Retarded</a>)</p>
+  </dir></dir></body></html>`;
+  const chapter = {
+    id: 'test',
+    name: 'Test',
+    slug: 'test',
+    href: 'kenttest.htm',
+    tocUrl: 'http://homeoint.org/books/kentrep/kenttest.htm',
+    firstPage: 1,
+    lastPage: 1,
+  };
+  const result = parseChapterPages({
+    chapter,
+    pageDocs: [{ url: 'http://homeoint.org/books/kentrep/kent0001.htm', html }],
+  });
+  assert.deepEqual(
+    result.rubrics.map((r) => [r.text, r.remedies]),
+    [
+      ['HEADACHE', [{ abbr: 'Acon.', grade: 2 }]],
+      [
+        'afternoon, increasing until midnight: every third attack alternately more or less violent',
+        [{ abbr: 'Lob.', grade: 2 }],
+      ],
+      ['slow (See Feeble: Thin Stream, Retarded)', []],
+    ],
+  );
+  assert.deepEqual(result.report, []);
+});
+
+test('pages owned by another chapter are not reported as missing', () => {
+  const page1 = `<html><body><dir><dir>
+  <p><a href="kenttest.htm">TEST</a> <a NAME="P1">p. 1</a></p>
+  <p>TEST</p><p>----------</p><p>ONE : Acon.</p>
+  </dir></dir></body></html>`;
+  const page2 = `<html><body><dir><dir>
+  <p><a href="kentother.htm">OTHER</a> <a NAME="P2">p. 2</a></p>
+  <p>OTHER</p><p>----------</p><p>TWO : Bell.</p>
+  </dir></dir></body></html>`;
+  const chapter = {
+    id: 'test',
+    name: 'Test',
+    slug: 'test',
+    href: 'kenttest.htm',
+    tocUrl: 'http://homeoint.org/books/kentrep/kenttest.htm',
+    firstPage: 1,
+    lastPage: 2,
+  };
+  const result = parseChapterPages({
+    chapter,
+    pageDocs: [
+      { url: 'http://homeoint.org/books/kentrep/kent0001.htm', html: page1 },
+      { url: 'http://homeoint.org/books/kentrep/kent0002.htm', html: page2 },
+    ],
+  });
+  assert.deepEqual(result.pages, [1]);
+  assert.equal(result.rubrics.length, 1);
+  assert.deepEqual(result.report, []);
 });
 
 test('malformed extra dir nesting keeps siblings at the same clamped depth', () => {
