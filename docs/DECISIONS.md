@@ -72,6 +72,36 @@ Append new entries at the end of the relevant section.
 - The PRD's ~91,999 rubric estimate is approximate; the actual homeoint HTML source contains **65,607** rubric paragraphs (-28.7%). This was verified rather than "corrected": all 38/38 index chapters parsed; all 1,423 unique page anchors (p. 1–1423) and all 285 page files accounted for; 0 `missing_page` items; every content paragraph after each page separator became a rubric or report item (no silent drops); 281 overlapping duplicate page copies were skipped consistently; the 50-rubric manual spot-check still passes; all 1,707 page markers resolve to a chapter.
 - The validator therefore reports a large deviation from the PRD estimate as a prominent **warning** for review instead of failing validation; structural, hierarchy, grade, source-link, manifest and report checks remain hard failures (see `lib/validate.js`). Data is never padded, merged or invented to reach the PRD number.
 
+### D-011 — Phase 2 normalisation, Bangla→English dictionary and query translation (Phase 2, 2026-12-28) — Decided
+
+- `lib/normalize.js` is pure and used for matching only; displayed source text is never normalised. It applies Unicode NFC, strips ZWJ/ZWNJ, canonicalises decomposed Bangla nukta forms (ড/ঢ/য + ় → ড়/ঢ়/য়), lowercases Latin, expands `œ→oe` and `æ→ae`, collapses whitespace, and for search keys strips punctuation while keeping inner hyphens/apostrophes (needed for source forms such as `small-pox` and `whooping-cough`).
+- `lib/translate.js` is rule-based, with no network or LLM calls. It matches the longest Bangla phrase first, keeps Latin/digit tokens as English terms, ignores filler stopwords, strips a documented Bangla suffix (`গুলো`, `গুলি`, `দের`, `ের`, `তে`, `টা`, `টি`, `র`, `য়`, `ে`) once when an exact form is absent, merges `englishTerms`/`concepts`, and reports unknown Bangla tokens in `unmatched`.
+- `data/dictionary/bn-en.json` contains **238 entries, 435 Bangla phrases and 320 unique English terms**. Every `en` term and every `chapter` hint is validated by `scripts/build-index.js` against the processed corpus/manifest; all 320 terms matched and all chapter hints are valid manifest chapter ids.
+
+### D-012 — Search scoring and API contract (Phase 2, 2026-12-28) — Decided
+
+- `lib/search.js` is deterministic and pure. Per translated concept: own rubric text match = 1.0; ancestor path/chapter match = 0.6; if the dictionary concept has a chapter hint equal to the rubric's chapter, a path-only match receives +0.4 (capped at 1.0). Match percentage = `round(100 * sum(concept weights) / concept count)`. Rubrics matching at least one concept are returned (partial matches score lower). Tie-breaks are deterministic: weighted score desc, matched concepts desc, chapter hints desc, exact own-text matches desc, depth asc, id asc (code-point comparison, not locale).
+- Search handles English plural folding (`ies→y`, `es`, trailing `s`) and preserves source `path`, `text`, `page`, `sourceUrl`, `depth`, `parentId` and grade-tagged `remedies` in every result.
+- API handlers are plain `(req, res)` files:
+  - `GET|HEAD /api/search?q=...&chapter=...&limit=...` — `q` required and trimmed (missing → 400 `missing_query`; >200 chars → 400 `query_too_long`); `chapter` optional, `all` or empty = all chapters, otherwise must be a manifest chapter id (else 400 `invalid_chapter`); `limit` defaults to 20 and must be an integer 1–100 (else 400 `invalid_limit`). Response: `{ query, chapter, limit, translated: { original, tokens, englishTerms, concepts, unmatched }, total, results }`.
+  - `GET|HEAD /api/chapters` — `{ chapters, totals, parserVersion }`.
+  - `GET|HEAD /api/rubric/:id` — `{ chapter, rubric }`; malformed id → 400 `invalid_id`, valid-but-missing → 404 `not_found`.
+  - Wrong method → 405 with `Allow: GET, HEAD` and JSON `{ error: 'method_not_allowed' }`; unexpected failures → 500 `{ error: 'internal_error' }` without leaking details. All API responses use JSON and `Cache-Control: no-store`.
+- `server.js` maps `/api/rubric/<id>` to `api/rubric/[id].js` and sets `req.query.id` like Vercel; ids remain restricted to `^[a-z0-9-]+$` so encoded traversal and extra segments return JSON 404. Unknown API routes still return JSON 404.
+
+### D-013 — Search index format and determinism (Phase 2, 2026-12-28) — Decided
+
+- `scripts/build-index.js` (`npm run build:index`) reads `data/processed/` and the dictionary and writes `data/index/search-index.json` (version 1). It refuses to write if any dictionary English term or chapter hint is missing from the corpus/manifest.
+- Entry fields: `id`, `chapterId`, `depth`, `path`, `text`, `page`, `sourceUrl`, `parentId`, `remedies`, `searchText`, `searchPath`. `remedies` is stored as a flat `[abbr, grade, abbr, grade, ...]` array for size/parse speed and expanded to `{ abbr, grade }` objects by `lib/search.js` only for returned results.
+- Re-running the builder twice produced byte-identical output (SHA-256 `e608d362…` → same bytes; file size 28,238,812 bytes). `store.js` lazily loads and caches the dictionary, index, manifest and per-chapter files; `lib/` stays pure.
+
+### D-014 — Phase 2 data size, cold-start measurements and Vercel bundling (Phase 2, 2026-12-28) — Decided
+
+- Data sizes on disk: processed data **57,543,414 bytes (~55 MiB)**; search index **28,238,812 bytes (~26.9 MiB)** for 65,607 entries; dictionary **40,781 bytes**. Raw HTML remains git-ignored and excluded from Vercel.
+- Measured on the Termux Android phone (Node 24.24.0), fresh process, no warm cache: dictionary load ~0.10 s; index + manifest load ~1.53 s; cold start to first search result **~2.21 s**; cold `api/search` handler **~2.17 s**; warm searches ~0.33 s and ~0.20 s (first search includes ~0.58 s JIT/warm-up); RSS ~232 MB, heap used ~129 MB.
+- Initial index with nested remedy objects was 35.85 MB, ~4.2 s load and ~321 MB RSS; flattening remedies reduced it to the numbers above. 232 MB RSS is within the 1 GB MVP budget, and the Vercel function bundle (~86 MB data + code) is within common 250 MB uncompressed limits (verify on first deploy). If a real Vercel cold start is still too slow, the next step is splitting the index per chapter and loading only filtered chapters (still no database/dependency), documented before changing.
+- `vercel.json` now sets `functions["api/**/*.js"].includeFiles = "data/{dictionary,index,processed}/**"`; `.vercelignore` excludes `data/raw`, fixtures, docs, scripts and tests but **no longer excludes `data/dictionary`** (supersedes the Phase 0 deferral in D-004). Deployment remains unverified because O-004 (GitHub credentials/push) is still open.
+
 ## Open questions (need user input)
 
 ### O-001 — Should `data/processed/` be committed? — Resolved (committed)
@@ -93,4 +123,4 @@ Pilot findings are documented with examples in `docs/GRADE_ENCODING.md`: grade 1
 - `vercel.json` validates against the official schema (`https://openapi.vercel.sh/vercel.json`: `outputDirectory` and `headers` are valid top-level keys).
 - `https://kent-repertory.vercel.app/` and `/api/health` currently return Vercel `404 NOT_FOUND` because the new commits are not pushed/deployed yet.
 - Needs the user: push `main` (e.g. `git push origin main` with their GitHub credentials) and confirm the Vercel project is linked to `HasnainReza2010/kent-repertory` with no build command. Then open `https://kent-repertory.vercel.app/` (placeholder page) and `https://kent-repertory.vercel.app/api/health` (expects `{"status":"ok","service":"kent-repertory"}`).
-- Still open at the end of the Phase 1 pilot: no GitHub credentials are available here, so all Phase 1 commits remain local on `main`.
+- Still open at the end of Phase 2: no GitHub credentials are available here, so all Phase 1 and Phase 2 commits remain local on `main`; `/api/search`, `/api/chapters` and `/api/rubric/:id` still need verification on a real Vercel deployment after the user pushes.
