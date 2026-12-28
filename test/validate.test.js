@@ -94,11 +94,11 @@ test('partial scope needs --allow-partial and warns instead of failing full chec
   assert.ok(partial.warnings.some((w) => /partial validation/.test(w)));
 });
 
-test('full validation rejects large rubric-count deviation from PRD estimate', () => {
+test('full validation reports large rubric-count deviation from PRD estimate as a warning', () => {
   const dataset = makeDataset();
   const result = validateProcessedData({ ...dataset, expectedRubricCount: 91999 });
-  assert.equal(result.ok, false);
-  assert.ok(result.failures.some((f) => /deviates strongly/.test(f)));
+  assert.equal(result.ok, true);
+  assert.ok(result.warnings.some((w) => /deviates strongly/.test(w)));
 });
 
 test('rubric structure, hierarchy, source link and text checks fail clearly', () => {
