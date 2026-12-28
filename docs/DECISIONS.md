@@ -60,19 +60,31 @@ Append new entries at the end of the relevant section.
 - The data-ingestion pipeline description mentions a generation date in `manifest.json`, but deterministic, byte-identical re-runs are required for diff-friendly ingestion and tests. `manifest.json` therefore omits wall-clock `generatedAt` and contains `parserVersion`, `indexUrl`, `indexChapterCount`, `scope` (`partial`/`full`), `chapters`, `totals` (chapters/rubrics/remedies/gradeHistogram) and `parseReport` metadata. Re-running `scripts/parse.js` on the same cache produces byte-identical chapter JSON, manifest and parse report.
 - `parse-report.json` contains `parserVersion`, `itemCount` and `items` with `{ chapter, file, page, position, kind, snippet, detail }`; items are deterministically sorted by page, position, kind and snippet.
 
+### D-009 — Full crawl, parse and validation results (Phase 1, 2026-12-28) — Decided
+
+- Full crawl (`node scripts/crawl.js --all`) completed all 38 index chapters: **317 fetched (13,195,458 bytes) + 48 cached (2,185,655 bytes)** in 728.9 s, covering the index, 38 chapter TOC pages and 285 page-content files (1,707 page markers, 1,423 unique pages).
+- Full parse (`node scripts/parse.js --all`) produced all 38 chapter files: **65,607 rubrics, 447,776 remedies**, grade histogram **292,328 / 121,683 / 33,765** (grade 1/2/3), pages 1–1423 all present, no missing pages. `parse-report.json` contains 1,119 items: `depth_clamped=838`, `duplicate_page=281`; no unparsed remedy, label or style anomalies.
+- Re-running parse on the same raw cache produced byte-identical chapter JSON, `manifest.json` and `parse-report.json` (same SHA-256 hashes).
+- Processed data size is **55 MB** across 40 files; largest file is `extremities.json` (~11 MB), well under GitHub's 100 MB per-file limit. The pilot output was already committed in `5586b36`; full processed data is committed the same way so Phase 2/Vercel can use it.
+
+### D-010 — PRD rubric estimate vs actual source rubric count (Phase 1, 2026-12-28) — Decided
+
+- The PRD's ~91,999 rubric estimate is approximate; the actual homeoint HTML source contains **65,607** rubric paragraphs (-28.7%). This was verified rather than "corrected": all 38/38 index chapters parsed; all 1,423 unique page anchors (p. 1–1423) and all 285 page files accounted for; 0 `missing_page` items; every content paragraph after each page separator became a rubric or report item (no silent drops); 281 overlapping duplicate page copies were skipped consistently; the 50-rubric manual spot-check still passes; all 1,707 page markers resolve to a chapter.
+- The validator therefore reports a large deviation from the PRD estimate as a prominent **warning** for review instead of failing validation; structural, hierarchy, grade, source-link, manifest and report checks remain hard failures (see `lib/validate.js`). Data is never padded, merged or invented to reach the PRD number.
+
 ## Open questions (need user input)
 
-### O-001 — Should `data/processed/` be committed? (needed before Phase 1 ends)
+### O-001 — Should `data/processed/` be committed? — Resolved (committed)
 
-Pilot size measured (2 chapters, 575 rubrics, 5,044 remedies): `hearing.json` 112,322 bytes + `vertigo.json` 449,966 bytes + `parse-report.json` 1,919 bytes + `manifest.json` 756 bytes = **~565 KB**, about **0.98 KB per rubric** with pretty-printed JSON. A rough linear extrapolation to the PRD's ~91,999 rubrics is **~80–90 MB** of processed JSON (actual size will depend on the full chapter distribution and is not yet known). Options to decide: (a) commit `data/processed/` after the full crawl (still under GitHub's 100 MB per-file limit, but large for clone/push), (b) keep `data/processed/` git-ignored and regenerate from a full crawl locally/build, or (c) commit a compact/processed format instead. Currently the pilot output is left untracked and nothing in `data/processed/` is committed.
+Pilot size measured (2 chapters, 575 rubrics, 5,044 remedies): ~565 KB, ~0.98 KB per rubric. Full processed data measured at **55 MB** (largest file ~11 MB, under GitHub's 100 MB limit). The pilot `data/processed/` files were committed in `5586b36`; full processed data is committed with the Phase 1 ingestion commits. `data/raw/` remains git-ignored.
 
 ### O-002 — Crawler contact for the User-Agent (needed in Phase 1)
 
-The data-ingestion skill requires a descriptive User-Agent (project name + contact) documented in `docs/`. The current placeholder is `KentRepertoryBot/0.1 (+https://github.com/HasnainReza2010/kent-repertory; phase-1-pilot)` (see D-006). What contact (email or URL) may the crawler use before the full crawl?
+The data-ingestion skill requires a descriptive User-Agent (project name + contact) documented in `docs/`. The placeholder `KentRepertoryBot/0.1 (+https://github.com/HasnainReza2010/kent-repertory; phase-1-pilot)` (see D-006) was used for the full crawl because no contact was supplied. Please provide an email or URL to replace it for any future re-crawl.
 
-### O-003 — Grade encoding (pilot complete; awaiting approval)
+### O-003 — Grade encoding — Resolved (approved)
 
-Pilot findings are documented with examples in `docs/GRADE_ENCODING.md`: grade 1 = plain, grade 2 = italic + blue `#0000ff`, grade 3 = bold + red `#ff0000`; 5,044 pilot remedy tokens, 0 remedy-style anomalies across Hearing and Vertigo. **Please approve this document before the full crawl starts.**
+Pilot findings are documented with examples in `docs/GRADE_ENCODING.md`: grade 1 = plain, grade 2 = italic + blue `#0000ff`, grade 3 = bold + red `#ff0000`; 5,044 pilot remedy tokens, 0 remedy-style anomalies across Hearing and Vertigo. **Approved by the user before the full crawl**; the full parse used this encoding with 0 remedy-style anomalies.
 
 ### O-004 — Vercel project link and production deploy evidence (Phase 0 done-when)
 

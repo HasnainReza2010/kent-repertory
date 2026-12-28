@@ -1,6 +1,6 @@
 # Kent's Repertory — grade encoding (Phase 1 pilot)
 
-Status: **pilot finding, awaiting user approval before the full crawl** (roadmap Phase 1).
+Status: **approved by the user and applied to the full crawl** (roadmap Phase 1, 2026-12-28).
 Source: `http://homeoint.org/books/kentrep/index.htm` and its chapter pages.
 Pilot chapters: **Hearing** (pp. 321–323) and **Vertigo** (pp. 96–106).
 Raw HTML was downloaded once to `data/raw/` (git-ignored) on 2026-12-28 and decoded as
@@ -99,5 +99,10 @@ The 50-rubric manual spot-check list (25 Hearing p. 321, 25 Vertigo p. 100, comp
 against the cached raw HTML) is in `data/fixtures/spot-check.json` and asserted by
 `test/kent-parser.test.js`.
 
-**Approval needed:** confirm this grade encoding and `docs/GRADE_ENCODING.md` before the
-remaining 36 chapters are crawled.
+## Full-crawl confirmation (all 38 chapters)
+
+The approved encoding was applied to all 38 chapters: **65,607 rubrics, 447,776
+remedies**, grade histogram **292,328 / 121,683 / 33,765** (grade 1/2/3), with **0**
+remedy-style or abbreviation anomalies in `parse-report.json` (only the structural
+`depth_clamped=838` and `duplicate_page=281` items remain; see `docs/DECISIONS.md`
+D-009/D-010).
