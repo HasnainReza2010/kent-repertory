@@ -1,0 +1,2454 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "bn": [
+        "মাথাব্যথা",
+        "মাথা ব্যথা",
+        "মাথার ব্যথা",
+        "মাথার যন্ত্রণা"
+      ],
+      "en": [
+        "headache"
+      ],
+      "chapter": "head"
+    },
+    {
+      "bn": [
+        "মাথা",
+        "মাথার"
+      ],
+      "en": [
+        "head"
+      ],
+      "chapter": "head"
+    },
+    {
+      "bn": [
+        "মাইগ্রেন",
+        "আধা মাথার ব্যথা"
+      ],
+      "en": [
+        "headache",
+        "megrim"
+      ],
+      "chapter": "head"
+    },
+    {
+      "bn": [
+        "মাথা ঘোরা",
+        "মাথাঘোরা",
+        "ঘূর্ণি",
+        "ভার্টিগো"
+      ],
+      "en": [
+        "vertigo",
+        "dizzy",
+        "dizziness"
+      ],
+      "chapter": "vertigo"
+    },
+    {
+      "bn": [
+        "মন"
+      ],
+      "en": [
+        "mind"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "উদ্বেগ",
+        "দুশ্চিন্তা",
+        "চিন্তা"
+      ],
+      "en": [
+        "anxiety",
+        "anxious"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "ভয়",
+        "ভয় পাওয়া",
+        "ডর"
+      ],
+      "en": [
+        "fear",
+        "fright"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "দুঃখ",
+        "মন খারাপ",
+        "বিষণ্ণতা",
+        "বিষাদ"
+      ],
+      "en": [
+        "sadness",
+        "sad"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "কান্না",
+        "কাঁদা",
+        "কাঁদছে",
+        "অশ্রু"
+      ],
+      "en": [
+        "weeping",
+        "tears",
+        "crying"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "রাগ",
+        "রাগানো",
+        "ক্রোধ"
+      ],
+      "en": [
+        "anger",
+        "angry"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "খিটখিটে",
+        "বিরক্তি",
+        "বিরক্ত"
+      ],
+      "en": [
+        "irritability",
+        "irritable",
+        "vexation"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "অস্থিরতা",
+        "ছটফট",
+        "বৈচিত্র্য"
+      ],
+      "en": [
+        "restlessness",
+        "restless"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "অনিদ্রা",
+        "ঘুম না আসা",
+        "নিদ্রাহীনতা"
+      ],
+      "en": [
+        "sleeplessness",
+        "sleepless"
+      ],
+      "chapter": "sleep"
+    },
+    {
+      "bn": [
+        "ঘুম",
+        "নিদ্রা"
+      ],
+      "en": [
+        "sleep",
+        "sleeping"
+      ],
+      "chapter": "sleep"
+    },
+    {
+      "bn": [
+        "তন্দ্রা",
+        "ঝিমুনি",
+        "ঘুম ঘুম"
+      ],
+      "en": [
+        "drowsiness",
+        "drowsy"
+      ],
+      "chapter": "sleep"
+    },
+    {
+      "bn": [
+        "স্মৃতি",
+        "মনে রাখা"
+      ],
+      "en": [
+        "memory"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "ভুলে যাওয়া",
+        "বিস্মরণ",
+        "ভুল"
+      ],
+      "en": [
+        "forgetful"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "মনোযোগ",
+        "একাগ্রতা"
+      ],
+      "en": [
+        "concentration",
+        "attention"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "বিভ্রান্তি",
+        "ধন্দ",
+        "দ্বিধা"
+      ],
+      "en": [
+        "confusion",
+        "confused"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "ভ্রম",
+        "মোহ"
+      ],
+      "en": [
+        "delusion",
+        "delusions"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "শোক"
+      ],
+      "en": [
+        "grief"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "ঈর্ষা",
+        "হিংসা"
+      ],
+      "en": [
+        "jealousy"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "গৃহকাতরতা",
+        "বাড়ির টান"
+      ],
+      "en": [
+        "homesickness"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "উদাসীনতা",
+        "অনীহা"
+      ],
+      "en": [
+        "indifference"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "আত্মহত্যার চিন্তা",
+        "আত্মহত্যা"
+      ],
+      "en": [
+        "suicidal"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "ফেইন্টিং",
+        "সংজ্ঞাহীনতা"
+      ],
+      "en": [
+        "fainting",
+        "faintness"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "দুর্বলতা",
+        "অবসাদ",
+        "দুর্বল"
+      ],
+      "en": [
+        "weakness",
+        "weak",
+        "prostration"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ক্লান্তি",
+        "পরিশ্রম",
+        "ক্লান্ত"
+      ],
+      "en": [
+        "exhaustion",
+        "fatigue",
+        "weariness"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ব্যথা",
+        "যন্ত্রণা",
+        "বেদনা"
+      ],
+      "en": [
+        "pain",
+        "aching"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "জ্বালা",
+        "জ্বালাপোড়া",
+        "পোড়া",
+        "দাহ"
+      ],
+      "en": [
+        "burning"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "স্পন্দন",
+        "থরথর",
+        "নাড়ির মতো"
+      ],
+      "en": [
+        "throbbing"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "চাপ",
+        "ভার"
+      ],
+      "en": [
+        "pressing",
+        "pressure"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "খোঁচা",
+        "সেলাইয়ের মতো"
+      ],
+      "en": [
+        "stitching"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "কাটা",
+        "কাটাকাটা"
+      ],
+      "en": [
+        "cutting"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ছেঁড়া"
+      ],
+      "en": [
+        "tearing"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "খিঁচুনি",
+        "খেঁচুনি"
+      ],
+      "en": [
+        "cramp",
+        "cramps",
+        "spasm"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "চুলকানি",
+        "চুলকানো"
+      ],
+      "en": [
+        "itching",
+        "itch"
+      ],
+      "chapter": "skin"
+    },
+    {
+      "bn": [
+        "ফোলা",
+        "ফুলে যাওয়া",
+        "শোথ"
+      ],
+      "en": [
+        "swelling",
+        "swollen",
+        "dropsy"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "জড়তা",
+        "অবশ",
+        "সংবেদনহীনতা"
+      ],
+      "en": [
+        "numbness",
+        "numb"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "দৃঢ়তা",
+        "শক্ত হওয়া"
+      ],
+      "en": [
+        "stiffness",
+        "stiff"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "কাঁপুনি",
+        "কম্পন",
+        "কাঁপা"
+      ],
+      "en": [
+        "trembling",
+        "shaking"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "শীত শীত",
+        "শীতলতা"
+      ],
+      "en": [
+        "chilliness",
+        "coldness"
+      ],
+      "chapter": "chill"
+    },
+    {
+      "bn": [
+        "ঠান্ডা",
+        "শীত",
+        "শৈত্য"
+      ],
+      "en": [
+        "cold"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "গরম",
+        "তাপ",
+        "উত্তাপ"
+      ],
+      "en": [
+        "heat"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "জ্বর"
+      ],
+      "en": [
+        "fever"
+      ],
+      "chapter": "fever"
+    },
+    {
+      "bn": [
+        "শীত লাগা",
+        "কাঁপুনি জ্বর"
+      ],
+      "en": [
+        "chill",
+        "shivering"
+      ],
+      "chapter": "chill"
+    },
+    {
+      "bn": [
+        "ঘাম",
+        "ঘর্ম"
+      ],
+      "en": [
+        "sweat",
+        "perspiration"
+      ],
+      "chapter": "perspiration"
+    },
+    {
+      "bn": [
+        "কাশি"
+      ],
+      "en": [
+        "cough"
+      ],
+      "chapter": "cough"
+    },
+    {
+      "bn": [
+        "কফ",
+        "শ্লেষ্মা"
+      ],
+      "en": [
+        "sputum",
+        "expectoration",
+        "mucus"
+      ],
+      "chapter": "expectoration"
+    },
+    {
+      "bn": [
+        "ঠান্ডা লাগা",
+        "সর্দি",
+        "নাক দিয়ে জল"
+      ],
+      "en": [
+        "coryza",
+        "catarrh",
+        "cold"
+      ],
+      "chapter": "nose"
+    },
+    {
+      "bn": [
+        "হাঁচি"
+      ],
+      "en": [
+        "sneezing"
+      ],
+      "chapter": "nose"
+    },
+    {
+      "bn": [
+        "নাক"
+      ],
+      "en": [
+        "nose"
+      ],
+      "chapter": "nose"
+    },
+    {
+      "bn": [
+        "নাক দিয়ে রক্ত",
+        "নাকক্ষরণ"
+      ],
+      "en": [
+        "nose bleeding"
+      ],
+      "chapter": "nose"
+    },
+    {
+      "bn": [
+        "নাক বন্ধ"
+      ],
+      "en": [
+        "obstruction"
+      ],
+      "chapter": "nose"
+    },
+    {
+      "bn": [
+        "কান"
+      ],
+      "en": [
+        "ear"
+      ],
+      "chapter": "ear"
+    },
+    {
+      "bn": [
+        "কানে ব্যথা",
+        "কর্ণব্যথা"
+      ],
+      "en": [
+        "ear pain"
+      ],
+      "chapter": "ear"
+    },
+    {
+      "bn": [
+        "কানে ভোঁ ভোঁ",
+        "কানে শব্দ",
+        "টিনিটাস"
+      ],
+      "en": [
+        "ringing",
+        "noises"
+      ],
+      "chapter": "ear"
+    },
+    {
+      "bn": [
+        "শ্রবণ",
+        "শোনা"
+      ],
+      "en": [
+        "hearing"
+      ],
+      "chapter": "hearing"
+    },
+    {
+      "bn": [
+        "চোখ"
+      ],
+      "en": [
+        "eye",
+        "eyes"
+      ],
+      "chapter": "eye"
+    },
+    {
+      "bn": [
+        "চোখে ব্যথা"
+      ],
+      "en": [
+        "eye pain"
+      ],
+      "chapter": "eye"
+    },
+    {
+      "bn": [
+        "লালচে",
+        "লাল হওয়া"
+      ],
+      "en": [
+        "redness",
+        "red"
+      ],
+      "chapter": "eye"
+    },
+    {
+      "bn": [
+        "চোখের জল"
+      ],
+      "en": [
+        "tears",
+        "lachrymation"
+      ],
+      "chapter": "eye"
+    },
+    {
+      "bn": [
+        "দৃষ্টি",
+        "দেখা"
+      ],
+      "en": [
+        "vision",
+        "sight"
+      ],
+      "chapter": "vision"
+    },
+    {
+      "bn": [
+        "ঝাপসা দৃষ্টি",
+        "অস্পষ্ট দৃষ্টি"
+      ],
+      "en": [
+        "blurred",
+        "dim"
+      ],
+      "chapter": "vision"
+    },
+    {
+      "bn": [
+        "আলো"
+      ],
+      "en": [
+        "light"
+      ],
+      "chapter": "eye"
+    },
+    {
+      "bn": [
+        "মুখ",
+        "মুখমণ্ডল"
+      ],
+      "en": [
+        "face"
+      ],
+      "chapter": "face"
+    },
+    {
+      "bn": [
+        "মুখগহ্বর"
+      ],
+      "en": [
+        "mouth"
+      ],
+      "chapter": "mouth"
+    },
+    {
+      "bn": [
+        "দাঁত ব্যথা",
+        "দাঁতের ব্যথা",
+        "দন্তব্যথা"
+      ],
+      "en": [
+        "toothache",
+        "teeth"
+      ],
+      "chapter": "teeth"
+    },
+    {
+      "bn": [
+        "দাঁত"
+      ],
+      "en": [
+        "teeth"
+      ],
+      "chapter": "teeth"
+    },
+    {
+      "bn": [
+        "মাড়ি"
+      ],
+      "en": [
+        "gums"
+      ],
+      "chapter": "teeth"
+    },
+    {
+      "bn": [
+        "লালা",
+        "লালা পড়া"
+      ],
+      "en": [
+        "salivation"
+      ],
+      "chapter": "mouth"
+    },
+    {
+      "bn": [
+        "গলা"
+      ],
+      "en": [
+        "throat"
+      ],
+      "chapter": "throat"
+    },
+    {
+      "bn": [
+        "গলা ব্যথা",
+        "গলার ব্যথা"
+      ],
+      "en": [
+        "throat pain"
+      ],
+      "chapter": "throat"
+    },
+    {
+      "bn": [
+        "গলার স্বর বসে যাওয়া",
+        "কর্কশ স্বর"
+      ],
+      "en": [
+        "hoarseness",
+        "hoarse"
+      ],
+      "chapter": "larynx-and-trachea"
+    },
+    {
+      "bn": [
+        "গিলতে কষ্ট",
+        "গিলা",
+        "গিলন"
+      ],
+      "en": [
+        "swallowing"
+      ],
+      "chapter": "throat"
+    },
+    {
+      "bn": [
+        "পিপাসা",
+        "তৃষ্ণা"
+      ],
+      "en": [
+        "thirst"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "ক্ষুধা",
+        "রুচি"
+      ],
+      "en": [
+        "appetite",
+        "hunger"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "বমি বমি ভাব",
+        "বমিভাব"
+      ],
+      "en": [
+        "nausea"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "বমি",
+        "বমি হওয়া"
+      ],
+      "en": [
+        "vomiting",
+        "vomit"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "বদহজম",
+        "অপচন"
+      ],
+      "en": [
+        "indigestion"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "অম্লতা",
+        "টক"
+      ],
+      "en": [
+        "sour"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "গ্যাস",
+        "বায়ু"
+      ],
+      "en": [
+        "gas",
+        "flatus"
+      ],
+      "chapter": "abdomen"
+    },
+    {
+      "bn": [
+        "পেট ফাঁপা"
+      ],
+      "en": [
+        "distension",
+        "flatulence"
+      ],
+      "chapter": "abdomen"
+    },
+    {
+      "bn": [
+        "পেট ব্যথা",
+        "পেটে ব্যথা",
+        "উদরব্যথা"
+      ],
+      "en": [
+        "abdomen pain"
+      ],
+      "chapter": "abdomen"
+    },
+    {
+      "bn": [
+        "পেট",
+        "উদর"
+      ],
+      "en": [
+        "abdomen"
+      ],
+      "chapter": "abdomen"
+    },
+    {
+      "bn": [
+        "পাকস্থলী"
+      ],
+      "en": [
+        "stomach"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "পেট মোচড়",
+        "মোচড়"
+      ],
+      "en": [
+        "colic"
+      ],
+      "chapter": "abdomen"
+    },
+    {
+      "bn": [
+        "কোষ্ঠকাঠিন্য",
+        "মল না হওয়া"
+      ],
+      "en": [
+        "constipation"
+      ],
+      "chapter": "stool"
+    },
+    {
+      "bn": [
+        "পাতলা পায়খানা",
+        "ডায়রিয়া",
+        "উদরাময়"
+      ],
+      "en": [
+        "diarrhoea"
+      ],
+      "chapter": "stool"
+    },
+    {
+      "bn": [
+        "মল",
+        "পায়খানা"
+      ],
+      "en": [
+        "stool",
+        "faeces"
+      ],
+      "chapter": "stool"
+    },
+    {
+      "bn": [
+        "মলে রক্ত",
+        "পায়খানায় রক্ত"
+      ],
+      "en": [
+        "bloody stool"
+      ],
+      "chapter": "stool"
+    },
+    {
+      "bn": [
+        "মলদ্বার",
+        "গুহ্যদ্বার"
+      ],
+      "en": [
+        "rectum",
+        "anus"
+      ],
+      "chapter": "rectum"
+    },
+    {
+      "bn": [
+        "প্রস্রাব",
+        "মূত্র"
+      ],
+      "en": [
+        "urine",
+        "urination"
+      ],
+      "chapter": "urine"
+    },
+    {
+      "bn": [
+        "প্রস্রাবের সময় জ্বালা",
+        "মূত্রত্যাগে জ্বালা"
+      ],
+      "en": [
+        "burning urination"
+      ],
+      "chapter": "urethra"
+    },
+    {
+      "bn": [
+        "ঘন ঘন প্রস্রাব",
+        "বারবার মুত্রত্যাগ"
+      ],
+      "en": [
+        "frequent urination"
+      ],
+      "chapter": "bladder"
+    },
+    {
+      "bn": [
+        "প্রস্রাব আটকে যাওয়া",
+        "মূত্ররোধ"
+      ],
+      "en": [
+        "retention of urine"
+      ],
+      "chapter": "bladder"
+    },
+    {
+      "bn": [
+        "মূত্রথলি",
+        "মুত্রথলি"
+      ],
+      "en": [
+        "bladder"
+      ],
+      "chapter": "bladder"
+    },
+    {
+      "bn": [
+        "কিডনি",
+        "বৃক্ক"
+      ],
+      "en": [
+        "kidneys",
+        "kidney"
+      ],
+      "chapter": "kidneys"
+    },
+    {
+      "bn": [
+        "মাসিক",
+        "ঋতুস্রাব",
+        "রজঃস্রাব"
+      ],
+      "en": [
+        "menses",
+        "menstruation"
+      ],
+      "chapter": "genitalia-female"
+    },
+    {
+      "bn": [
+        "শ্বেতপ্রদর",
+        "সাদা স্রাব"
+      ],
+      "en": [
+        "leucorrhoea"
+      ],
+      "chapter": "genitalia-female"
+    },
+    {
+      "bn": [
+        "গর্ভাবস্থা",
+        "গর্ভাবস্থায়"
+      ],
+      "en": [
+        "pregnancy",
+        "pregnant"
+      ],
+      "chapter": "genitalia-female"
+    },
+    {
+      "bn": [
+        "প্রসব",
+        "প্রসববেদনা"
+      ],
+      "en": [
+        "labor",
+        "labour",
+        "delivery"
+      ],
+      "chapter": "genitalia-female"
+    },
+    {
+      "bn": [
+        "যোনি",
+        "গর্ভাশয়",
+        "জরায়ু"
+      ],
+      "en": [
+        "uterus",
+        "vagina"
+      ],
+      "chapter": "genitalia-female"
+    },
+    {
+      "bn": [
+        "পুরুষাঙ্গ",
+        "লিঙ্গ",
+        "অণ্ডকোষ"
+      ],
+      "en": [
+        "penis",
+        "scrotum",
+        "testes"
+      ],
+      "chapter": "genitalia-male"
+    },
+    {
+      "bn": [
+        "বুক",
+        "বক্ষ"
+      ],
+      "en": [
+        "chest"
+      ],
+      "chapter": "chest"
+    },
+    {
+      "bn": [
+        "বুক ধড়ফড়",
+        "ধড়ফড়ানি"
+      ],
+      "en": [
+        "palpitation"
+      ],
+      "chapter": "chest"
+    },
+    {
+      "bn": [
+        "শ্বাস",
+        "শ্বাসপ্রশ্বাস"
+      ],
+      "en": [
+        "respiration",
+        "breathing",
+        "breath"
+      ],
+      "chapter": "respiration"
+    },
+    {
+      "bn": [
+        "শ্বাসকষ্ট",
+        "শ্বাস নিতে কষ্ট"
+      ],
+      "en": [
+        "respiration difficult",
+        "difficult respiration"
+      ],
+      "chapter": "respiration"
+    },
+    {
+      "bn": [
+        "হাঁপানি"
+      ],
+      "en": [
+        "asthma"
+      ],
+      "chapter": "respiration"
+    },
+    {
+      "bn": [
+        "শ্বাসে শোঁ শোঁ",
+        "হুইজ"
+      ],
+      "en": [
+        "wheezing"
+      ],
+      "chapter": "respiration"
+    },
+    {
+      "bn": [
+        "পিঠ"
+      ],
+      "en": [
+        "back"
+      ],
+      "chapter": "back"
+    },
+    {
+      "bn": [
+        "পিঠে ব্যথা",
+        "পিঠ ব্যথা",
+        "কোমর ব্যথা"
+      ],
+      "en": [
+        "back pain"
+      ],
+      "chapter": "back"
+    },
+    {
+      "bn": [
+        "ঘাড়"
+      ],
+      "en": [
+        "neck"
+      ],
+      "chapter": "back"
+    },
+    {
+      "bn": [
+        "জয়েন্ট",
+        "গ্রন্থি",
+        "সন্ধি"
+      ],
+      "en": [
+        "joint",
+        "joints"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "জয়েন্টে ব্যথা",
+        "সন্ধিব্যথা"
+      ],
+      "en": [
+        "pain joints"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "পা",
+        "পায়ের"
+      ],
+      "en": [
+        "leg",
+        "foot",
+        "feet"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "হাত",
+        "বাহু"
+      ],
+      "en": [
+        "hand",
+        "arm"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "হাঁটু"
+      ],
+      "en": [
+        "knee"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "কাঁধ"
+      ],
+      "en": [
+        "shoulder"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "আঙুল"
+      ],
+      "en": [
+        "finger",
+        "fingers"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "পায়ের আঙুল"
+      ],
+      "en": [
+        "toes"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "ত্বক",
+        "চর্ম"
+      ],
+      "en": [
+        "skin"
+      ],
+      "chapter": "skin"
+    },
+    {
+      "bn": [
+        "ফুসকুড়ি",
+        "র‍্যাশ",
+        "উদ্গম"
+      ],
+      "en": [
+        "eruption",
+        "eruptions"
+      ],
+      "chapter": "skin"
+    },
+    {
+      "bn": [
+        "ব্রণ",
+        "ফোঁড়া"
+      ],
+      "en": [
+        "boil",
+        "boils",
+        "pimples"
+      ],
+      "chapter": "skin"
+    },
+    {
+      "bn": [
+        "ঘা",
+        "আলসার"
+      ],
+      "en": [
+        "ulcer",
+        "ulcers"
+      ],
+      "chapter": "skin"
+    },
+    {
+      "bn": [
+        "ক্ষত"
+      ],
+      "en": [
+        "wound",
+        "wounds"
+      ],
+      "chapter": "skin"
+    },
+    {
+      "bn": [
+        "শুষ্কতা",
+        "রুক্ষ"
+      ],
+      "en": [
+        "dryness",
+        "dry"
+      ],
+      "chapter": "skin"
+    },
+    {
+      "bn": [
+        "বিশ্রাম"
+      ],
+      "en": [
+        "rest"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "নড়াচড়া",
+        "গতি",
+        "চলাচল"
+      ],
+      "en": [
+        "motion",
+        "movement"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "হাঁটা",
+        "হাঁটাচলা"
+      ],
+      "en": [
+        "walking"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "দাঁড়ানো"
+      ],
+      "en": [
+        "standing"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "বসা"
+      ],
+      "en": [
+        "sitting"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "শোয়া",
+        "শায়িত",
+        "শুয়ে"
+      ],
+      "en": [
+        "lying",
+        "bed"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "খাওয়া",
+        "আহার"
+      ],
+      "en": [
+        "eating"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "পান করা",
+        "পানীয়"
+      ],
+      "en": [
+        "drinking"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "সকাল"
+      ],
+      "en": [
+        "morning"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "পূর্বাহ্ন",
+        "পূর্বাহ্ণ"
+      ],
+      "en": [
+        "forenoon"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "দুপুর",
+        "মধ্যাহ্ন"
+      ],
+      "en": [
+        "noon"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "বিকেল",
+        "অপরাহ্ন"
+      ],
+      "en": [
+        "afternoon"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "সন্ধ্যা",
+        "সন্ধ্যায়"
+      ],
+      "en": [
+        "evening"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "রাত",
+        "রাত্রি"
+      ],
+      "en": [
+        "night"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "মাঝরাত",
+        "মধ্যরাতি"
+      ],
+      "en": [
+        "midnight"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "দিন",
+        "দিবা"
+      ],
+      "en": [
+        "day",
+        "daytime"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "প্রতিদিন"
+      ],
+      "en": [
+        "daily",
+        "day"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "জাগা",
+        "ঘুম ভাঙা",
+        "জাগ্রত"
+      ],
+      "en": [
+        "waking",
+        "awake"
+      ],
+      "chapter": "sleep"
+    },
+    {
+      "bn": [
+        "বিছানা",
+        "শয্যা"
+      ],
+      "en": [
+        "bed"
+      ],
+      "chapter": "sleep"
+    },
+    {
+      "bn": [
+        "ওঠা",
+        "উঠে"
+      ],
+      "en": [
+        "rising"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "খোলা বাতাস",
+        "মুক্ত বাতাস"
+      ],
+      "en": [
+        "open",
+        "air"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "টাটকা বাতাস"
+      ],
+      "en": [
+        "fresh",
+        "air"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ঠান্ডা বাতাস"
+      ],
+      "en": [
+        "cold",
+        "air"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "স্নান",
+        "গোসল"
+      ],
+      "en": [
+        "bath",
+        "bathing"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ধোয়া"
+      ],
+      "en": [
+        "washing"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "স্পর্শ"
+      ],
+      "en": [
+        "touch"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "আঘাত"
+      ],
+      "en": [
+        "injury",
+        "injuries"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ডান"
+      ],
+      "en": [
+        "right"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "বাম"
+      ],
+      "en": [
+        "left"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ভালো",
+        "উপশম",
+        "কমে"
+      ],
+      "en": [
+        "amel",
+        "better"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "খারাপ",
+        "বৃদ্ধি",
+        "বাড়ে",
+        "বেড়ে যাওয়া"
+      ],
+      "en": [
+        "agg",
+        "worse"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "অগ্রবর্তী"
+      ],
+      "en": [
+        "agg"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "শীতকাল"
+      ],
+      "en": [
+        "winter"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "গরমকাল"
+      ],
+      "en": [
+        "summer"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "বর্ষা",
+        "বৃষ্টি"
+      ],
+      "en": [
+        "rain",
+        "rainy"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "বজ্রঝড়"
+      ],
+      "en": [
+        "thunderstorm"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "শিশু",
+        "বাচ্চা",
+        "শিশুদের"
+      ],
+      "en": [
+        "child",
+        "children"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "মহিলা",
+        "নারী"
+      ],
+      "en": [
+        "women",
+        "woman"
+      ],
+      "chapter": "genitalia-female"
+    },
+    {
+      "bn": [
+        "পড়া"
+      ],
+      "en": [
+        "reading"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "লেখা"
+      ],
+      "en": [
+        "writing"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "কথা বলা"
+      ],
+      "en": [
+        "speaking",
+        "talking"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ভাবনা",
+        "চিন্তা করা"
+      ],
+      "en": [
+        "thinking"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "শব্দ",
+        "আওয়াজ"
+      ],
+      "en": [
+        "noise",
+        "sound"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "গন্ধ"
+      ],
+      "en": [
+        "smell",
+        "odors"
+      ],
+      "chapter": "nose"
+    },
+    {
+      "bn": [
+        "সংগীত",
+        "গান"
+      ],
+      "en": [
+        "music"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "স্বপ্ন",
+        "স্বপ্ন দেখা"
+      ],
+      "en": [
+        "dreams",
+        "dream"
+      ],
+      "chapter": "sleep"
+    },
+    {
+      "bn": [
+        "স্রাব"
+      ],
+      "en": [
+        "discharge"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "রক্ত"
+      ],
+      "en": [
+        "blood"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "পুঁজ"
+      ],
+      "en": [
+        "pus"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ঝাঁকুনি",
+        "ফড়ফড়"
+      ],
+      "en": [
+        "twitching"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "পক্ষাঘাত"
+      ],
+      "en": [
+        "paralysis"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "খিঁচুনি রোগ",
+        "মৃগী"
+      ],
+      "en": [
+        "epilepsy",
+        "convulsion",
+        "convulsions"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "অচেতনতা",
+        "বেহুঁশ"
+      ],
+      "en": [
+        "unconsciousness",
+        "coma"
+      ],
+      "chapter": "mind"
+    },
+    {
+      "bn": [
+        "স্বাদ"
+      ],
+      "en": [
+        "taste"
+      ],
+      "chapter": "mouth"
+    },
+    {
+      "bn": [
+        "জিহ্বা"
+      ],
+      "en": [
+        "tongue"
+      ],
+      "chapter": "mouth"
+    },
+    {
+      "bn": [
+        "ঠোঁট"
+      ],
+      "en": [
+        "lips"
+      ],
+      "chapter": "face"
+    },
+    {
+      "bn": [
+        "দাড়ি"
+      ],
+      "en": [
+        "beard"
+      ],
+      "chapter": "face"
+    },
+    {
+      "bn": [
+        "চুল"
+      ],
+      "en": [
+        "hair"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "নখ"
+      ],
+      "en": [
+        "nails"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "হাড়"
+      ],
+      "en": [
+        "bones",
+        "bone"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "পেশি",
+        "মাংসপেশি"
+      ],
+      "en": [
+        "muscles"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "টাইফয়েড"
+      ],
+      "en": [
+        "typhoid"
+      ],
+      "chapter": "fever"
+    },
+    {
+      "bn": [
+        "ম্যালেরিয়া"
+      ],
+      "en": [
+        "malarial"
+      ],
+      "chapter": "fever"
+    },
+    {
+      "bn": [
+        "হাম"
+      ],
+      "en": [
+        "measles"
+      ],
+      "chapter": "fever"
+    },
+    {
+      "bn": [
+        "স্কারলেট জ্বর"
+      ],
+      "en": [
+        "scarlet fever"
+      ],
+      "chapter": "fever"
+    },
+    {
+      "bn": [
+        "গুটি বসন্ত",
+        "বসন্ত"
+      ],
+      "en": [
+        "small-pox"
+      ],
+      "chapter": "fever"
+    },
+    {
+      "bn": [
+        "হুপিং কাশি"
+      ],
+      "en": [
+        "whooping"
+      ],
+      "chapter": "cough"
+    },
+    {
+      "bn": [
+        "ডিপথেরিয়া"
+      ],
+      "en": [
+        "diphtheria"
+      ],
+      "chapter": "throat"
+    },
+    {
+      "bn": [
+        "কলেরা"
+      ],
+      "en": [
+        "cholera"
+      ],
+      "chapter": "stool"
+    },
+    {
+      "bn": [
+        "বাত",
+        "রিউম্যাটিজম"
+      ],
+      "en": [
+        "rheumatism"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "গেঁটে বাত",
+        "গাউট"
+      ],
+      "en": [
+        "gout"
+      ],
+      "chapter": "extremities"
+    },
+    {
+      "bn": [
+        "স্থূলতা",
+        "মোটা"
+      ],
+      "en": [
+        "obesity",
+        "fat"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ক্ষয়",
+        "শীর্ণ"
+      ],
+      "en": [
+        "emaciation"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ক্যান্সার",
+        "অর্বুদ"
+      ],
+      "en": [
+        "cancer"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "টিউমার",
+        "পিণ্ড"
+      ],
+      "en": [
+        "tumor",
+        "tumors"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ফোড়া",
+        "আবসেস"
+      ],
+      "en": [
+        "abscess"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "গ্যাংগ্রিন",
+        "পচন"
+      ],
+      "en": [
+        "gangrene"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "জন্ডিস",
+        "কামলা"
+      ],
+      "en": [
+        "jaundice"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "যকৃত",
+        "লিভার"
+      ],
+      "en": [
+        "liver"
+      ],
+      "chapter": "abdomen"
+    },
+    {
+      "bn": [
+        "প্লীহা"
+      ],
+      "en": [
+        "spleen"
+      ],
+      "chapter": "abdomen"
+    },
+    {
+      "bn": [
+        "হৃদয়",
+        "হার্ট"
+      ],
+      "en": [
+        "heart"
+      ],
+      "chapter": "chest"
+    },
+    {
+      "bn": [
+        "ফুসফুস"
+      ],
+      "en": [
+        "lungs"
+      ],
+      "chapter": "chest"
+    },
+    {
+      "bn": [
+        "অন্ত্র"
+      ],
+      "en": [
+        "intestines"
+      ],
+      "chapter": "abdomen"
+    },
+    {
+      "bn": [
+        "অর্শ",
+        "পাইলস"
+      ],
+      "en": [
+        "piles",
+        "haemorrhoids"
+      ],
+      "chapter": "rectum"
+    },
+    {
+      "bn": [
+        "উত্তেজনা",
+        "স্তম্ভন"
+      ],
+      "en": [
+        "erection"
+      ],
+      "chapter": "genitalia-male"
+    },
+    {
+      "bn": [
+        "হস্তমৈথুন"
+      ],
+      "en": [
+        "masturbation",
+        "onanism"
+      ],
+      "chapter": "genitalia-male"
+    },
+    {
+      "bn": [
+        "বমির ইচ্ছা"
+      ],
+      "en": [
+        "nausea",
+        "vomiting"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "ক্ষুধামন্দা",
+        "অরুচি"
+      ],
+      "en": [
+        "appetite",
+        "loss"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "অতিরিক্ত ক্ষুধা"
+      ],
+      "en": [
+        "appetite",
+        "increased"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "হৃদস্পন্দন"
+      ],
+      "en": [
+        "palpitation"
+      ],
+      "chapter": "chest"
+    },
+    {
+      "bn": [
+        "নিঃশ্বাস ফেলা"
+      ],
+      "en": [
+        "respiration"
+      ],
+      "chapter": "respiration"
+    },
+    {
+      "bn": [
+        "হাঁচি দেওয়া"
+      ],
+      "en": [
+        "sneezing"
+      ],
+      "chapter": "nose"
+    },
+    {
+      "bn": [
+        "চোখের ব্যথা"
+      ],
+      "en": [
+        "eye pain"
+      ],
+      "chapter": "eye"
+    },
+    {
+      "bn": [
+        "চোখে জল"
+      ],
+      "en": [
+        "tears"
+      ],
+      "chapter": "eye"
+    },
+    {
+      "bn": [
+        "দাঁত ঘষা"
+      ],
+      "en": [
+        "teeth grinding"
+      ],
+      "chapter": "teeth"
+    },
+    {
+      "bn": [
+        "জিহ্বায় ঘা"
+      ],
+      "en": [
+        "tongue ulcers"
+      ],
+      "chapter": "mouth"
+    },
+    {
+      "bn": [
+        "গলায় ব্যথা"
+      ],
+      "en": [
+        "throat pain"
+      ],
+      "chapter": "throat"
+    },
+    {
+      "bn": [
+        "কোমর"
+      ],
+      "en": [
+        "back",
+        "lumbar"
+      ],
+      "chapter": "back"
+    },
+    {
+      "bn": [
+        "ঘুম না হওয়া"
+      ],
+      "en": [
+        "sleeplessness"
+      ],
+      "chapter": "sleep"
+    },
+    {
+      "bn": [
+        "খেলে",
+        "খেয়ে"
+      ],
+      "en": [
+        "eating"
+      ],
+      "chapter": "stomach"
+    },
+    {
+      "bn": [
+        "আগে",
+        "পূর্বে"
+      ],
+      "en": [
+        "before"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "পরে",
+        "পরবর্তী"
+      ],
+      "en": [
+        "after"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "সময়",
+        "কাল"
+      ],
+      "en": [
+        "during",
+        "time"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "মধ্যে"
+      ],
+      "en": [
+        "during"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "সাথে"
+      ],
+      "en": [
+        "with"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "লাল"
+      ],
+      "en": [
+        "red"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "শুষ্ক"
+      ],
+      "en": [
+        "dryness",
+        "dry"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "চামড়া"
+      ],
+      "en": [
+        "skin"
+      ],
+      "chapter": "skin"
+    },
+    {
+      "bn": [
+        "শরীর"
+      ],
+      "en": [
+        "body"
+      ],
+      "chapter": "generalities"
+    },
+    {
+      "bn": [
+        "ঘষা"
+      ],
+      "en": [
+        "grinding"
+      ],
+      "chapter": "teeth"
+    },
+    {
+      "bn": [
+        "বৃদ্ধ",
+        "বয়স্ক"
+      ],
+      "en": [
+        "old people"
+      ],
+      "chapter": "generalities"
+    }
+  ]
+}
