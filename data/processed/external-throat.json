@@ -1,0 +1,8745 @@
+{
+  "chapter": {
+    "id": "external-throat",
+    "name": "External throat",
+    "slug": "external-throat",
+    "sourceUrl": "http://homeoint.org/books/kentrep/kentexth.htm",
+    "rubricCount": 247
+  },
+  "rubrics": [
+    {
+      "id": "external-throat-471-01",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "ABSCESS"
+      ],
+      "text": "ABSCESS",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Cham.",
+          "grade": 2
+        },
+        {
+          "abbr": "Hep.",
+          "grade": 3
+        },
+        {
+          "abbr": "kali-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "lach.",
+          "grade": 2
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "Merc.",
+          "grade": 3
+        },
+        {
+          "abbr": "nit-ac.",
+          "grade": 2
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "psor.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "Sil.",
+          "grade": 3
+        },
+        {
+          "abbr": "sul-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-02",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "AIR, sensitive to"
+      ],
+      "text": "AIR, sensitive to",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Ail.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "crot-t.",
+          "grade": 1
+        },
+        {
+          "abbr": "fl-ac.",
+          "grade": 2
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "merc.",
+          "grade": 2
+        },
+        {
+          "abbr": "sil.",
+          "grade": 2
+        },
+        {
+          "abbr": "tub.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-03",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "CLOTHING agg."
+      ],
+      "text": "CLOTHING agg.",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Agar.",
+          "grade": 2
+        },
+        {
+          "abbr": "ambr.",
+          "grade": 1
+        },
+        {
+          "abbr": "aml-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "apis.",
+          "grade": 2
+        },
+        {
+          "abbr": "arg-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "bell.",
+          "grade": 2
+        },
+        {
+          "abbr": "cact.",
+          "grade": 2
+        },
+        {
+          "abbr": "caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "Cench.",
+          "grade": 3
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "Crot-h.",
+          "grade": 3
+        },
+        {
+          "abbr": "Crot-t.",
+          "grade": 3
+        },
+        {
+          "abbr": "elaps.",
+          "grade": 2
+        },
+        {
+          "abbr": "glon.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "Lach.",
+          "grade": 3
+        },
+        {
+          "abbr": "naja.",
+          "grade": 1
+        },
+        {
+          "abbr": "sars.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 2
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-04",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "COLDNESS"
+      ],
+      "text": "COLDNESS",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-05",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "COLDNESS",
+        "evening"
+      ],
+      "text": "evening",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-04",
+      "remedies": [
+        {
+          "abbr": "Spong.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-06",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "COLDNESS",
+        "in region of thyroid gland"
+      ],
+      "text": "in region of thyroid gland",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-04",
+      "remedies": [
+        {
+          "abbr": "Nat-a.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-07",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "CONSTRICTION"
+      ],
+      "text": "CONSTRICTION",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Acon.",
+          "grade": 1
+        },
+        {
+          "abbr": "ars.",
+          "grade": 1
+        },
+        {
+          "abbr": "asar.",
+          "grade": 1
+        },
+        {
+          "abbr": "fl-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "glon.",
+          "grade": 2
+        },
+        {
+          "abbr": "iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "Lach.",
+          "grade": 3
+        },
+        {
+          "abbr": "naja.",
+          "grade": 1
+        },
+        {
+          "abbr": "puls.",
+          "grade": 1
+        },
+        {
+          "abbr": "rat.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 2
+        },
+        {
+          "abbr": "Stram.",
+          "grade": 3
+        },
+        {
+          "abbr": "stry.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-08",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "CONSTRICTION",
+        "lying"
+      ],
+      "text": "lying",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-07",
+      "remedies": [
+        {
+          "abbr": "Glon.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-09",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "CONSTRICTION",
+        "sleep, during"
+      ],
+      "text": "sleep, during",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-07",
+      "remedies": [
+        {
+          "abbr": "Lach.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-10",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "CONSTRICTION",
+        "thyroid gland"
+      ],
+      "text": "thyroid gland",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-07",
+      "remedies": [
+        {
+          "abbr": "Calc-s.",
+          "grade": 2
+        },
+        {
+          "abbr": "Crot-c.",
+          "grade": 3
+        },
+        {
+          "abbr": "elaps.",
+          "grade": 1
+        },
+        {
+          "abbr": "iod.",
+          "grade": 2
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-11",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "CONSTRICTION",
+        "Throat-pit"
+      ],
+      "text": "Throat-pit",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-07",
+      "remedies": [
+        {
+          "abbr": "Apis.",
+          "grade": 1
+        },
+        {
+          "abbr": "ign.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 1
+        },
+        {
+          "abbr": "valer.",
+          "grade": 1
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-12",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "CONSTRICTION",
+        "Throat-pit",
+        "eating amel."
+      ],
+      "text": "eating amel.",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-11",
+      "remedies": [
+        {
+          "abbr": "Rhus-t.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-13",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "CONSTRICTION",
+        "Throat-pit",
+        "sleep, on going to"
+      ],
+      "text": "sleep, on going to",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-11",
+      "remedies": [
+        {
+          "abbr": "Valer.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-14",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "CRAMP in side"
+      ],
+      "text": "CRAMP in side",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Bar-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-15",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "CRAWLING in glands"
+      ],
+      "text": "CRAWLING in glands",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Con.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-16",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION"
+      ],
+      "text": "DISCOLORATION",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "podo.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhus-v.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-17",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION",
+        "blue"
+      ],
+      "text": "blue",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-16",
+      "remedies": [
+        {
+          "abbr": "Lach.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-18",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION",
+        "brown"
+      ],
+      "text": "brown",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-16",
+      "remedies": [
+        {
+          "abbr": "Kali-s.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-19",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION",
+        "brown",
+        "in spots"
+      ],
+      "text": "in spots",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-18",
+      "remedies": [
+        {
+          "abbr": "Kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-20",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION",
+        "lividity"
+      ],
+      "text": "lividity",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-16",
+      "remedies": [
+        {
+          "abbr": "Ars.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-21",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION",
+        "purple"
+      ],
+      "text": "purple",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-16",
+      "remedies": [
+        {
+          "abbr": "Tarent.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-22",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION",
+        "redness"
+      ],
+      "text": "redness",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-16",
+      "remedies": [
+        {
+          "abbr": "Am-caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhus-v.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-23",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION",
+        "redness",
+        "in spots"
+      ],
+      "text": "in spots",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-22",
+      "remedies": [
+        {
+          "abbr": "Bell.",
+          "grade": 3
+        },
+        {
+          "abbr": "carb-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "stann.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-24",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION",
+        "yellow"
+      ],
+      "text": "yellow",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-16",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-25",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "DISCOLORATION",
+        "yellow",
+        "spots"
+      ],
+      "text": "spots",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-24",
+      "remedies": [
+        {
+          "abbr": "Iod.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-26",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION"
+      ],
+      "text": "ERUPTION",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Anac.",
+          "grade": 2
+        },
+        {
+          "abbr": "ars.",
+          "grade": 2
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "bry.",
+          "grade": 1
+        },
+        {
+          "abbr": "canth.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 1
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "raph.",
+          "grade": 1
+        },
+        {
+          "abbr": "sars.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-27",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "blotches"
+      ],
+      "text": "blotches",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Graph.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "sars.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-28",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "boils side of neck"
+      ],
+      "text": "boils side of neck",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "graph.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 1
+        },
+        {
+          "abbr": "mag-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "nit-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "phyt.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhus-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-29",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "crusts"
+      ],
+      "text": "crusts",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Anac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-30",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "herpes"
+      ],
+      "text": "herpes",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Lac-d.",
+          "grade": 1
+        },
+        {
+          "abbr": "Psor.",
+          "grade": 3
+        },
+        {
+          "abbr": "sars.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-31",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "moist"
+      ],
+      "text": "moist",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-32",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "pimples"
+      ],
+      "text": "pimples",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Agar.",
+          "grade": 1
+        },
+        {
+          "abbr": "ant-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "canth.",
+          "grade": 1
+        },
+        {
+          "abbr": "cinnb.",
+          "grade": 2
+        },
+        {
+          "abbr": "clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "jug-r.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "mez.",
+          "grade": 1
+        },
+        {
+          "abbr": "mur-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        },
+        {
+          "abbr": "raph.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 2
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-33",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "pustules"
+      ],
+      "text": "pustules",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "psor.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-34",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "rash"
+      ],
+      "text": "rash",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Am-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-35",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "tubercles"
+      ],
+      "text": "tubercles",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Am-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "lach.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "mur-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "nicc.",
+          "grade": 1
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "sec.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-36",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "urticaria"
+      ],
+      "text": "urticaria",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Bry.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-37",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "vesicles"
+      ],
+      "text": "vesicles",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-26",
+      "remedies": [
+        {
+          "abbr": "Clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "mag-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "vip.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-38",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "vesicles",
+        "side of"
+      ],
+      "text": "side of",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-37",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-39",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "ERUPTION",
+        "vesicles",
+        "side of",
+        "from ear, discharge"
+      ],
+      "text": "from ear, discharge",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-38",
+      "remedies": [
+        {
+          "abbr": "Tell.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-40",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "FISTULÆ"
+      ],
+      "text": "FISTULÆ",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Phos.",
+          "grade": 2
+        },
+        {
+          "abbr": "sil.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-41",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "FORMICATION"
+      ],
+      "text": "FORMICATION",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Rhus-v.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-42",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "FORMICATION",
+        "throat-pit, causing cough"
+      ],
+      "text": "throat-pit, causing cough",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-41",
+      "remedies": [
+        {
+          "abbr": "Sang.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-43",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "FULLNESS in throat-pit"
+      ],
+      "text": "FULLNESS in throat-pit",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Cham.",
+          "grade": 1
+        },
+        {
+          "abbr": "con.",
+          "grade": 1
+        },
+        {
+          "abbr": "lach.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-44",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "FULLNESS in throat-pit",
+        "in jugular"
+      ],
+      "text": "in jugular",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-43",
+      "remedies": [
+        {
+          "abbr": "Crot-c.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-45",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE"
+      ],
+      "text": "GOITRE",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Ail.",
+          "grade": 2
+        },
+        {
+          "abbr": "aloe.",
+          "grade": 1
+        },
+        {
+          "abbr": "am-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "ambr.",
+          "grade": 2
+        },
+        {
+          "abbr": "apis.",
+          "grade": 2
+        },
+        {
+          "abbr": "aur-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "aur.",
+          "grade": 2
+        },
+        {
+          "abbr": "bad.",
+          "grade": 2
+        },
+        {
+          "abbr": "bell.",
+          "grade": 1
+        },
+        {
+          "abbr": "brom.",
+          "grade": 2
+        },
+        {
+          "abbr": "calc-f.",
+          "grade": 2
+        },
+        {
+          "abbr": "calc-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "calc-s.",
+          "grade": 2
+        },
+        {
+          "abbr": "Calc.",
+          "grade": 3
+        },
+        {
+          "abbr": "carb-an.",
+          "grade": 2
+        },
+        {
+          "abbr": "carb-s.",
+          "grade": 2
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "cist.",
+          "grade": 2
+        },
+        {
+          "abbr": "con.",
+          "grade": 1
+        },
+        {
+          "abbr": "crot-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "ferr-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "fl-ac.",
+          "grade": 2
+        },
+        {
+          "abbr": "form.",
+          "grade": 1
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "Iod.",
+          "grade": 3
+        },
+        {
+          "abbr": "kali-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "lach.",
+          "grade": 2
+        },
+        {
+          "abbr": "lap-a.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "lycps.",
+          "grade": 2
+        },
+        {
+          "abbr": "mag-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc-i-f.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc-i-r.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-p.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 2
+        },
+        {
+          "abbr": "phos.",
+          "grade": 2
+        },
+        {
+          "abbr": "plat.",
+          "grade": 1
+        },
+        {
+          "abbr": "podo.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "sil.",
+          "grade": 2
+        },
+        {
+          "abbr": "Spong.",
+          "grade": 3
+        },
+        {
+          "abbr": "stram.",
+          "grade": 1
+        },
+        {
+          "abbr": "tab.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 2
+        },
+        {
+          "abbr": "tub.",
+          "grade": 2
+        },
+        {
+          "abbr": "urt-u.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-46",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "right sided"
+      ],
+      "text": "right sided",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-45",
+      "remedies": [
+        {
+          "abbr": "Iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "merc-i-f.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 2
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "sil.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-47",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "left"
+      ],
+      "text": "left",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-45",
+      "remedies": [
+        {
+          "abbr": "Lach.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-471-48",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "constriction"
+      ],
+      "text": "constriction",
+      "page": 471,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P471",
+      "parentId": "external-throat-471-45",
+      "remedies": [
+        {
+          "abbr": "Calc-s.",
+          "grade": 2
+        },
+        {
+          "abbr": "Crot-c.",
+          "grade": 3
+        },
+        {
+          "abbr": "iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-01",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "exophthalmic"
+      ],
+      "text": "exophthalmic",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-471-45",
+      "remedies": [
+        {
+          "abbr": "Aur-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "aur.",
+          "grade": 2
+        },
+        {
+          "abbr": "bad.",
+          "grade": 1
+        },
+        {
+          "abbr": "cact.",
+          "grade": 2
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        },
+        {
+          "abbr": "con.",
+          "grade": 1
+        },
+        {
+          "abbr": "crot-h.",
+          "grade": 1
+        },
+        {
+          "abbr": "ferr-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "ferr.",
+          "grade": 2
+        },
+        {
+          "abbr": "Iod.",
+          "grade": 3
+        },
+        {
+          "abbr": "lycps.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "phos.",
+          "grade": 2
+        },
+        {
+          "abbr": "sec.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-02",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "indurated"
+      ],
+      "text": "indurated",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-471-45",
+      "remedies": [
+        {
+          "abbr": "Iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-03",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "painful"
+      ],
+      "text": "painful",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-471-45",
+      "remedies": [
+        {
+          "abbr": "Iod.",
+          "grade": 3
+        },
+        {
+          "abbr": "plat.",
+          "grade": 2
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-04",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "painful",
+        "menses, during"
+      ],
+      "text": "menses, during",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-03",
+      "remedies": [
+        {
+          "abbr": "Iod.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-05",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "painful",
+        "on swallowing"
+      ],
+      "text": "on swallowing",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-03",
+      "remedies": [
+        {
+          "abbr": "Spong.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-06",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "sensitive"
+      ],
+      "text": "sensitive",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-471-45",
+      "remedies": [
+        {
+          "abbr": "Kali-i.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-07",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "GOITRE",
+        "vascular"
+      ],
+      "text": "vascular",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-471-45",
+      "remedies": [
+        {
+          "abbr": "Apis.",
+          "grade": 2
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-08",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "GRASPING, sensation of (See Constriction)"
+      ],
+      "text": "GRASPING, sensation of (See Constriction)",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": null,
+      "remedies": []
+    },
+    {
+      "id": "external-throat-472-09",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "INDURATION of glands"
+      ],
+      "text": "INDURATION of glands",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Alumn.",
+          "grade": 2
+        },
+        {
+          "abbr": "am-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "ant-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "bar-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "bar-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "Bar-m.",
+          "grade": 3
+        },
+        {
+          "abbr": "Bell.",
+          "grade": 3
+        },
+        {
+          "abbr": "calc-f.",
+          "grade": 1
+        },
+        {
+          "abbr": "Calc-i.",
+          "grade": 3
+        },
+        {
+          "abbr": "calc-p.",
+          "grade": 2
+        },
+        {
+          "abbr": "Calc.",
+          "grade": 3
+        },
+        {
+          "abbr": "Carb-an.",
+          "grade": 3
+        },
+        {
+          "abbr": "carb-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "carb-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "cist.",
+          "grade": 2
+        },
+        {
+          "abbr": "Con.",
+          "grade": 3
+        },
+        {
+          "abbr": "cupr.",
+          "grade": 2
+        },
+        {
+          "abbr": "dulc.",
+          "grade": 2
+        },
+        {
+          "abbr": "graph.",
+          "grade": 2
+        },
+        {
+          "abbr": "hecla.",
+          "grade": 2
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "Iod.",
+          "grade": 3
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "merc.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "nit-ac.",
+          "grade": 2
+        },
+        {
+          "abbr": "puls.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 2
+        },
+        {
+          "abbr": "sars.",
+          "grade": 2
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "Sil.",
+          "grade": 3
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        },
+        {
+          "abbr": "staph.",
+          "grade": 1
+        },
+        {
+          "abbr": "Sulph.",
+          "grade": 3
+        },
+        {
+          "abbr": "Tub.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-10",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "INDURATION of glands",
+        "like knotted cords"
+      ],
+      "text": "like knotted cords",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-09",
+      "remedies": [
+        {
+          "abbr": "Bar-i.",
+          "grade": 3
+        },
+        {
+          "abbr": "Bar-m.",
+          "grade": 3
+        },
+        {
+          "abbr": "Calc-i.",
+          "grade": 3
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        },
+        {
+          "abbr": "cist.",
+          "grade": 2
+        },
+        {
+          "abbr": "dulc.",
+          "grade": 2
+        },
+        {
+          "abbr": "hecla.",
+          "grade": 1
+        },
+        {
+          "abbr": "hep.",
+          "grade": 1
+        },
+        {
+          "abbr": "iod.",
+          "grade": 2
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 2
+        },
+        {
+          "abbr": "psor.",
+          "grade": 2
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 1
+        },
+        {
+          "abbr": "sil.",
+          "grade": 2
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 2
+        },
+        {
+          "abbr": "Tub.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-11",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING"
+      ],
+      "text": "ITCHING",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 3
+        },
+        {
+          "abbr": "am-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "ambr.",
+          "grade": 1
+        },
+        {
+          "abbr": "anac.",
+          "grade": 1
+        },
+        {
+          "abbr": "apis.",
+          "grade": 1
+        },
+        {
+          "abbr": "aur.",
+          "grade": 1
+        },
+        {
+          "abbr": "bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        },
+        {
+          "abbr": "canth.",
+          "grade": 1
+        },
+        {
+          "abbr": "carb-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "cist.",
+          "grade": 2
+        },
+        {
+          "abbr": "con.",
+          "grade": 1
+        },
+        {
+          "abbr": "fl-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "form.",
+          "grade": 1
+        },
+        {
+          "abbr": "glon.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "mag-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "mez.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "plan.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhus-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "samb.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "stront.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-12",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING",
+        "morning"
+      ],
+      "text": "morning",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-11",
+      "remedies": [
+        {
+          "abbr": "Mag-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-13",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING",
+        "morning",
+        "dressing, while"
+      ],
+      "text": "dressing, while",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-12",
+      "remedies": [
+        {
+          "abbr": "Mag-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-14",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING",
+        "evening"
+      ],
+      "text": "evening",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-11",
+      "remedies": [
+        {
+          "abbr": "Mez.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-15",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING",
+        "evening",
+        "before going to sleep"
+      ],
+      "text": "before going to sleep",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-14",
+      "remedies": [
+        {
+          "abbr": "Mag-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-16",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING",
+        "night"
+      ],
+      "text": "night",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-11",
+      "remedies": [
+        {
+          "abbr": "Kalm.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-17",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING",
+        "scratching amel."
+      ],
+      "text": "scratching amel.",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-11",
+      "remedies": [
+        {
+          "abbr": "Mag-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-18",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING",
+        "swallowing agg."
+      ],
+      "text": "swallowing agg.",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-11",
+      "remedies": [
+        {
+          "abbr": "Aur.",
+          "grade": 1
+        },
+        {
+          "abbr": "con.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-19",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING",
+        "extending to chest"
+      ],
+      "text": "extending to chest",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-11",
+      "remedies": [
+        {
+          "abbr": "Fl-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-20",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "ITCHING",
+        "extending to chest",
+        "eustachian tubes"
+      ],
+      "text": "eustachian tubes",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-19",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-21",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "LUMP in throat-pit"
+      ],
+      "text": "LUMP in throat-pit",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Lob.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-22",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "NUMBNESS"
+      ],
+      "text": "NUMBNESS",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Carb-an.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "olnd.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-23",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN"
+      ],
+      "text": "PAIN",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Bar-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "caps.",
+          "grade": 1
+        },
+        {
+          "abbr": "fago.",
+          "grade": 1
+        },
+        {
+          "abbr": "kreos.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "op.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        },
+        {
+          "abbr": "sul-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-24",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "morning"
+      ],
+      "text": "morning",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Phos.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-25",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Cervical glands"
+      ],
+      "text": "Cervical glands",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Arn.",
+          "grade": 1
+        },
+        {
+          "abbr": "Bell.",
+          "grade": 3
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        },
+        {
+          "abbr": "caps.",
+          "grade": 2
+        },
+        {
+          "abbr": "carb-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "hell.",
+          "grade": 1
+        },
+        {
+          "abbr": "hura.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "psor.",
+          "grade": 1
+        },
+        {
+          "abbr": "Sil.",
+          "grade": 3
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-26",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Cervical glands",
+        "night"
+      ],
+      "text": "night",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-25",
+      "remedies": [
+        {
+          "abbr": "Merc.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-27",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Cervical glands",
+        "coughing, when"
+      ],
+      "text": "coughing, when",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-25",
+      "remedies": [
+        {
+          "abbr": "Nat-m.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-28",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides"
+      ],
+      "text": "Sides",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Abrot.",
+          "grade": 1
+        },
+        {
+          "abbr": "alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "arg-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "bell.",
+          "grade": 2
+        },
+        {
+          "abbr": "calc-p.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "chin-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "cinnb.",
+          "grade": 1
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "crot-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "jac-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "kalm.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyss.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc-i-f.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "par.",
+          "grade": 2
+        },
+        {
+          "abbr": "phys.",
+          "grade": 1
+        },
+        {
+          "abbr": "psor.",
+          "grade": 1
+        },
+        {
+          "abbr": "sars.",
+          "grade": 1
+        },
+        {
+          "abbr": "sel.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 1
+        },
+        {
+          "abbr": "verat-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "vesp.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-29",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "left"
+      ],
+      "text": "left",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Sel.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-30",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "morning"
+      ],
+      "text": "morning",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Sars.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 1
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-31",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "forenoon"
+      ],
+      "text": "forenoon",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Fl-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-32",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "afternoon"
+      ],
+      "text": "afternoon",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "ir-f.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-33",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "night"
+      ],
+      "text": "night",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Vesp.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-34",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "bending head to right"
+      ],
+      "text": "bending head to right",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-35",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "blowing nose"
+      ],
+      "text": "blowing nose",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Merc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-36",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "motion, on"
+      ],
+      "text": "motion, on",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "colch.",
+          "grade": 2
+        },
+        {
+          "abbr": "ham.",
+          "grade": 1
+        },
+        {
+          "abbr": "phys.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-37",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "motion, on",
+        "cramping"
+      ],
+      "text": "cramping",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-36",
+      "remedies": [
+        {
+          "abbr": "Cimic.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-38",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "motion, on",
+        "of head"
+      ],
+      "text": "of head",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-36",
+      "remedies": [
+        {
+          "abbr": "Com.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-39",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "paroxysmal"
+      ],
+      "text": "paroxysmal",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Sel.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-40",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "pulsating"
+      ],
+      "text": "pulsating",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Manc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-41",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "rheumatic"
+      ],
+      "text": "rheumatic",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Calc-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "phys.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-42",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "turning head on"
+      ],
+      "text": "turning head on",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Arg-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "cinnb.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-43",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "turning head on",
+        "to right"
+      ],
+      "text": "to right",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-42",
+      "remedies": [
+        {
+          "abbr": "Arg-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "chin-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "psor.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-44",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "turning head on",
+        "painful side"
+      ],
+      "text": "painful side",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-42",
+      "remedies": [
+        {
+          "abbr": "Vesp.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-45",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "waking, on"
+      ],
+      "text": "waking, on",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Phys.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-46",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "extending to behind ear"
+      ],
+      "text": "extending to behind ear",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-28",
+      "remedies": [
+        {
+          "abbr": "Rhod.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-47",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "extending to behind ear",
+        "eye"
+      ],
+      "text": "eye",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-46",
+      "remedies": [
+        {
+          "abbr": "Sel.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-48",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "extending to behind ear",
+        "pectoral muscles"
+      ],
+      "text": "pectoral muscles",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-46",
+      "remedies": [
+        {
+          "abbr": "Ars.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-49",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "extending to behind ear",
+        "shoulder"
+      ],
+      "text": "shoulder",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-46",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "par.",
+          "grade": 1
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-50",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Sides",
+        "extending to behind ear",
+        "wrist"
+      ],
+      "text": "wrist",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-46",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-51",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Throat-pit"
+      ],
+      "text": "Throat-pit",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "lach.",
+          "grade": 2
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-52",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Throat-pit",
+        "drinking, when"
+      ],
+      "text": "drinking, when",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-51",
+      "remedies": [
+        {
+          "abbr": "Nit-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-53",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Throat-pit",
+        "hawking of mucus"
+      ],
+      "text": "hawking of mucus",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-51",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-54",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Thyroid gland"
+      ],
+      "text": "Thyroid gland",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Am-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "carb-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "cupr.",
+          "grade": 1
+        },
+        {
+          "abbr": "spig.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-55",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "Thyroid gland",
+        "moving head, on"
+      ],
+      "text": "moving head, on",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-54",
+      "remedies": [
+        {
+          "abbr": "Iod.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-56",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "burning, sides"
+      ],
+      "text": "burning, sides",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Alumn.",
+          "grade": 1
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "form.",
+          "grade": 1
+        },
+        {
+          "abbr": "grat.",
+          "grade": 1
+        },
+        {
+          "abbr": "ign.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc-i-f.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "stram.",
+          "grade": 1
+        },
+        {
+          "abbr": "tab.",
+          "grade": 1
+        },
+        {
+          "abbr": "vesp.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-57",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "burning, sides",
+        "right"
+      ],
+      "text": "right",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-56",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc-i-f.",
+          "grade": 1
+        },
+        {
+          "abbr": "vesp.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-472-58",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "burning, sides",
+        "left"
+      ],
+      "text": "left",
+      "page": 472,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P472",
+      "parentId": "external-throat-472-56",
+      "remedies": [
+        {
+          "abbr": "Berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "form.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-01",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "burning, sides",
+        "dinner, after"
+      ],
+      "text": "dinner, after",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-56",
+      "remedies": [
+        {
+          "abbr": "Grat.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-02",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "burning, sides",
+        "motion"
+      ],
+      "text": "motion",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-56",
+      "remedies": [
+        {
+          "abbr": "Stront.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-03",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "burning, sides",
+        "Cervical glands"
+      ],
+      "text": "Cervical glands",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-56",
+      "remedies": [
+        {
+          "abbr": "Bell.",
+          "grade": 1
+        },
+        {
+          "abbr": "Merc.",
+          "grade": 3
+        },
+        {
+          "abbr": "nit-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-04",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "burning, sides",
+        "Throat-pit"
+      ],
+      "text": "Throat-pit",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-56",
+      "remedies": [
+        {
+          "abbr": "Calc-p.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "elaps.",
+          "grade": 1
+        },
+        {
+          "abbr": "lach.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-05",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "burning, sides",
+        "Throat-pit",
+        "morning"
+      ],
+      "text": "morning",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-04",
+      "remedies": [
+        {
+          "abbr": "Elaps.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-06",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "crushed, as if"
+      ],
+      "text": "crushed, as if",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Sep.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-07",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "cutting, sides"
+      ],
+      "text": "cutting, sides",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-08",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "cutting, sides",
+        "left"
+      ],
+      "text": "left",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-07",
+      "remedies": [
+        {
+          "abbr": "Thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-09",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides"
+      ],
+      "text": "drawing, sides",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Alumn.",
+          "grade": 1
+        },
+        {
+          "abbr": "asaf.",
+          "grade": 1
+        },
+        {
+          "abbr": "bry.",
+          "grade": 2
+        },
+        {
+          "abbr": "caul.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "cic.",
+          "grade": 1
+        },
+        {
+          "abbr": "clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "crot-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "dulc.",
+          "grade": 1
+        },
+        {
+          "abbr": "grat.",
+          "grade": 1
+        },
+        {
+          "abbr": "hell.",
+          "grade": 1
+        },
+        {
+          "abbr": "indg.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "med.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "nux-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "seneg.",
+          "grade": 2
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        },
+        {
+          "abbr": "staph.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        },
+        {
+          "abbr": "teucr.",
+          "grade": 1
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-10",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "right"
+      ],
+      "text": "right",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "grat.",
+          "grade": 1
+        },
+        {
+          "abbr": "indg.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "nux-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "plat.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        },
+        {
+          "abbr": "staph.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-11",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "right",
+        "to lower jaw"
+      ],
+      "text": "to lower jaw",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-10",
+      "remedies": [
+        {
+          "abbr": "Indg.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-12",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "left"
+      ],
+      "text": "left",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Caul.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "cic.",
+          "grade": 1
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-13",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "morning"
+      ],
+      "text": "morning",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-14",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "morning",
+        "on waking"
+      ],
+      "text": "on waking",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-13",
+      "remedies": [
+        {
+          "abbr": "Thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-15",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "afternoon"
+      ],
+      "text": "afternoon",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "fl-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "kalm.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-16",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "bending head backward"
+      ],
+      "text": "bending head backward",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Cycl.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-17",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "bending head backward",
+        "forward"
+      ],
+      "text": "forward",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-16",
+      "remedies": [
+        {
+          "abbr": "Staph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-18",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "holding head erect"
+      ],
+      "text": "holding head erect",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-19",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "jerking left side"
+      ],
+      "text": "jerking left side",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Indg.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-20",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "lancinating"
+      ],
+      "text": "lancinating",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Indg.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-21",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "motion, on"
+      ],
+      "text": "motion, on",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Asaf.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 1
+        },
+        {
+          "abbr": "nux-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-22",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "sitting, while"
+      ],
+      "text": "sitting, while",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-23",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "turning head"
+      ],
+      "text": "turning head",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "crot-c.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-24",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "twitching"
+      ],
+      "text": "twitching",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Plat.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-25",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "walking in open air"
+      ],
+      "text": "walking in open air",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Camph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-26",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "extending to ear, behind"
+      ],
+      "text": "extending to ear, behind",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-09",
+      "remedies": [
+        {
+          "abbr": "Rhod.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-27",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "extending to ear, behind",
+        "limbs, into"
+      ],
+      "text": "limbs, into",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-26",
+      "remedies": [
+        {
+          "abbr": "Stram.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-28",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "extending to ear, behind",
+        "lower jaw"
+      ],
+      "text": "lower jaw",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-26",
+      "remedies": [
+        {
+          "abbr": "Indg.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-29",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "extending to ear, behind",
+        "shoulder"
+      ],
+      "text": "shoulder",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-26",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "led.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhod.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-30",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "drawing, sides",
+        "extending to ear, behind",
+        "upward"
+      ],
+      "text": "upward",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-26",
+      "remedies": [
+        {
+          "abbr": "Lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-31",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides"
+      ],
+      "text": "pressing, sides",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Arg-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "asaf.",
+          "grade": 1
+        },
+        {
+          "abbr": "bism.",
+          "grade": 1
+        },
+        {
+          "abbr": "cocc.",
+          "grade": 1
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "crot-t.",
+          "grade": 1
+        },
+        {
+          "abbr": "form.",
+          "grade": 1
+        },
+        {
+          "abbr": "kalm.",
+          "grade": 1
+        },
+        {
+          "abbr": "lach.",
+          "grade": 1
+        },
+        {
+          "abbr": "led.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 2
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "sabin.",
+          "grade": 1
+        },
+        {
+          "abbr": "sars.",
+          "grade": 2
+        },
+        {
+          "abbr": "staph.",
+          "grade": 1
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-32",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "intermittent"
+      ],
+      "text": "intermittent",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-31",
+      "remedies": [
+        {
+          "abbr": "Spong.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-33",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "motion amel."
+      ],
+      "text": "motion amel.",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-31",
+      "remedies": [
+        {
+          "abbr": "Led.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-34",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "talking, while"
+      ],
+      "text": "talking, while",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-31",
+      "remedies": [
+        {
+          "abbr": "Zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-35",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "turning head"
+      ],
+      "text": "turning head",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-31",
+      "remedies": [
+        {
+          "abbr": "Coloc.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-36",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "walking in open air"
+      ],
+      "text": "walking in open air",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-31",
+      "remedies": [
+        {
+          "abbr": "Arg-m.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-37",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "walking in open air",
+        "rapidly in open air amel."
+      ],
+      "text": "rapidly in open air amel.",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-36",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-38",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "extending behind ear"
+      ],
+      "text": "extending behind ear",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-31",
+      "remedies": [
+        {
+          "abbr": "Nat-s.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-39",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "Throat-pit"
+      ],
+      "text": "Throat-pit",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-31",
+      "remedies": [
+        {
+          "abbr": "Aesc.",
+          "grade": 1
+        },
+        {
+          "abbr": "anac.",
+          "grade": 1
+        },
+        {
+          "abbr": "Brom.",
+          "grade": 3
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "cic.",
+          "grade": 1
+        },
+        {
+          "abbr": "graph.",
+          "grade": 1
+        },
+        {
+          "abbr": "Lach.",
+          "grade": 3
+        },
+        {
+          "abbr": "lob.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "sarr.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-40",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "Throat-pit",
+        "anger, after"
+      ],
+      "text": "anger, after",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-39",
+      "remedies": [
+        {
+          "abbr": "Staph.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-41",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "Throat-pit",
+        "foreign body, as of"
+      ],
+      "text": "foreign body, as of",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-39",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-42",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "Throat-pit",
+        "inspiration, on"
+      ],
+      "text": "inspiration, on",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-39",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-43",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "Throat-pit",
+        "swallowing agg."
+      ],
+      "text": "swallowing agg.",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-39",
+      "remedies": [
+        {
+          "abbr": "Staph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-44",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "pressing, sides",
+        "Thyroid gland"
+      ],
+      "text": "Thyroid gland",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-31",
+      "remedies": [
+        {
+          "abbr": "Bar-c.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-45",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "shooting, sides (See Stitching)"
+      ],
+      "text": "shooting, sides (See Stitching)",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-23",
+      "remedies": []
+    },
+    {
+      "id": "external-throat-473-46",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "soreness"
+      ],
+      "text": "soreness",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Bar-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "bell.",
+          "grade": 2
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "chin-s.",
+          "grade": 2
+        },
+        {
+          "abbr": "clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "cob.",
+          "grade": 1
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "Lach.",
+          "grade": 3
+        },
+        {
+          "abbr": "med.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc-i-f.",
+          "grade": 1
+        },
+        {
+          "abbr": "nicc.",
+          "grade": 2
+        },
+        {
+          "abbr": "sul-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-47",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "soreness",
+        "forenoon"
+      ],
+      "text": "forenoon",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-46",
+      "remedies": [
+        {
+          "abbr": "Iod.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-48",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "soreness",
+        "motion, on"
+      ],
+      "text": "motion, on",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-46",
+      "remedies": [
+        {
+          "abbr": "Bry.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-49",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "soreness",
+        "turning head"
+      ],
+      "text": "turning head",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-46",
+      "remedies": [
+        {
+          "abbr": "Calc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-50",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "soreness",
+        "Cervical glands"
+      ],
+      "text": "Cervical glands",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-46",
+      "remedies": [
+        {
+          "abbr": "Aesc.",
+          "grade": 1
+        },
+        {
+          "abbr": "ail.",
+          "grade": 1
+        },
+        {
+          "abbr": "Bell.",
+          "grade": 3
+        },
+        {
+          "abbr": "canth.",
+          "grade": 1
+        },
+        {
+          "abbr": "clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 1
+        },
+        {
+          "abbr": "mur-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "phyt.",
+          "grade": 2
+        },
+        {
+          "abbr": "psor.",
+          "grade": 2
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 1
+        },
+        {
+          "abbr": "vesp.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-51",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "soreness",
+        "Thyroid gland"
+      ],
+      "text": "Thyroid gland",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-46",
+      "remedies": [
+        {
+          "abbr": "Ail.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "nicc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-52",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "sprain, as from a, in sides, left"
+      ],
+      "text": "sprain, as from a, in sides, left",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Con.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-53",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching"
+      ],
+      "text": "stitching",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "anac.",
+          "grade": 2
+        },
+        {
+          "abbr": "ant-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "chin.",
+          "grade": 1
+        },
+        {
+          "abbr": "colch.",
+          "grade": 1
+        },
+        {
+          "abbr": "kalm.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhus-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "tep.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-54",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "extending to ear"
+      ],
+      "text": "extending to ear",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-53",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "tep.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-55",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Sides"
+      ],
+      "text": "Sides",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-53",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "aur.",
+          "grade": 1
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "bor.",
+          "grade": 1
+        },
+        {
+          "abbr": "clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "form.",
+          "grade": 1
+        },
+        {
+          "abbr": "graph.",
+          "grade": 2
+        },
+        {
+          "abbr": "guai.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "kalm.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "rat.",
+          "grade": 1
+        },
+        {
+          "abbr": "sars.",
+          "grade": 2
+        },
+        {
+          "abbr": "spig.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        },
+        {
+          "abbr": "staph.",
+          "grade": 1
+        },
+        {
+          "abbr": "stry.",
+          "grade": 1
+        },
+        {
+          "abbr": "sul-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 2
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-56",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Sides",
+        "right"
+      ],
+      "text": "right",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-55",
+      "remedies": [
+        {
+          "abbr": "Carb-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-57",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Sides",
+        "morning"
+      ],
+      "text": "morning",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-55",
+      "remedies": [
+        {
+          "abbr": "Thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-58",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Sides",
+        "afternoon"
+      ],
+      "text": "afternoon",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-55",
+      "remedies": [
+        {
+          "abbr": "Canth.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-59",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Sides",
+        "evening"
+      ],
+      "text": "evening",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-55",
+      "remedies": [
+        {
+          "abbr": "Clem.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-60",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Sides",
+        "night"
+      ],
+      "text": "night",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-55",
+      "remedies": [
+        {
+          "abbr": "Kalm.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-61",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Sides",
+        "swallowing amel."
+      ],
+      "text": "swallowing amel.",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-55",
+      "remedies": [
+        {
+          "abbr": "Spong.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-62",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Sides",
+        "turning head"
+      ],
+      "text": "turning head",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-55",
+      "remedies": [
+        {
+          "abbr": "Coc-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-473-63",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Sides",
+        "extending to arms"
+      ],
+      "text": "extending to arms",
+      "page": 473,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P473",
+      "parentId": "external-throat-473-55",
+      "remedies": [
+        {
+          "abbr": "Berb.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-01",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Throat-pit"
+      ],
+      "text": "Throat-pit",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-473-53",
+      "remedies": [
+        {
+          "abbr": "Ran-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-02",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Throat-pit",
+        "inspiration, on"
+      ],
+      "text": "inspiration, on",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-01",
+      "remedies": [
+        {
+          "abbr": "Thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-03",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "stitching",
+        "Thyroid gland"
+      ],
+      "text": "Thyroid gland",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-473-53",
+      "remedies": [
+        {
+          "abbr": "Am-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-04",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing"
+      ],
+      "text": "tearing",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-472-23",
+      "remedies": [
+        {
+          "abbr": "Aeth.",
+          "grade": 1
+        },
+        {
+          "abbr": "bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "carb-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "par.",
+          "grade": 1
+        },
+        {
+          "abbr": "tep.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-05",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides"
+      ],
+      "text": "Sides",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-04",
+      "remedies": [
+        {
+          "abbr": "Aeth.",
+          "grade": 1
+        },
+        {
+          "abbr": "anac.",
+          "grade": 1
+        },
+        {
+          "abbr": "aur.",
+          "grade": 2
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "Bry.",
+          "grade": 3
+        },
+        {
+          "abbr": "calc.",
+          "grade": 1
+        },
+        {
+          "abbr": "caps.",
+          "grade": 2
+        },
+        {
+          "abbr": "carb-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "grat.",
+          "grade": 1
+        },
+        {
+          "abbr": "indg.",
+          "grade": 1
+        },
+        {
+          "abbr": "iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "rat.",
+          "grade": 1
+        },
+        {
+          "abbr": "sabin.",
+          "grade": 1
+        },
+        {
+          "abbr": "sel.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarax.",
+          "grade": 1
+        },
+        {
+          "abbr": "teucr.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-06",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "right"
+      ],
+      "text": "right",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Aeth.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-07",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "left"
+      ],
+      "text": "left",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Sel.",
+          "grade": 2
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-08",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "morning"
+      ],
+      "text": "morning",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-09",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "evening"
+      ],
+      "text": "evening",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Olnd.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-10",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "night"
+      ],
+      "text": "night",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Olnd.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-11",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "motion, on"
+      ],
+      "text": "motion, on",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Carb-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        },
+        {
+          "abbr": "verat.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-12",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "paroxysmal"
+      ],
+      "text": "paroxysmal",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Sel.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-13",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "pressure amel."
+      ],
+      "text": "pressure amel.",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-14",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "rheumatic"
+      ],
+      "text": "rheumatic",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Berb.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-15",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "walking, on"
+      ],
+      "text": "walking, on",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Canth.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-16",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "extending to ear"
+      ],
+      "text": "extending to ear",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-05",
+      "remedies": [
+        {
+          "abbr": "Mez.",
+          "grade": 1
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-17",
+      "chapterId": "external-throat",
+      "depth": 4,
+      "path": [
+        "EXTERNAL THROAT",
+        "PAIN",
+        "tearing",
+        "Sides",
+        "extending to ear",
+        "occiput"
+      ],
+      "text": "occiput",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-16",
+      "remedies": [
+        {
+          "abbr": "Berb.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-18",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "PARALYSIS"
+      ],
+      "text": "PARALYSIS",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Gels.",
+          "grade": 1
+        },
+        {
+          "abbr": "spig.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-19",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PARALYSIS",
+        "diphtheria, after"
+      ],
+      "text": "diphtheria, after",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-18",
+      "remedies": [
+        {
+          "abbr": "Lac-c.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-20",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PARALYSIS",
+        "sterno-mastoid"
+      ],
+      "text": "sterno-mastoid",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-18",
+      "remedies": [
+        {
+          "abbr": "Plb.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-21",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "PERSPIRATION"
+      ],
+      "text": "PERSPIRATION",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "bell.",
+          "grade": 1
+        },
+        {
+          "abbr": "cann-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "cham.",
+          "grade": 1
+        },
+        {
+          "abbr": "clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "coff.",
+          "grade": 1
+        },
+        {
+          "abbr": "eupho.",
+          "grade": 1
+        },
+        {
+          "abbr": "ip.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "Mang.",
+          "grade": 3
+        },
+        {
+          "abbr": "nux-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "par.",
+          "grade": 1
+        },
+        {
+          "abbr": "petr.",
+          "grade": 1
+        },
+        {
+          "abbr": "Rhus-t.",
+          "grade": 3
+        },
+        {
+          "abbr": "samb.",
+          "grade": 1
+        },
+        {
+          "abbr": "spig.",
+          "grade": 1
+        },
+        {
+          "abbr": "Stann.",
+          "grade": 3
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-22",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PERSPIRATION",
+        "evening"
+      ],
+      "text": "evening",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-21",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-23",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PERSPIRATION",
+        "evening",
+        "6 to 9 p.m."
+      ],
+      "text": "6 to 9 p.m.",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-22",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-24",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PERSPIRATION",
+        "midnight"
+      ],
+      "text": "midnight",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-21",
+      "remedies": [
+        {
+          "abbr": "Rhus-t.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-25",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PERSPIRATION",
+        "midnight",
+        "on waking"
+      ],
+      "text": "on waking",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-24",
+      "remedies": [
+        {
+          "abbr": "Mang.",
+          "grade": 1
+        },
+        {
+          "abbr": "nit-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-26",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "PULSATION, carotids"
+      ],
+      "text": "PULSATION, carotids",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Arg-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "aur.",
+          "grade": 2
+        },
+        {
+          "abbr": "bad.",
+          "grade": 2
+        },
+        {
+          "abbr": "Bell.",
+          "grade": 3
+        },
+        {
+          "abbr": "bry.",
+          "grade": 2
+        },
+        {
+          "abbr": "cact.",
+          "grade": 2
+        },
+        {
+          "abbr": "calc-p.",
+          "grade": 1
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        },
+        {
+          "abbr": "chin.",
+          "grade": 1
+        },
+        {
+          "abbr": "cocc.",
+          "grade": 1
+        },
+        {
+          "abbr": "colch.",
+          "grade": 1
+        },
+        {
+          "abbr": "cupr.",
+          "grade": 1
+        },
+        {
+          "abbr": "elaps.",
+          "grade": 1
+        },
+        {
+          "abbr": "gels.",
+          "grade": 2
+        },
+        {
+          "abbr": "glon.",
+          "grade": 2
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "hyos.",
+          "grade": 1
+        },
+        {
+          "abbr": "hyper.",
+          "grade": 1
+        },
+        {
+          "abbr": "lact-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "meli.",
+          "grade": 1
+        },
+        {
+          "abbr": "op.",
+          "grade": 2
+        },
+        {
+          "abbr": "phos.",
+          "grade": 1
+        },
+        {
+          "abbr": "phys.",
+          "grade": 1
+        },
+        {
+          "abbr": "rumx.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "sol-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "spig.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        },
+        {
+          "abbr": "stram.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 2
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        },
+        {
+          "abbr": "verat-v.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-27",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PULSATION, carotids",
+        "excitement, from"
+      ],
+      "text": "excitement, from",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-26",
+      "remedies": [
+        {
+          "abbr": "Bad.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-28",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PULSATION, carotids",
+        "Glands"
+      ],
+      "text": "Glands",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-26",
+      "remedies": [
+        {
+          "abbr": "Am-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "bell.",
+          "grade": 1
+        },
+        {
+          "abbr": "lach.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-29",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "PULSATION, carotids",
+        "Sides"
+      ],
+      "text": "Sides",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-26",
+      "remedies": [
+        {
+          "abbr": "Cycl.",
+          "grade": 1
+        },
+        {
+          "abbr": "gent-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "hura.",
+          "grade": 1
+        },
+        {
+          "abbr": "lact-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "sars.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        },
+        {
+          "abbr": "sumb.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-30",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "PULSATION, carotids",
+        "Sides",
+        "evening"
+      ],
+      "text": "evening",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-29",
+      "remedies": [
+        {
+          "abbr": "Cycl.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-31",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "SENSITIVE to slightest touch"
+      ],
+      "text": "SENSITIVE to slightest touch",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Lac-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "Lach.",
+          "grade": 3
+        },
+        {
+          "abbr": "nicc.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-32",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "SPASMS sides of neck"
+      ],
+      "text": "SPASMS sides of neck",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Carb-ac.",
+          "grade": 2
+        },
+        {
+          "abbr": "med.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-33",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "SPOTS"
+      ],
+      "text": "SPOTS",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Ars.",
+          "grade": 1
+        },
+        {
+          "abbr": "bell.",
+          "grade": 1
+        },
+        {
+          "abbr": "bry.",
+          "grade": 1
+        },
+        {
+          "abbr": "carb-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "cinnb.",
+          "grade": 1
+        },
+        {
+          "abbr": "cocc.",
+          "grade": 1
+        },
+        {
+          "abbr": "iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "lach.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 2
+        },
+        {
+          "abbr": "stann.",
+          "grade": 1
+        },
+        {
+          "abbr": "vip.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-34",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "STIFFNESS of sides"
+      ],
+      "text": "STIFFNESS of sides",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Aesc.",
+          "grade": 1
+        },
+        {
+          "abbr": "anac.",
+          "grade": 1
+        },
+        {
+          "abbr": "asc-t.",
+          "grade": 1
+        },
+        {
+          "abbr": "bell.",
+          "grade": 2
+        },
+        {
+          "abbr": "benz-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "Bry.",
+          "grade": 3
+        },
+        {
+          "abbr": "calc.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "dig.",
+          "grade": 2
+        },
+        {
+          "abbr": "guai.",
+          "grade": 2
+        },
+        {
+          "abbr": "hura.",
+          "grade": 1
+        },
+        {
+          "abbr": "kreos.",
+          "grade": 1
+        },
+        {
+          "abbr": "lachn.",
+          "grade": 2
+        },
+        {
+          "abbr": "laur.",
+          "grade": 1
+        },
+        {
+          "abbr": "led.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "mang.",
+          "grade": 2
+        },
+        {
+          "abbr": "merc-i-f.",
+          "grade": 1
+        },
+        {
+          "abbr": "mez.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-a.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "nux-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "petr.",
+          "grade": 1
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "phys.",
+          "grade": 1
+        },
+        {
+          "abbr": "phyt.",
+          "grade": 1
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        },
+        {
+          "abbr": "sec.",
+          "grade": 1
+        },
+        {
+          "abbr": "sil.",
+          "grade": 2
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        },
+        {
+          "abbr": "squil.",
+          "grade": 1
+        },
+        {
+          "abbr": "stry.",
+          "grade": 2
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        },
+        {
+          "abbr": "zing.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-35",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "STIFFNESS of sides",
+        "right"
+      ],
+      "text": "right",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-34",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 3
+        },
+        {
+          "abbr": "chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "lyss.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "petr.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-36",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "STIFFNESS of sides",
+        "left"
+      ],
+      "text": "left",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-34",
+      "remedies": [
+        {
+          "abbr": "Bell.",
+          "grade": 2
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "coloc.",
+          "grade": 1
+        },
+        {
+          "abbr": "hura.",
+          "grade": 1
+        },
+        {
+          "abbr": "kreos.",
+          "grade": 1
+        },
+        {
+          "abbr": "laur.",
+          "grade": 1
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        },
+        {
+          "abbr": "stry.",
+          "grade": 2
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-37",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "STIFFNESS of sides",
+        "morning"
+      ],
+      "text": "morning",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-34",
+      "remedies": [
+        {
+          "abbr": "Chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-38",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING"
+      ],
+      "text": "SWELLING",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Aesc.",
+          "grade": 1
+        },
+        {
+          "abbr": "ail.",
+          "grade": 2
+        },
+        {
+          "abbr": "am-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "am-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "anan.",
+          "grade": 1
+        },
+        {
+          "abbr": "apis.",
+          "grade": 2
+        },
+        {
+          "abbr": "bell.",
+          "grade": 2
+        },
+        {
+          "abbr": "cann-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "crot-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "ferr.",
+          "grade": 1
+        },
+        {
+          "abbr": "hyper.",
+          "grade": 1
+        },
+        {
+          "abbr": "iod.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 1
+        },
+        {
+          "abbr": "Lyc.",
+          "grade": 3
+        },
+        {
+          "abbr": "merc.",
+          "grade": 2
+        },
+        {
+          "abbr": "op.",
+          "grade": 1
+        },
+        {
+          "abbr": "Rhus-t.",
+          "grade": 3
+        },
+        {
+          "abbr": "rhus-v.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        },
+        {
+          "abbr": "Tarent.",
+          "grade": 3
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-39",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "speaking loud, when"
+      ],
+      "text": "speaking loud, when",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-38",
+      "remedies": [
+        {
+          "abbr": "Iod.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-40",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Cervical glands"
+      ],
+      "text": "Cervical glands",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-38",
+      "remedies": [
+        {
+          "abbr": "Aesc.",
+          "grade": 1
+        },
+        {
+          "abbr": "agar.",
+          "grade": 2
+        },
+        {
+          "abbr": "alum.",
+          "grade": 2
+        },
+        {
+          "abbr": "alumn.",
+          "grade": 2
+        },
+        {
+          "abbr": "am-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "am-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "ant-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "ant-t.",
+          "grade": 1
+        },
+        {
+          "abbr": "apis.",
+          "grade": 2
+        },
+        {
+          "abbr": "arn.",
+          "grade": 1
+        },
+        {
+          "abbr": "Arum-t.",
+          "grade": 3
+        },
+        {
+          "abbr": "Bar-c.",
+          "grade": 3
+        },
+        {
+          "abbr": "Bar-m.",
+          "grade": 3
+        },
+        {
+          "abbr": "Bell.",
+          "grade": 3
+        },
+        {
+          "abbr": "bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "calc-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "Calc.",
+          "grade": 3
+        },
+        {
+          "abbr": "camph.",
+          "grade": 1
+        },
+        {
+          "abbr": "canth.",
+          "grade": 1
+        },
+        {
+          "abbr": "carb-an.",
+          "grade": 2
+        },
+        {
+          "abbr": "carb-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "carb-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "cham.",
+          "grade": 2
+        },
+        {
+          "abbr": "cinnb.",
+          "grade": 1
+        },
+        {
+          "abbr": "Cist.",
+          "grade": 3
+        },
+        {
+          "abbr": "con.",
+          "grade": 2
+        },
+        {
+          "abbr": "cupr.",
+          "grade": 1
+        },
+        {
+          "abbr": "dulc.",
+          "grade": 2
+        },
+        {
+          "abbr": "ferr-i.",
+          "grade": 1
+        },
+        {
+          "abbr": "ferr.",
+          "grade": 1
+        },
+        {
+          "abbr": "Graph.",
+          "grade": 3
+        },
+        {
+          "abbr": "hell.",
+          "grade": 2
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "ign.",
+          "grade": 1
+        },
+        {
+          "abbr": "iod.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "Kali-c.",
+          "grade": 3
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "kreos.",
+          "grade": 1
+        },
+        {
+          "abbr": "lach.",
+          "grade": 2
+        },
+        {
+          "abbr": "lap-a.",
+          "grade": 2
+        },
+        {
+          "abbr": "led.",
+          "grade": 1
+        },
+        {
+          "abbr": "lith.",
+          "grade": 2
+        },
+        {
+          "abbr": "Lyc.",
+          "grade": 3
+        },
+        {
+          "abbr": "mag-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "merc-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "Merc.",
+          "grade": 3
+        },
+        {
+          "abbr": "mur-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 2
+        },
+        {
+          "abbr": "nit-ac.",
+          "grade": 2
+        },
+        {
+          "abbr": "phos.",
+          "grade": 2
+        },
+        {
+          "abbr": "phyt.",
+          "grade": 2
+        },
+        {
+          "abbr": "psor.",
+          "grade": 2
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        },
+        {
+          "abbr": "Rhus-t.",
+          "grade": 3
+        },
+        {
+          "abbr": "sep.",
+          "grade": 2
+        },
+        {
+          "abbr": "Sil.",
+          "grade": 3
+        },
+        {
+          "abbr": "spig.",
+          "grade": 2
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        },
+        {
+          "abbr": "Staph.",
+          "grade": 3
+        },
+        {
+          "abbr": "sul-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "Sulph.",
+          "grade": 3
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 1
+        },
+        {
+          "abbr": "tep.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 2
+        },
+        {
+          "abbr": "tub.",
+          "grade": 2
+        },
+        {
+          "abbr": "vesp.",
+          "grade": 1
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-41",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Cervical glands",
+        "evening agg."
+      ],
+      "text": "evening agg.",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-40",
+      "remedies": [
+        {
+          "abbr": "Kali-c.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-42",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Cervical glands",
+        "hard"
+      ],
+      "text": "hard",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-40",
+      "remedies": [
+        {
+          "abbr": "Bar-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        },
+        {
+          "abbr": "Con.",
+          "grade": 3
+        },
+        {
+          "abbr": "iod.",
+          "grade": 2
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 1
+        },
+        {
+          "abbr": "sars.",
+          "grade": 2
+        },
+        {
+          "abbr": "Sil.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-43",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Cervical glands",
+        "suppurative"
+      ],
+      "text": "suppurative",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-40",
+      "remedies": [
+        {
+          "abbr": "Calc.",
+          "grade": 3
+        },
+        {
+          "abbr": "cist.",
+          "grade": 2
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "lith.",
+          "grade": 2
+        },
+        {
+          "abbr": "Merc.",
+          "grade": 3
+        },
+        {
+          "abbr": "nit-ac.",
+          "grade": 2
+        },
+        {
+          "abbr": "Sil.",
+          "grade": 3
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 2
+        },
+        {
+          "abbr": "tub.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-44",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Cervical glands",
+        "extending to shoulder"
+      ],
+      "text": "extending to shoulder",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-40",
+      "remedies": [
+        {
+          "abbr": "Graph.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-474-45",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Sides"
+      ],
+      "text": "Sides",
+      "page": 474,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P474",
+      "parentId": "external-throat-474-38",
+      "remedies": [
+        {
+          "abbr": "Ail.",
+          "grade": 2
+        },
+        {
+          "abbr": "alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "am-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "apis.",
+          "grade": 2
+        },
+        {
+          "abbr": "Bell.",
+          "grade": 3
+        },
+        {
+          "abbr": "calc.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "glon.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-ma.",
+          "grade": 1
+        },
+        {
+          "abbr": "lach.",
+          "grade": 2
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "merc-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "nit-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "Rhus-t.",
+          "grade": 3
+        },
+        {
+          "abbr": "sars.",
+          "grade": 2
+        },
+        {
+          "abbr": "sil.",
+          "grade": 1
+        },
+        {
+          "abbr": "spig.",
+          "grade": 1
+        },
+        {
+          "abbr": "stry.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        },
+        {
+          "abbr": "vesp.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-01",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Thyroid gland"
+      ],
+      "text": "Thyroid gland",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-474-38",
+      "remedies": [
+        {
+          "abbr": "Ail.",
+          "grade": 1
+        },
+        {
+          "abbr": "ars.",
+          "grade": 1
+        },
+        {
+          "abbr": "aur-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "carb-an.",
+          "grade": 2
+        },
+        {
+          "abbr": "caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-i.",
+          "grade": 2
+        },
+        {
+          "abbr": "nat-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "nit-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "ol-j.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-02",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Thyroid gland",
+        "right"
+      ],
+      "text": "right",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-01",
+      "remedies": [
+        {
+          "abbr": "Merc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-03",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Thyroid gland",
+        "right",
+        "sensation of"
+      ],
+      "text": "sensation of",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-02",
+      "remedies": [
+        {
+          "abbr": "Mag-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-04",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "SWELLING",
+        "Veins"
+      ],
+      "text": "Veins",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-474-38",
+      "remedies": [
+        {
+          "abbr": "Hyos.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "op.",
+          "grade": 1
+        },
+        {
+          "abbr": "stry.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-05",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION"
+      ],
+      "text": "TENSION",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "mag-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "nux-m.",
+          "grade": 2
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-06",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides"
+      ],
+      "text": "Sides",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-05",
+      "remedies": [
+        {
+          "abbr": "Agar.",
+          "grade": 1
+        },
+        {
+          "abbr": "arg-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "bar-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "bell.",
+          "grade": 1
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "chel.",
+          "grade": 2
+        },
+        {
+          "abbr": "dig.",
+          "grade": 2
+        },
+        {
+          "abbr": "iod.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "kreos.",
+          "grade": 1
+        },
+        {
+          "abbr": "laur.",
+          "grade": 1
+        },
+        {
+          "abbr": "mag-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "med.",
+          "grade": 2
+        },
+        {
+          "abbr": "meph.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "plb.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhod.",
+          "grade": 2
+        },
+        {
+          "abbr": "sars.",
+          "grade": 1
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 2
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-07",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "right"
+      ],
+      "text": "right",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 3
+        },
+        {
+          "abbr": "spong.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-08",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "left"
+      ],
+      "text": "left",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-09",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "morning"
+      ],
+      "text": "morning",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Coc-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-10",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "evening"
+      ],
+      "text": "evening",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Rat.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-11",
+      "chapterId": "external-throat",
+      "depth": 3,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "evening",
+        "while standing"
+      ],
+      "text": "while standing",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-10",
+      "remedies": [
+        {
+          "abbr": "Rat.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-12",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "night"
+      ],
+      "text": "night",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Staph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-13",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "convulsive"
+      ],
+      "text": "convulsive",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Agar.",
+          "grade": 1
+        },
+        {
+          "abbr": "raph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-14",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "lying on side"
+      ],
+      "text": "lying on side",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-15",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "moving head, on"
+      ],
+      "text": "moving head, on",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "graph.",
+          "grade": 1
+        },
+        {
+          "abbr": "sars.",
+          "grade": 1
+        },
+        {
+          "abbr": "verat.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-16",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "painful"
+      ],
+      "text": "painful",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-17",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "rheumatic"
+      ],
+      "text": "rheumatic",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Iod.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-18",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "swallowing, on"
+      ],
+      "text": "swallowing, on",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Colch.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-19",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "waking, on"
+      ],
+      "text": "waking, on",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Coc-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-20",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TENSION",
+        "Sides",
+        "walking, after"
+      ],
+      "text": "walking, after",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-06",
+      "remedies": [
+        {
+          "abbr": "Nat-m.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-21",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "TORTICOLLIS"
+      ],
+      "text": "TORTICOLLIS",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Ars.",
+          "grade": 1
+        },
+        {
+          "abbr": "asar.",
+          "grade": 1
+        },
+        {
+          "abbr": "calc.",
+          "grade": 2
+        },
+        {
+          "abbr": "caul.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "cina.",
+          "grade": 1
+        },
+        {
+          "abbr": "colch.",
+          "grade": 2
+        },
+        {
+          "abbr": "cupr.",
+          "grade": 2
+        },
+        {
+          "abbr": "dulc.",
+          "grade": 1
+        },
+        {
+          "abbr": "eup-pur.",
+          "grade": 1
+        },
+        {
+          "abbr": "graph.",
+          "grade": 2
+        },
+        {
+          "abbr": "hura.",
+          "grade": 1
+        },
+        {
+          "abbr": "hyos.",
+          "grade": 2
+        },
+        {
+          "abbr": "Lachn.",
+          "grade": 3
+        },
+        {
+          "abbr": "lact-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "Lyc.",
+          "grade": 3
+        },
+        {
+          "abbr": "nux-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "Phos.",
+          "grade": 3
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 2
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-22",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "TORTICOLLIS",
+        "chin drawn to sternum"
+      ],
+      "text": "chin drawn to sternum",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-21",
+      "remedies": [
+        {
+          "abbr": "Cann-s.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-23",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "TORTICOLLIS",
+        "drawn to right"
+      ],
+      "text": "drawn to right",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-21",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "cupr.",
+          "grade": 2
+        },
+        {
+          "abbr": "lachn.",
+          "grade": 2
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-24",
+      "chapterId": "external-throat",
+      "depth": 2,
+      "path": [
+        "EXTERNAL THROAT",
+        "TORTICOLLIS",
+        "drawn to right",
+        "to left"
+      ],
+      "text": "to left",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-23",
+      "remedies": [
+        {
+          "abbr": "Asar.",
+          "grade": 1
+        },
+        {
+          "abbr": "caul.",
+          "grade": 1
+        },
+        {
+          "abbr": "Lyc.",
+          "grade": 3
+        },
+        {
+          "abbr": "nux-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "Phos.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-25",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "TUMORS, side"
+      ],
+      "text": "TUMORS, side",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Brom.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-26",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "TUMORS, side",
+        "cystic"
+      ],
+      "text": "cystic",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-25",
+      "remedies": [
+        {
+          "abbr": "Brom.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-27",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "TUMORS, side",
+        "fatty"
+      ],
+      "text": "fatty",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-25",
+      "remedies": [
+        {
+          "abbr": "Bar-c.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-28",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "TUMORS, side",
+        "recurrent fibroid"
+      ],
+      "text": "recurrent fibroid",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-25",
+      "remedies": [
+        {
+          "abbr": "Sil.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-29",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "TWITCHING"
+      ],
+      "text": "TWITCHING",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Agar.",
+          "grade": 2
+        },
+        {
+          "abbr": "asaf.",
+          "grade": 1
+        },
+        {
+          "abbr": "bism.",
+          "grade": 1
+        },
+        {
+          "abbr": "carb-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "crot-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "mez.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-30",
+      "chapterId": "external-throat",
+      "depth": 1,
+      "path": [
+        "EXTERNAL THROAT",
+        "TWITCHING",
+        "from left side of the neck to the left side of the throat"
+      ],
+      "text": "from left side of the neck to the left side of the throat",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": "external-throat-475-29",
+      "remedies": [
+        {
+          "abbr": "Agar.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-31",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "ULCERS"
+      ],
+      "text": "ULCERS",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Ars.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "sil.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-32",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "UNCOVERING throat agg."
+      ],
+      "text": "UNCOVERING throat agg.",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "Hep.",
+          "grade": 3
+        },
+        {
+          "abbr": "kali-ar.",
+          "grade": 2
+        },
+        {
+          "abbr": "Kali-c.",
+          "grade": 3
+        },
+        {
+          "abbr": "merc.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-m.",
+          "grade": 1
+        },
+        {
+          "abbr": "nat-s.",
+          "grade": 2
+        },
+        {
+          "abbr": "Nux-v.",
+          "grade": 3
+        },
+        {
+          "abbr": "phos.",
+          "grade": 2
+        },
+        {
+          "abbr": "Rhus-t.",
+          "grade": 3
+        },
+        {
+          "abbr": "rumx.",
+          "grade": 2
+        },
+        {
+          "abbr": "Sil.",
+          "grade": 3
+        },
+        {
+          "abbr": "spong.",
+          "grade": 2
+        },
+        {
+          "abbr": "Squil.",
+          "grade": 3
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 2
+        },
+        {
+          "abbr": "Zinc.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "external-throat-475-33",
+      "chapterId": "external-throat",
+      "depth": 0,
+      "path": [
+        "EXTERNAL THROAT",
+        "WARTS"
+      ],
+      "text": "WARTS",
+      "page": 475,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0470.htm#P475",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Nit-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "sil.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    }
+  ]
+}

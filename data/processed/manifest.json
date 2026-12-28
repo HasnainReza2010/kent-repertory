@@ -2,8 +2,15 @@
   "parserVersion": "0.1.0",
   "indexUrl": "http://homeoint.org/books/kentrep/index.htm",
   "indexChapterCount": 38,
-  "scope": "partial",
+  "scope": "full",
   "chapters": [
+    {
+      "id": "mind",
+      "name": "Mind",
+      "slug": "mind",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentmind.htm",
+      "rubricCount": 4356
+    },
     {
       "id": "vertigo",
       "name": "Vertigo",
@@ -12,25 +19,270 @@
       "rubricCount": 430
     },
     {
+      "id": "head",
+      "name": "Head",
+      "slug": "head",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kenthead.htm",
+      "rubricCount": 6331
+    },
+    {
+      "id": "eye",
+      "name": "Eye",
+      "slug": "eye",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kenteye.htm",
+      "rubricCount": 1693
+    },
+    {
+      "id": "vision",
+      "name": "Vision",
+      "slug": "vision",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentvisi.htm",
+      "rubricCount": 880
+    },
+    {
+      "id": "ear",
+      "name": "Ear",
+      "slug": "ear",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentear.htm",
+      "rubricCount": 1849
+    },
+    {
       "id": "hearing",
       "name": "Hearing",
       "slug": "hearing",
       "sourceUrl": "http://homeoint.org/books/kentrep/kenthear.htm",
       "rubricCount": 145
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "slug": "nose",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentnose.htm",
+      "rubricCount": 1430
+    },
+    {
+      "id": "face",
+      "name": "Face",
+      "slug": "face",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentface.htm",
+      "rubricCount": 1987
+    },
+    {
+      "id": "mouth",
+      "name": "Mouth",
+      "slug": "mouth",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentmout.htm",
+      "rubricCount": 1534
+    },
+    {
+      "id": "teeth",
+      "name": "Teeth",
+      "slug": "teeth",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentteet.htm",
+      "rubricCount": 753
+    },
+    {
+      "id": "throat",
+      "name": "Throat",
+      "slug": "throat",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentthro.htm",
+      "rubricCount": 982
+    },
+    {
+      "id": "external-throat",
+      "name": "External throat",
+      "slug": "external-throat",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentexth.htm",
+      "rubricCount": 247
+    },
+    {
+      "id": "stomach",
+      "name": "Stomach",
+      "slug": "stomach",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentstom.htm",
+      "rubricCount": 2939
+    },
+    {
+      "id": "abdomen",
+      "name": "Abdomen",
+      "slug": "abdomen",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentabdo.htm",
+      "rubricCount": 3275
+    },
+    {
+      "id": "rectum",
+      "name": "Rectum",
+      "slug": "rectum",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentrect.htm",
+      "rubricCount": 1218
+    },
+    {
+      "id": "stool",
+      "name": "Stool",
+      "slug": "stool",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentstoo.htm",
+      "rubricCount": 224
+    },
+    {
+      "id": "urinary-organs",
+      "name": "Urinary organs",
+      "slug": "urinary-organs",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kenturor.htm",
+      "rubricCount": 38
+    },
+    {
+      "id": "bladder",
+      "name": "Bladder",
+      "slug": "bladder",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentblad.htm",
+      "rubricCount": 704
+    },
+    {
+      "id": "kidneys",
+      "name": "Kidneys",
+      "slug": "kidneys",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentkidn.htm",
+      "rubricCount": 258
+    },
+    {
+      "id": "prostate-gland",
+      "name": "Prostate gland",
+      "slug": "prostate-gland",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentpros.htm",
+      "rubricCount": 57
+    },
+    {
+      "id": "urethra",
+      "name": "Urethra",
+      "slug": "urethra",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kenturet.htm",
+      "rubricCount": 562
+    },
+    {
+      "id": "urine",
+      "name": "Urine",
+      "slug": "urine",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kenturin.htm",
+      "rubricCount": 382
+    },
+    {
+      "id": "genitalia-male",
+      "name": "Genitalia male",
+      "slug": "genitalia-male",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentgenm.htm",
+      "rubricCount": 1059
+    },
+    {
+      "id": "genitalia-female",
+      "name": "Genitalia female",
+      "slug": "genitalia-female",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentgenf.htm",
+      "rubricCount": 1354
+    },
+    {
+      "id": "larynx-and-trachea",
+      "name": "Larynx and trachea",
+      "slug": "larynx-and-trachea",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentlary.htm",
+      "rubricCount": 689
+    },
+    {
+      "id": "respiration",
+      "name": "Respiration",
+      "slug": "respiration",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentresp.htm",
+      "rubricCount": 677
+    },
+    {
+      "id": "cough",
+      "name": "Cough",
+      "slug": "cough",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentcoug.htm",
+      "rubricCount": 1454
+    },
+    {
+      "id": "expectoration",
+      "name": "Expectoration",
+      "slug": "expectoration",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentexpe.htm",
+      "rubricCount": 339
+    },
+    {
+      "id": "chest",
+      "name": "Chest",
+      "slug": "chest",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentches.htm",
+      "rubricCount": 3163
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "slug": "back",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentback.htm",
+      "rubricCount": 3590
+    },
+    {
+      "id": "extremities",
+      "name": "Extremities",
+      "slug": "extremities",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentextr.htm",
+      "rubricCount": 15279
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep",
+      "slug": "sleep",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentslee.htm",
+      "rubricCount": 990
+    },
+    {
+      "id": "chill",
+      "name": "Chill",
+      "slug": "chill",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentchil.htm",
+      "rubricCount": 706
+    },
+    {
+      "id": "fever",
+      "name": "Fever",
+      "slug": "fever",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentfeve.htm",
+      "rubricCount": 543
+    },
+    {
+      "id": "perspiration",
+      "name": "Perspiration",
+      "slug": "perspiration",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentpers.htm",
+      "rubricCount": 363
+    },
+    {
+      "id": "skin",
+      "name": "Skin",
+      "slug": "skin",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentskin.htm",
+      "rubricCount": 1143
+    },
+    {
+      "id": "generalities",
+      "name": "Generalities",
+      "slug": "generalities",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentgene.htm",
+      "rubricCount": 1984
     }
   ],
   "totals": {
-    "chapters": 2,
-    "rubrics": 575,
-    "remedies": 5044,
+    "chapters": 38,
+    "rubrics": 65607,
+    "remedies": 447776,
     "gradeHistogram": {
-      "1": 3306,
-      "2": 1434,
-      "3": 304
+      "1": 292328,
+      "2": 121683,
+      "3": 33765
     }
   },
   "parseReport": {
     "file": "parse-report.json",
-    "itemCount": 6
+    "itemCount": 1119
   }
 }

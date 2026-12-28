@@ -1,0 +1,1917 @@
+{
+  "chapter": {
+    "id": "prostate-gland",
+    "name": "Prostate gland",
+    "slug": "prostate-gland",
+    "sourceUrl": "http://homeoint.org/books/kentrep/kentpros.htm",
+    "rubricCount": 57
+  },
+  "rubrics": [
+    {
+      "id": "prostate-gland-668-01",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "INFLAMMATION"
+      ],
+      "text": "INFLAMMATION",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Acon.",
+          "grade": 1
+        },
+        {
+          "abbr": "aesc.",
+          "grade": 1
+        },
+        {
+          "abbr": "agn.",
+          "grade": 1
+        },
+        {
+          "abbr": "alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "Apis.",
+          "grade": 3
+        },
+        {
+          "abbr": "arn.",
+          "grade": 1
+        },
+        {
+          "abbr": "bell.",
+          "grade": 1
+        },
+        {
+          "abbr": "bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "cact.",
+          "grade": 1
+        },
+        {
+          "abbr": "cann-i.",
+          "grade": 1
+        },
+        {
+          "abbr": "canth.",
+          "grade": 1
+        },
+        {
+          "abbr": "caps.",
+          "grade": 2
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "Chim.",
+          "grade": 3
+        },
+        {
+          "abbr": "con.",
+          "grade": 2
+        },
+        {
+          "abbr": "cop.",
+          "grade": 2
+        },
+        {
+          "abbr": "cub.",
+          "grade": 2
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 1
+        },
+        {
+          "abbr": "dig.",
+          "grade": 2
+        },
+        {
+          "abbr": "hep.",
+          "grade": 2
+        },
+        {
+          "abbr": "hipp.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 2
+        },
+        {
+          "abbr": "lach.",
+          "grade": 1
+        },
+        {
+          "abbr": "lil-t.",
+          "grade": 1
+        },
+        {
+          "abbr": "lith.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "med.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc-d.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 2
+        },
+        {
+          "abbr": "nux-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "pareir.",
+          "grade": 1
+        },
+        {
+          "abbr": "petr.",
+          "grade": 2
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 2
+        },
+        {
+          "abbr": "Puls.",
+          "grade": 3
+        },
+        {
+          "abbr": "sabal.",
+          "grade": 1
+        },
+        {
+          "abbr": "sec.",
+          "grade": 1
+        },
+        {
+          "abbr": "sel.",
+          "grade": 2
+        },
+        {
+          "abbr": "senec.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 2
+        },
+        {
+          "abbr": "sil.",
+          "grade": 2
+        },
+        {
+          "abbr": "staph.",
+          "grade": 2
+        },
+        {
+          "abbr": "sul-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 2
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 2
+        },
+        {
+          "abbr": "zinc.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-02",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "INFLAMMATION",
+        "suppressed gonorrhœa, from"
+      ],
+      "text": "suppressed gonorrhœa, from",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-01",
+      "remedies": [
+        {
+          "abbr": "Bell.",
+          "grade": 1
+        },
+        {
+          "abbr": "cop.",
+          "grade": 2
+        },
+        {
+          "abbr": "cupr.",
+          "grade": 1
+        },
+        {
+          "abbr": "dig.",
+          "grade": 2
+        },
+        {
+          "abbr": "med.",
+          "grade": 2
+        },
+        {
+          "abbr": "merc.",
+          "grade": 2
+        },
+        {
+          "abbr": "Nit-ac.",
+          "grade": 3
+        },
+        {
+          "abbr": "nux-v.",
+          "grade": 2
+        },
+        {
+          "abbr": "petr.",
+          "grade": 2
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        },
+        {
+          "abbr": "sep.",
+          "grade": 2
+        },
+        {
+          "abbr": "staph.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 2
+        },
+        {
+          "abbr": "Thuj.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-03",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "IRRITATION in"
+      ],
+      "text": "IRRITATION in",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Cact.",
+          "grade": 1
+        },
+        {
+          "abbr": "dig.",
+          "grade": 2
+        },
+        {
+          "abbr": "gnaph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-04",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "JERKING in region of"
+      ],
+      "text": "JERKING in region of",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Form.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-05",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "ONANISM, complaints after"
+      ],
+      "text": "ONANISM, complaints after",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Tarent.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-06",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN"
+      ],
+      "text": "PAIN",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Acon.",
+          "grade": 1
+        },
+        {
+          "abbr": "all-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "alum.",
+          "grade": 2
+        },
+        {
+          "abbr": "apis.",
+          "grade": 1
+        },
+        {
+          "abbr": "asaf.",
+          "grade": 1
+        },
+        {
+          "abbr": "bell.",
+          "grade": 2
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "brom.",
+          "grade": 1
+        },
+        {
+          "abbr": "cact.",
+          "grade": 1
+        },
+        {
+          "abbr": "calc-p.",
+          "grade": 1
+        },
+        {
+          "abbr": "caps.",
+          "grade": 2
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "chim.",
+          "grade": 2
+        },
+        {
+          "abbr": "con.",
+          "grade": 2
+        },
+        {
+          "abbr": "cop.",
+          "grade": 1
+        },
+        {
+          "abbr": "cub.",
+          "grade": 2
+        },
+        {
+          "abbr": "cupr-ar.",
+          "grade": 1
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 2
+        },
+        {
+          "abbr": "dig.",
+          "grade": 1
+        },
+        {
+          "abbr": "gnaph.",
+          "grade": 1
+        },
+        {
+          "abbr": "graph.",
+          "grade": 1
+        },
+        {
+          "abbr": "laur.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "lyss.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc.",
+          "grade": 1
+        },
+        {
+          "abbr": "ol-an.",
+          "grade": 1
+        },
+        {
+          "abbr": "pareir.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 2
+        },
+        {
+          "abbr": "podo.",
+          "grade": 1
+        },
+        {
+          "abbr": "polyg-h.",
+          "grade": 1
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 2
+        },
+        {
+          "abbr": "sel.",
+          "grade": 1
+        },
+        {
+          "abbr": "staph.",
+          "grade": 2
+        },
+        {
+          "abbr": "sul-i.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        },
+        {
+          "abbr": "tarent.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-07",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "blowing nose, on"
+      ],
+      "text": "blowing nose, on",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-08",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "cancer, in"
+      ],
+      "text": "cancer, in",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Crot-h.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-09",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "coition, after"
+      ],
+      "text": "coition, after",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "All-c.",
+          "grade": 2
+        },
+        {
+          "abbr": "alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "caps.",
+          "grade": 1
+        },
+        {
+          "abbr": "psor.",
+          "grade": 2
+        },
+        {
+          "abbr": "sel.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-10",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "erection, during"
+      ],
+      "text": "erection, during",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-11",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "gonorrhœa, during"
+      ],
+      "text": "gonorrhœa, during",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Caps.",
+          "grade": 2
+        },
+        {
+          "abbr": "cub.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-12",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "jarring agg."
+      ],
+      "text": "jarring agg.",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Bell.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-13",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "riding agg."
+      ],
+      "text": "riding agg.",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Staph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-14",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "sitting, while"
+      ],
+      "text": "sitting, while",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Chim.",
+          "grade": 2
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 2
+        },
+        {
+          "abbr": "dig.",
+          "grade": 1
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-15",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "standing"
+      ],
+      "text": "standing",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Cycl.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-16",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "stool, urging to"
+      ],
+      "text": "stool, urging to",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Cycl.",
+          "grade": 2
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-17",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "stool, urging to",
+        "after"
+      ],
+      "text": "after",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-16",
+      "remedies": [
+        {
+          "abbr": "Phos.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-18",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "urination, during"
+      ],
+      "text": "urination, during",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Apis.",
+          "grade": 2
+        },
+        {
+          "abbr": "cop.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "pareir.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-19",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "urination, during",
+        "at close of"
+      ],
+      "text": "at close of",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-18",
+      "remedies": [
+        {
+          "abbr": "Coca.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-20",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "urination, during",
+        "after"
+      ],
+      "text": "after",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-18",
+      "remedies": [
+        {
+          "abbr": "Lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "Puls.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-21",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "urinate, urging to"
+      ],
+      "text": "urinate, urging to",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Cycl.",
+          "grade": 2
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-22",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "walking agg."
+      ],
+      "text": "walking agg.",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "All-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "brom.",
+          "grade": 1
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 2
+        },
+        {
+          "abbr": "staph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-23",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "walking agg.",
+        "amel."
+      ],
+      "text": "amel.",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-22",
+      "remedies": [
+        {
+          "abbr": "Rhus-t.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-24",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "aching"
+      ],
+      "text": "aching",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-25",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "aching",
+        "bladder, and, deep in pelvis, morning and forenoon after coition"
+      ],
+      "text": "bladder, and, deep in pelvis, morning and forenoon after coition",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-24",
+      "remedies": [
+        {
+          "abbr": "All-c.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-26",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "aching",
+        "sitting and walking, while"
+      ],
+      "text": "sitting and walking, while",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-24",
+      "remedies": [
+        {
+          "abbr": "Cycl.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-27",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "biting"
+      ],
+      "text": "biting",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Carb-an.",
+          "grade": 1
+        },
+        {
+          "abbr": "con.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-28",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "burning"
+      ],
+      "text": "burning",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "All-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "ambr.",
+          "grade": 1
+        },
+        {
+          "abbr": "cop.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyss.",
+          "grade": 1
+        },
+        {
+          "abbr": "ph-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-29",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "constrictive"
+      ],
+      "text": "constrictive",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Canth.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "puls.",
+          "grade": 1
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-30",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "dragging"
+      ],
+      "text": "dragging",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Nat-a.",
+          "grade": 1
+        },
+        {
+          "abbr": "sil.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-31",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "drawing"
+      ],
+      "text": "drawing",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "mez.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-32",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "drawing",
+        "sitting or walking"
+      ],
+      "text": "sitting or walking",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-31",
+      "remedies": [
+        {
+          "abbr": "Cycl.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-33",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pressing"
+      ],
+      "text": "pressing",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "All-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "alum.",
+          "grade": 2
+        },
+        {
+          "abbr": "apis.",
+          "grade": 1
+        },
+        {
+          "abbr": "asaf.",
+          "grade": 1
+        },
+        {
+          "abbr": "berb.",
+          "grade": 1
+        },
+        {
+          "abbr": "brom.",
+          "grade": 1
+        },
+        {
+          "abbr": "cact.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 2
+        },
+        {
+          "abbr": "chim.",
+          "grade": 1
+        },
+        {
+          "abbr": "con.",
+          "grade": 2
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 2
+        },
+        {
+          "abbr": "laur.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 2
+        },
+        {
+          "abbr": "merc.",
+          "grade": 1
+        },
+        {
+          "abbr": "ol-an.",
+          "grade": 1
+        },
+        {
+          "abbr": "phos.",
+          "grade": 2
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        },
+        {
+          "abbr": "sel.",
+          "grade": 2
+        },
+        {
+          "abbr": "sulph.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-34",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pressing",
+        "coition, during"
+      ],
+      "text": "coition, during",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-33",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-35",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pressing",
+        "erection, at beginning of"
+      ],
+      "text": "erection, at beginning of",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-33",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-36",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pressing",
+        "nose, on blowing"
+      ],
+      "text": "nose, on blowing",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-33",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-37",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pressing",
+        "standing"
+      ],
+      "text": "standing",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-33",
+      "remedies": [
+        {
+          "abbr": "Cycl.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-38",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pressing",
+        "urination, during"
+      ],
+      "text": "urination, during",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-33",
+      "remedies": [
+        {
+          "abbr": "Lyc.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-39",
+      "chapterId": "prostate-gland",
+      "depth": 3,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pressing",
+        "urination, during",
+        "after"
+      ],
+      "text": "after",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-38",
+      "remedies": [
+        {
+          "abbr": "Lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "Puls.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-40",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pressing",
+        "walking, while"
+      ],
+      "text": "walking, while",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-33",
+      "remedies": [
+        {
+          "abbr": "All-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "brom.",
+          "grade": 1
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-41",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pulsating"
+      ],
+      "text": "pulsating",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "polyg-h.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-42",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pulsating",
+        "region of"
+      ],
+      "text": "region of",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-41",
+      "remedies": [
+        {
+          "abbr": "Bov.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-43",
+      "chapterId": "prostate-gland",
+      "depth": 3,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "pulsating",
+        "region of",
+        "straining to urinate, while"
+      ],
+      "text": "straining to urinate, while",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-42",
+      "remedies": [
+        {
+          "abbr": "Dig.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-44",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "shooting (See Stitching)"
+      ],
+      "text": "shooting (See Stitching)",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": []
+    },
+    {
+      "id": "prostate-gland-668-45",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "soreness"
+      ],
+      "text": "soreness",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Alum.",
+          "grade": 1
+        },
+        {
+          "abbr": "Chim.",
+          "grade": 3
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 2
+        },
+        {
+          "abbr": "rhus-t.",
+          "grade": 2
+        },
+        {
+          "abbr": "sul-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-46",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "sticking"
+      ],
+      "text": "sticking",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Nit-ac.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-47",
+      "chapterId": "prostate-gland",
+      "depth": 1,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "stitching"
+      ],
+      "text": "stitching",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-06",
+      "remedies": [
+        {
+          "abbr": "Bov.",
+          "grade": 1
+        },
+        {
+          "abbr": "calc-p.",
+          "grade": 1
+        },
+        {
+          "abbr": "con.",
+          "grade": 2
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 2
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-c.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-48",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "stitching",
+        "afternoon"
+      ],
+      "text": "afternoon",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-47",
+      "remedies": [
+        {
+          "abbr": "Aur.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-bi.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-49",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "stitching",
+        "urination, during"
+      ],
+      "text": "urination, during",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-47",
+      "remedies": [
+        {
+          "abbr": "Cact.",
+          "grade": 1
+        },
+        {
+          "abbr": "caust.",
+          "grade": 1
+        },
+        {
+          "abbr": "cop.",
+          "grade": 1
+        },
+        {
+          "abbr": "cycl.",
+          "grade": 1
+        },
+        {
+          "abbr": "kali-n.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc-d.",
+          "grade": 1
+        },
+        {
+          "abbr": "pareir.",
+          "grade": 1
+        },
+        {
+          "abbr": "sel.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-50",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "stitching",
+        "walking agg."
+      ],
+      "text": "walking agg.",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-47",
+      "remedies": [
+        {
+          "abbr": "Kali-bi.",
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-51",
+      "chapterId": "prostate-gland",
+      "depth": 2,
+      "path": [
+        "PROSTATE GLAND",
+        "PAIN",
+        "stitching",
+        "extending to genitals"
+      ],
+      "text": "extending to genitals",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": "prostate-gland-668-47",
+      "remedies": [
+        {
+          "abbr": "Bov.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-52",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "QUIVERING, nervous"
+      ],
+      "text": "QUIVERING, nervous",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Form.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-53",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "SUPPURATION"
+      ],
+      "text": "SUPPURATION",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Hep.",
+          "grade": 1
+        },
+        {
+          "abbr": "Sil.",
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-54",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "SWELLING"
+      ],
+      "text": "SWELLING",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Cann-s.",
+          "grade": 1
+        },
+        {
+          "abbr": "chel.",
+          "grade": 1
+        },
+        {
+          "abbr": "Chim.",
+          "grade": 3
+        },
+        {
+          "abbr": "con.",
+          "grade": 2
+        },
+        {
+          "abbr": "cop.",
+          "grade": 1
+        },
+        {
+          "abbr": "cub.",
+          "grade": 1
+        },
+        {
+          "abbr": "dig.",
+          "grade": 2
+        },
+        {
+          "abbr": "dulc.",
+          "grade": 1
+        },
+        {
+          "abbr": "hipp.",
+          "grade": 1
+        },
+        {
+          "abbr": "iod.",
+          "grade": 2
+        },
+        {
+          "abbr": "med.",
+          "grade": 1
+        },
+        {
+          "abbr": "merc-d.",
+          "grade": 1
+        },
+        {
+          "abbr": "puls.",
+          "grade": 2
+        },
+        {
+          "abbr": "sel.",
+          "grade": 1
+        },
+        {
+          "abbr": "senec.",
+          "grade": 1
+        },
+        {
+          "abbr": "sep.",
+          "grade": 1
+        },
+        {
+          "abbr": "staph.",
+          "grade": 1
+        },
+        {
+          "abbr": "sul-ac.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-55",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "TENSION"
+      ],
+      "text": "TENSION",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Clem.",
+          "grade": 1
+        },
+        {
+          "abbr": "lyc.",
+          "grade": 1
+        },
+        {
+          "abbr": "thuj.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-56",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "TWITCHING"
+      ],
+      "text": "TWITCHING",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Form.",
+          "grade": 1
+        }
+      ]
+    },
+    {
+      "id": "prostate-gland-668-57",
+      "chapterId": "prostate-gland",
+      "depth": 0,
+      "path": [
+        "PROSTATE GLAND",
+        "UNEASINESS"
+      ],
+      "text": "UNEASINESS",
+      "page": 668,
+      "sourceUrl": "http://homeoint.org/books/kentrep1/kent0665.htm#P668",
+      "parentId": null,
+      "remedies": [
+        {
+          "abbr": "Ptel.",
+          "grade": 1
+        }
+      ]
+    }
+  ]
+}
