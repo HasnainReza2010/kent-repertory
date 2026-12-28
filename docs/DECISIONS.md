@@ -55,4 +55,8 @@ Unknown until the pilot. It will be documented with examples in `docs/GRADE_ENCO
 
 ### O-004 — Vercel project link and production deploy evidence (Phase 0 done-when)
 
-The repo has a GitHub remote (`origin https://github.com/HasnainReza2010/kent-repertory.git`). Production deploy requires the Vercel project to be linked to that repo. Local + configuration evidence is in the Phase 0 sign-off; live URL evidence is tracked there.
+- The repo has a GitHub remote (`origin https://github.com/HasnainReza2010/kent-repertory.git`).
+- Phase 0 commits are local on `main` (`docs:`, `feat:`, `test:`). The agent could not push: `git push origin main` fails with `fatal: could not read Username for 'https://github.com': terminal prompts disabled` (no GitHub credentials in the environment).
+- `vercel.json` validates against the official schema (`https://openapi.vercel.sh/vercel.json`: `outputDirectory` and `headers` are valid top-level keys).
+- `https://kent-repertory.vercel.app/` and `/api/health` currently return Vercel `404 NOT_FOUND` because the new commits are not pushed/deployed yet.
+- Needs the user: push `main` (e.g. `git push origin main` with their GitHub credentials) and confirm the Vercel project is linked to `HasnainReza2010/kent-repertory` with no build command. Then open `https://kent-repertory.vercel.app/` (placeholder page) and `https://kent-repertory.vercel.app/api/health` (expects `{"status":"ok","service":"kent-repertory"}`).
