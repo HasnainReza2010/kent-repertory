@@ -1,0 +1,36 @@
+{
+  "parserVersion": "0.1.0",
+  "indexUrl": "http://homeoint.org/books/kentrep/index.htm",
+  "indexChapterCount": 38,
+  "scope": "partial",
+  "chapters": [
+    {
+      "id": "vertigo",
+      "name": "Vertigo",
+      "slug": "vertigo",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kentvert.htm",
+      "rubricCount": 430
+    },
+    {
+      "id": "hearing",
+      "name": "Hearing",
+      "slug": "hearing",
+      "sourceUrl": "http://homeoint.org/books/kentrep/kenthear.htm",
+      "rubricCount": 145
+    }
+  ],
+  "totals": {
+    "chapters": 2,
+    "rubrics": 575,
+    "remedies": 5044,
+    "gradeHistogram": {
+      "1": 3306,
+      "2": 1434,
+      "3": 304
+    }
+  },
+  "parseReport": {
+    "file": "parse-report.json",
+    "itemCount": 6
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "parserVersion": "0.1.0",
+  "itemCount": 6,
+  "items": [
+    {
+      "chapter": "vertigo",
+      "file": "http://homeoint.org/books/kentrep/kent0095.htm",
+      "page": 100,
+      "position": 148,
+      "kind": "depth_clamped",
+      "snippet": "amel.",
+      "detail": "source depth 2 clamped to 1 to attach to the nearest parent (depth 0)"
+    },
+    {
+      "chapter": "vertigo",
+      "file": "http://homeoint.org/books/kentrep/kent0100.htm",
+      "page": 100,
+      "position": 190,
+      "kind": "duplicate_page",
+      "snippet": "VERTIGO p. 100",
+      "detail": "page 100 already parsed from http://homeoint.org/books/kentrep/kent0095.htm#P100; duplicate copy skipped"
+    },
+    {
+      "chapter": "vertigo",
+      "file": "http://homeoint.org/books/kentrep/kent0100.htm",
+      "page": 102,
+      "position": 272,
+      "kind": "depth_clamped",
+      "snippet": "aloud",
+      "detail": "source depth 2 clamped to 1 to attach to the nearest parent (depth 0)"
+    },
+    {
+      "chapter": "vertigo",
+      "file": "http://homeoint.org/books/kentrep/kent0100.htm",
+      "page": 102,
+      "position": 273,
+      "kind": "depth_clamped",
+      "snippet": "too long",
+      "detail": "source depth 2 clamped to 1 to attach to the nearest parent (depth 0)"
+    },
+    {
+      "chapter": "vertigo",
+      "file": "http://homeoint.org/books/kentrep/kent0100.htm",
+      "page": 102,
+      "position": 274,
+      "kind": "depth_clamped",
+      "snippet": "walking amel.",
+      "detail": "source depth 2 clamped to 1 to attach to the nearest parent (depth 0)"
+    },
+    {
+      "chapter": "vertigo",
+      "file": "http://homeoint.org/books/kentrep/kent0105.htm",
+      "page": 105,
+      "position": 393,
+      "kind": "duplicate_page",
+      "snippet": "VERTIGO p. 105",
+      "detail": "page 105 already parsed from http://homeoint.org/books/kentrep/kent0100.htm#P105; duplicate copy skipped"
+    }
+  ]
+}
