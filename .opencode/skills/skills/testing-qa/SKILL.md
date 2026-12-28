@@ -35,7 +35,9 @@ Rules: write the failing test first for every bug; tests never hit the live sour
 
 ## Manual QA checklist (do it, don't assume)
 
-Run via `node server.js` and test on a real phone for preview deployments.
+Run via `node server.js` and open `http://localhost:3000` in the phone's browser; test Vercel preview deployments on the phone too.
+
+Android Chrome has no DevTools, so the agent cannot measure layout or contrast itself: for widths other than the phone's, use the browser's "Desktop site" option and landscape orientation, and **ask the user to report what they see** (screenshots welcome). Contrast: calculate ratios from the token values with a small Node script (`test/contrast.test.js`) instead of relying on a browser tool.
 
 **Responsive**: 360px, 390px, 768px, 1280px. No horizontal page scroll; matrix table scrolls inside its container with a sticky remedy column; touch targets ≥ 44px.
 

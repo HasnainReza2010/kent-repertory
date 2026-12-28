@@ -12,7 +12,7 @@ Ingestion is the highest-risk part of the project: a wrong grade means a wrong s
 - Source: `http://homeoint.org/books/kentrep/index.htm` and the chapter pages it links to. Keep the `sourceUrl` and page number for every rubric.
 - **Be polite.** One request at a time, a delay of at least 1–2 seconds between requests, a descriptive `User-Agent` (project name + contact in `docs/`), honour `robots.txt` if present, back off on 429/5xx, never run parallel crawls. A full crawl is deliberately slow — that is fine.
 - **Cache raw HTML** in `data/raw/` (git-ignored). Parse from the cache. Re-running must not re-download pages already cached. The crawler is **resumable and idempotent**.
-- Scripts run manually in a terminal (e.g. Codespaces) with `node scripts/<name>.js`. **Never** run ingestion inside the web app or a serverless function.
+- Scripts run manually in a terminal (Termux on Android, or any terminal) with `node scripts/<name>.js`. **Never** run ingestion inside the web app or a serverless function.
 - Node built-ins only (`fetch`, `fs/promises`, `path`). No HTML-parsing library.
 
 ## Pipeline
