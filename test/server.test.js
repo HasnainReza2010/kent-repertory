@@ -68,6 +68,63 @@ test('GET /api/health returns JSON status ok', async () => {
   assert.deepEqual(await res.json(), { status: 'ok', service: 'kent-repertory' });
 });
 
+test('GET /api/chapters returns chapters and totals', async () => {
+  const res = await fetch(`${baseUrl}/api/chapters`);
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.chapters.length, 38);
+  assert.equal(body.totals.rubrics, 65607);
+  assert.equal(body.parserVersion, '0.1.0');
+});
+
+test('GET /api/search returns relevant Bangla results', async () => {
+  const query = encodeURIComponent('মাথা ব্যথা');
+  const res = await fetch(`${baseUrl}/api/search?q=${query}&limit=2`);
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.results.length, 2);
+  assert.equal(body.results[0].id, 'head-132-32');
+  assert.deepEqual(body.translated.englishTerms, ['headache']);
+});
+
+test('GET /api/search rejects missing query and bad limit with JSON 400', async () => {
+  const missing = await fetch(`${baseUrl}/api/search`);
+  assert.equal(missing.status, 400);
+  assert.deepEqual(await missing.json(), { error: 'missing_query' });
+
+  const badLimit = await fetch(`${baseUrl}/api/search?q=headache&limit=1000`);
+  assert.equal(badLimit.status, 400);
+  assert.deepEqual(await badLimit.json(), { error: 'invalid_limit' });
+});
+
+test('GET /api/rubric/:id returns a rubric with chapter metadata', async () => {
+  const res = await fetch(`${baseUrl}/api/rubric/head-132-32`);
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.chapter.id, 'head');
+  assert.equal(body.rubric.id, 'head-132-32');
+  assert.equal(body.rubric.page, 132);
+  assert.match(body.rubric.sourceUrl, /#P132$/);
+
+  const missing = await fetch(`${baseUrl}/api/rubric/head-999-99`);
+  assert.equal(missing.status, 404);
+  assert.deepEqual(await missing.json(), { error: 'not_found' });
+});
+
+test('dynamic rubric route rejects traversal and extra segments', async () => {
+  const traversal = await rawGet('/api/rubric/..%2f..%2fpackage.json');
+  assert.equal(traversal.status, 404);
+  assert.deepEqual(JSON.parse(traversal.body), { error: 'not_found' });
+
+  const nested = await rawGet('/api/rubric/head-132-32/extra');
+  assert.equal(nested.status, 404);
+  assert.deepEqual(JSON.parse(nested.body), { error: 'not_found' });
+
+  const noId = await fetch(`${baseUrl}/api/rubric`);
+  assert.equal(noId.status, 404);
+  assert.deepEqual(await noId.json(), { error: 'not_found' });
+});
+
 test('POST /api/health returns 405 with Allow header', async () => {
   const res = await fetch(`${baseUrl}/api/health`, { method: 'POST' });
   assert.equal(res.status, 405);
@@ -131,4 +188,19 @@ test('HEAD / returns headers without a body', async () => {
   assert.equal(res.status, 200);
   assert.equal(res.headers.get('content-type'), 'text/html; charset=utf-8');
   assert.equal(await res.text(), '');
+});
+
+test('vercel.json bundles search, dictionary and processed data but not raw HTML', async () => {
+  const vercel = JSON.parse(await readFile(path.join(ROOT, 'vercel.json'), 'utf8'));
+  const fn = vercel.functions?.['api/**/*.js'];
+  assert.ok(fn, 'vercel.json must configure api functions');
+  assert.match(fn.includeFiles, /data\/\{dictionary,index,processed\}/);
+
+  const ignore = await readFile(path.join(ROOT, '.vercelignore'), 'utf8');
+  const ignoredLines = ignore.split(/\r?\n/).map((line) => line.trim());
+  assert.ok(ignoredLines.includes('data/raw'));
+  assert.ok(ignoredLines.includes('data/fixtures'));
+  assert.ok(!ignoredLines.includes('data/dictionary'));
+  assert.ok(!ignoredLines.includes('data/index'));
+  assert.ok(!ignoredLines.includes('data/processed'));
 });

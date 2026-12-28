@@ -3,7 +3,8 @@
  * Local development server for Kent Repertory.
  *
  * - Serves static files from public/.
- * - Maps /api/<name> to api/<name>.js (default export: (req, res) => void|Promise<void>).
+ * - Maps /api/<name> to api/<name>.js and /api/rubric/<id> to api/rubric/[id].js
+ *   (default export: (req, res) => void|Promise<void>).
  * - Uses only the plain Node (req, res) API so the same handlers run on Vercel or a VPS.
  */
 import http from 'node:http';
@@ -132,25 +133,57 @@ async function serveStatic(req, res, pathname) {
 }
 
 /**
- * Load and run api/<name>.js for /api/<name>.
- * @param {import('node:http').IncomingMessage} req
+ * Resolve an API route to a handler file.
+ * Supports /api/<name> -> api/<name>.js and /api/rubric/<id> -> api/rubric/[id].js.
+ * @param {string} pathname
+ * @returns {{ routeFile: string, moduleUrl: string, label: string, query: Record<string, string> } | null}
+ */
+function resolveApiRoute(pathname) {
+  const name = pathname.slice('/api/'.length);
+  if (/^[a-z0-9-]+$/.test(name)) {
+    const routeFile = path.join(API_DIR, `${name}.js`);
+    return {
+      routeFile,
+      moduleUrl: pathToFileURL(routeFile).href,
+      label: `api/${name}.js`,
+      query: {},
+    };
+  }
+
+  const dynamicMatch = /^rubric\/([a-z0-9-]+)$/.exec(name);
+  if (dynamicMatch) {
+    const routeFile = path.join(API_DIR, 'rubric', '[id].js');
+    return {
+      routeFile,
+      moduleUrl: pathToFileURL(routeFile).href,
+      label: 'api/rubric/[id].js',
+      query: { id: dynamicMatch[1] },
+    };
+  }
+  return null;
+}
+
+/**
+ * Load and run the API handler for /api/....
+ * @param {import('node:http').IncomingMessage & { query?: Record<string, string> }} req
  * @param {import('node:http').ServerResponse} res
  * @param {string} pathname
  */
 async function handleApi(req, res, pathname) {
-  const name = pathname.slice('/api/'.length);
-  if (!/^[a-z0-9-]+$/.test(name)) {
+  const route = resolveApiRoute(pathname);
+  if (!route) {
     sendJson(res, 404, { error: 'not_found' });
     return;
   }
 
-  const routeFile = path.join(API_DIR, `${name}.js`);
   let mod;
   try {
-    mod = await import(pathToFileURL(routeFile).href);
+    mod = await import(route.moduleUrl);
   } catch (err) {
     const isMissingRoute =
-      err && err.code === 'ERR_MODULE_NOT_FOUND' && String(err.message).includes(`/${name}.js`);
+      err &&
+      err.code === 'ERR_MODULE_NOT_FOUND' &&
+      (String(err.message).includes(route.routeFile) || err.url === route.moduleUrl);
     if (isMissingRoute) {
       sendJson(res, 404, { error: 'not_found' });
       return;
@@ -159,7 +192,10 @@ async function handleApi(req, res, pathname) {
   }
 
   if (typeof mod.default !== 'function') {
-    throw new Error(`API route api/${name}.js must have a default export function`);
+    throw new Error(`API route ${route.label} must have a default export function`);
+  }
+  if (Object.keys(route.query).length) {
+    req.query = { ...(req.query ?? {}), ...route.query };
   }
   await mod.default(req, res);
   if (!res.writableEnded) res.end();

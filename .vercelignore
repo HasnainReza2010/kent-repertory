@@ -1,5 +1,5 @@
-# Keep the deployment bundle small: only public/, api/, lib/ and processed data
-# (plus package.json / vercel.json) are needed by Vercel.
+# Keep the deployment bundle small: only public/, api/, lib/, store.js and
+# data/{dictionary,index,processed} (plus package.json / vercel.json) are needed.
 .git
 .gitignore
 .opencode
@@ -9,7 +9,6 @@ scripts
 test
 data/raw
 data/fixtures
-data/dictionary
 node_modules
 .env
 .env.*

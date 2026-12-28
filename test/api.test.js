@@ -1,0 +1,178 @@
+// @ts-check
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import searchHandler from '../api/search.js';
+import chaptersHandler from '../api/chapters.js';
+import rubricHandler from '../api/rubric/[id].js';
+import { getRubric, resetStoreForTests } from '../store.js';
+
+/** Minimal fake ServerResponse recording status, headers and body. */
+function createFakeRes() {
+  /** @type {Map<string, string>} */
+  const headers = new Map();
+  let body;
+  const res = {
+    statusCode: 200,
+    headersSent: false,
+    writableEnded: false,
+    /** @param {string} name @param {string} value */
+    setHeader(name, value) {
+      headers.set(name.toLowerCase(), String(value));
+    },
+    /** @param {string} name */
+    getHeader(name) {
+      return headers.get(name.toLowerCase());
+    },
+    /** @param {string} [chunk] */
+    end(chunk) {
+      if (chunk !== undefined) body = String(chunk);
+      res.writableEnded = true;
+      res.headersSent = true;
+    },
+    getBody: () => body,
+  };
+  return res;
+}
+
+/** @param {string} method @param {string} url @param {Record<string, unknown>} [extra] */
+function createFakeReq(method, url, extra = {}) {
+  return { method, url, ...extra };
+}
+
+async function call(handler, req) {
+  const res = createFakeRes();
+  await handler(req, res);
+  return {
+    res,
+    status: res.statusCode,
+    body: res.getBody() === undefined ? undefined : JSON.parse(String(res.getBody())),
+  };
+}
+
+test('search handler rejects non-GET/HEAD with 405 and Allow', async () => {
+  const { res, status, body } = await call(searchHandler, createFakeReq('POST', '/api/search?q=x'));
+  assert.equal(status, 405);
+  assert.equal(res.getHeader('allow'), 'GET, HEAD');
+  assert.deepEqual(body, { error: 'method_not_allowed' });
+});
+
+test('search handler validates and bounds query, limit and chapter', async () => {
+  for (const [url, expected] of [
+    ['/api/search', 'missing_query'],
+    ['/api/search?q=%20%20', 'missing_query'],
+    [`/api/search?q=${'a'.repeat(201)}`, 'query_too_long'],
+    ['/api/search?q=headache&limit=abc', 'invalid_limit'],
+    ['/api/search?q=headache&limit=0', 'invalid_limit'],
+    ['/api/search?q=headache&limit=101', 'invalid_limit'],
+    ['/api/search?q=headache&chapter=../head', 'invalid_chapter'],
+    ['/api/search?q=headache&chapter=not-a-chapter', 'invalid_chapter'],
+  ]) {
+    const { status, body } = await call(searchHandler, createFakeReq('GET', url));
+    assert.equal(status, 400, url);
+    assert.deepEqual(body, { error: expected }, url);
+  }
+});
+
+test('search handler returns Bangla search JSON with source metadata', async () => {
+  const url = `/api/search?q=${encodeURIComponent('মাথা ব্যথা')}&limit=3`;
+  const { res, status, body } = await call(searchHandler, createFakeReq('GET', url));
+  assert.equal(status, 200);
+  assert.equal(res.getHeader('content-type'), 'application/json; charset=utf-8');
+  assert.equal(body.query, 'মাথা ব্যথা');
+  assert.deepEqual(body.translated.englishTerms, ['headache']);
+  assert.equal(body.limit, 3);
+  assert.equal(body.chapter, null);
+  assert.equal(body.results.length, 3);
+  assert.ok(body.total > 3);
+  assert.equal(body.results[0].id, 'head-132-32');
+  assert.equal(body.results[0].matchPercent, 100);
+  assert.equal(body.results[0].page, 132);
+  assert.equal(body.results[0].depth, 0);
+  assert.ok(body.results[0].path.includes('HEAD'));
+  assert.match(body.results[0].sourceUrl, /#P\d+$/);
+  assert.ok(Array.isArray(body.results[0].remedies));
+});
+
+test('search handler accepts chapter=all and a valid chapter filter', async () => {
+  const all = await call(searchHandler, createFakeReq('GET', '/api/search?q=headache&chapter=all&limit=1'));
+  assert.equal(all.status, 200);
+  assert.equal(all.body.chapter, null);
+  const filtered = await call(searchHandler, createFakeReq('GET', '/api/search?q=headache&chapter=mind&limit=5'));
+  assert.equal(filtered.status, 200);
+  assert.equal(filtered.body.chapter, 'mind');
+  assert.ok(filtered.body.results.every((item) => item.chapterId === 'mind'));
+});
+
+test('search handler returns 500 internal_error without leaking details on unexpected failure', async () => {
+  const originalError = console.error;
+  console.error = () => {};
+  try {
+    const { status, body } = await call(searchHandler, createFakeReq('GET', 'http://['));
+    assert.equal(status, 500);
+    assert.deepEqual(body, { error: 'internal_error' });
+  } finally {
+    console.error = originalError;
+  }
+});
+
+test('chapters handler returns all chapters and totals', async () => {
+  const { status, body } = await call(chaptersHandler, createFakeReq('GET', '/api/chapters'));
+  assert.equal(status, 200);
+  assert.equal(body.chapters.length, 38);
+  assert.equal(body.totals.rubrics, 65607);
+  assert.equal(body.totals.remedies, 447776);
+  assert.ok(body.chapters.some((chapter) => chapter.id === 'genitalia-female'));
+  const badMethod = await call(chaptersHandler, createFakeReq('POST', '/api/chapters'));
+  assert.equal(badMethod.status, 405);
+  assert.equal(badMethod.res.getHeader('allow'), 'GET, HEAD');
+});
+
+test('rubric handler returns rubric by req.query.id and by path fallback', async () => {
+  const viaQuery = await call(
+    rubricHandler,
+    createFakeReq('GET', '/api/rubric/ignored', { query: { id: 'head-132-32' } }),
+  );
+  assert.equal(viaQuery.status, 200);
+  assert.equal(viaQuery.body.chapter.id, 'head');
+  assert.equal(viaQuery.body.rubric.id, 'head-132-32');
+  assert.equal(viaQuery.body.rubric.page, 132);
+  assert.equal(viaQuery.body.rubric.depth, 0);
+  assert.match(viaQuery.body.rubric.sourceUrl, /#P132$/);
+  assert.ok(viaQuery.body.rubric.remedies.length > 0);
+
+  const viaPath = await call(rubricHandler, createFakeReq('GET', '/api/rubric/cough-780-28'));
+  assert.equal(viaPath.status, 200);
+  assert.equal(viaPath.body.rubric.id, 'cough-780-28');
+  assert.equal(viaPath.body.chapter.id, 'cough');
+});
+
+test('rubric handler validates id, returns 404 for missing and 405 for wrong method', async () => {
+  const invalid = await call(rubricHandler, createFakeReq('GET', '/api/rubric/ignored', { query: { id: '../x' } }));
+  assert.equal(invalid.status, 400);
+  assert.deepEqual(invalid.body, { error: 'invalid_id' });
+
+  const missingQuery = await call(rubricHandler, createFakeReq('GET', '/api/other'));
+  assert.equal(missingQuery.status, 400);
+  assert.deepEqual(missingQuery.body, { error: 'invalid_id' });
+
+  const missing = await call(rubricHandler, createFakeReq('GET', '/api/rubric/head-999-99'));
+  assert.equal(missing.status, 404);
+  assert.deepEqual(missing.body, { error: 'not_found' });
+
+  const post = await call(
+    rubricHandler,
+    createFakeReq('POST', '/api/rubric/head-132-32', { query: { id: 'head-132-32' } }),
+  );
+  assert.equal(post.status, 405);
+  assert.equal(post.res.getHeader('allow'), 'GET, HEAD');
+});
+
+test('store resolves rubric chapter metadata and resets caches cleanly', async () => {
+  const found = await getRubric('genitalia-female-733-41');
+  assert.ok(found);
+  assert.equal(found.chapter.id, 'genitalia-female');
+  assert.equal(found.rubric.chapterId, 'genitalia-female');
+  assert.equal(await getRubric('missing-1-01'), null);
+  resetStoreForTests();
+  assert.ok(await getRubric('head-132-32'));
+});
