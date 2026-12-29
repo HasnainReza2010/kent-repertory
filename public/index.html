@@ -5,14 +5,109 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>কেন্ট রেপার্টরি — Kent Repertory</title>
   <meta name="description" content="Kent's Repertory — bilingual (Bangla/English) homeopathic repertorization tool.">
+  <link rel="preload" href="/fonts/hind-siliguri-400-bengali.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <script type="module" src="/js/app.js"></script>
 </head>
 <body>
-  <header>
-    <h1>কেন্ট রেপার্টরি <span lang="en">(Kent Repertory)</span></h1>
+  <a class="skip-link" href="#main-content" data-i18n="skip.link">মূল বিষয়বস্তুতে যান</a>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+            <path d="M12 6.5C10.7 5.2 8.8 4.5 6.5 4.5H4v13h2.5c2.3 0 4.2.7 5.5 2 1.3-1.3 3.2-2 5.5-2H20v-13h-2.5c-2.3 0-4.2.7-5.5 2Z"></path>
+            <path d="M12 6.5v13"></path>
+          </svg>
+        </span>
+        <div class="brand-copy">
+          <h1>কেন্ট রেপার্টরি <span class="brand-en" lang="en">Kent Repertory</span></h1>
+          <p class="brand-tagline" data-i18n="brand.tagline">বাংলা–ইংরেজি রেপার্টরাইজেশন</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="lang-toggle" id="lang-toggle" role="group" aria-label="ভাষা নির্বাচন">
+          <button type="button" data-lang="bn" aria-pressed="true">বাংলা</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="ডার্ক থিম চালু করুন" title="ডার্ক থিম চালু করুন">
+          <svg class="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
   </header>
-  <main>
-    <p lang="bn">ফেজ ০: প্রাথমিক কাঠামো তৈরি হয়েছে। সার্চ, ক্লারিফাই ও কেস ম্যাট্রিক্স ট্যাব পরবর্তী ফেজগুলোতে যুক্ত হবে।</p>
-    <p lang="en">Phase 0 scaffold. Search, Clarify and Case Matrix arrive in later phases after the design checkpoint.</p>
+
+  <nav class="tab-nav">
+    <div class="tab-list" role="tablist" aria-label="প্রধান ট্যাব" data-i18n-aria="nav.label">
+      <button type="button" class="tab-button" role="tab" id="tab-search" data-tab="search" aria-controls="panel-search" aria-selected="true" tabindex="0">
+        <span class="tab-icon-wrap" aria-hidden="true">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+            <path d="M21 21l-4.35-4.35"></path>
+            <path d="M10.5 18a7.5 7.5 0 1 0 0-15 7.5 7.5 0 0 0 0 15Z"></path>
+          </svg>
+        </span>
+        <span data-i18n="nav.search">খুঁজুন</span>
+      </button>
+      <button type="button" class="tab-button" role="tab" id="tab-clarify" data-tab="clarify" aria-controls="panel-clarify" aria-selected="false" tabindex="-1">
+        <span class="tab-icon-wrap" aria-hidden="true">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+            <path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3Z"></path>
+            <path d="M19 15l.7 1.6L21 17.3l-1.3.7L19 19.6l-.7-1.6L17 17.3l1.3-.7Z"></path>
+          </svg>
+        </span>
+        <span data-i18n="nav.clarify">স্পষ্ট করুন</span>
+      </button>
+      <button type="button" class="tab-button" role="tab" id="tab-matrix" data-tab="matrix" aria-controls="panel-matrix" aria-selected="false" tabindex="-1">
+        <span class="tab-icon-wrap" aria-hidden="true">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+            <path d="M4 5h16v14H4z"></path>
+            <path d="M4 10h16"></path>
+            <path d="M9 10v9"></path>
+          </svg>
+          <span class="tab-badge" id="basket-badge" aria-hidden="true">0</span>
+        </span>
+        <span data-i18n="nav.matrix">কেস ম্যাট্রিক্স</span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="app-main" id="main-content" tabindex="-1">
+    <aside class="disclaimer" role="note" aria-labelledby="disclaimer-label">
+      <svg class="disclaimer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M12 11v5"></path>
+        <path d="M12 8h.01"></path>
+      </svg>
+      <div>
+        <span class="disclaimer-label" id="disclaimer-label" data-i18n="disclaimer.label">ক্লিনিক্যাল ডিসক্লেইমার</span>
+        <p data-i18n="disclaimer.text">র‍্যাংকিং ও স্কোর শুধুমাত্র রেপার্টরির সোর্স গ্রেড ও নির্ধারিত লজিকের ওপর ভিত্তি করে তৈরি। এটি চিকিৎসা পরামর্শ, রোগনির্ণয় বা প্রেসক্রিপশনের বিকল্প নয়।</p>
+      </div>
+    </aside>
+
+    <section class="tab-panel" id="panel-search" role="tabpanel" aria-labelledby="tab-search" tabindex="0">
+      <noscript>
+        <p>Kent Repertory-তে সার্চের জন্য JavaScript প্রয়োজন। অনুগ্রহ করে JavaScript চালু করে পেজটি রিলোড করুন।</p>
+        <p>Kent Repertory needs JavaScript for search. Please enable JavaScript and reload.</p>
+      </noscript>
+    </section>
+    <section class="tab-panel" id="panel-clarify" role="tabpanel" aria-labelledby="tab-clarify" tabindex="0" hidden></section>
+    <section class="tab-panel" id="panel-matrix" role="tabpanel" aria-labelledby="tab-matrix" tabindex="0" hidden></section>
+
+    <div id="live-region" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
   </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer.source">সোর্স: J.T. Kent, Repertory of the Homoeopathic Materia Medica (homeoint.org)</p>
+  </footer>
 </body>
 </html>
