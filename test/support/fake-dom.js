@@ -14,7 +14,6 @@ export class FakeNode {
     this.parentNode = null;
     this.attributes = new Map();
     this.dataset = {};
-    this.className = '';
     this.id = '';
     this.listeners = new Map();
     this.disabled = false;
@@ -25,6 +24,31 @@ export class FakeNode {
     this.value = '';
     this.tabIndex = 0;
     this.isFragment = false;
+
+    // Real SVGElement.className is a readonly SVGAnimatedString. In strict mode
+    // (ES modules) assigning to it throws, so the fake must do the same.
+    if (namespace) {
+      Object.defineProperty(this, 'className', {
+        get() {
+          const value = this.getAttribute('class') ?? '';
+          return { baseVal: value, animVal: value };
+        },
+        set() {
+          throw new TypeError('Cannot set property className of #<SVGElement> which has only a getter');
+        },
+        configurable: true,
+      });
+    } else {
+      Object.defineProperty(this, 'className', {
+        get() {
+          return this.getAttribute('class') ?? '';
+        },
+        set(value) {
+          this.setAttribute('class', String(value));
+        },
+        configurable: true,
+      });
+    }
   }
 
   get firstChild() {
@@ -87,13 +111,11 @@ export class FakeNode {
   /** @param {string} name @param {unknown} value */
   setAttribute(name, value) {
     this.attributes.set(name, String(value));
-    if (name === 'class') this.className = String(value);
     if (name === 'id') this.id = String(value);
   }
 
   /** @param {string} name */
   getAttribute(name) {
-    if (name === 'class') return this.className;
     if (name === 'id') return this.id || null;
     return this.attributes.has(name) ? this.attributes.get(name) : null;
   }
@@ -141,7 +163,7 @@ export class FakeNode {
   matches(selector) {
     selector = selector.trim();
     if (selector.startsWith('.')) {
-      return this.className.split(/\s+/).includes(selector.slice(1));
+      return (this.getAttribute('class') ?? '').split(/\s+/).includes(selector.slice(1));
     }
     if (selector.startsWith('#')) return this.id === selector.slice(1);
     const attr = /^\[([^=\]]+)(?:="([^"]*)")?\]$/.exec(selector);

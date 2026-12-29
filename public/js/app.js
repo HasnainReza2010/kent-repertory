@@ -8,6 +8,9 @@ import { initTabs } from './components/tabs.js';
 import { mountSearchView } from './views/search.js';
 import { mountClarifyView } from './views/clarify.js';
 import { mountMatrixView } from './views/matrix.js';
+import { installErrorBanner } from './components/error-banner.js';
+
+installErrorBanner();
 
 const storage = createStorage();
 const persisted = storage.load();

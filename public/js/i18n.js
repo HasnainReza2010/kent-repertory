@@ -95,6 +95,8 @@ export const STRINGS = {
     'matrix.emptyText': 'কেসে এখনো কোনো রুব্রিক নেই। Search ট্যাব থেকে রুব্রিক যোগ করুন।',
     'matrix.goSearch': 'Search ট্যাবে যান',
     'announce.added': '“{text}” কেসে যোগ হয়েছে। মোট {count}টি রুব্রিক।',
+    'errorBanner.title': 'রানটাইম ত্রুটি',
+    'errorBanner.dismiss': 'বন্ধ করুন',
     'footer.source':
       'সোর্স: J.T. Kent, Repertory of the Homoeopathic Materia Medica (homeoint.org)',
     quickQueries: ['মাথা ব্যথা', 'রাতে কাশি', 'গলা ব্যথা', 'অনিদ্রা', 'জ্বর'],
@@ -185,6 +187,8 @@ export const STRINGS = {
     'matrix.emptyText': 'No rubrics in the case yet. Add rubrics from the Search tab.',
     'matrix.goSearch': 'Go to Search',
     'announce.added': '“{text}” added to the case. Basket: {count}.',
+    'errorBanner.title': 'Runtime error',
+    'errorBanner.dismiss': 'Dismiss',
     'footer.source':
       'Source: J.T. Kent, Repertory of the Homoeopathic Materia Medica (homeoint.org)',
     quickQueries: ['headache', 'cough', 'sore throat', 'sleeplessness', 'fever'],

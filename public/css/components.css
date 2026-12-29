@@ -1,5 +1,58 @@
 /* Kent Repertory — components (tabs, cards, badges, buttons, states) */
 
+/* Runtime error banner */
+
+.error-banner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: var(--border-width) solid var(--color-danger);
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+}
+
+.error-banner-body {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.error-banner-title {
+  font-weight: var(--weight-bold);
+}
+
+.error-banner-message,
+.error-banner-location {
+  overflow-wrap: anywhere;
+}
+
+.error-banner-location {
+  font-size: var(--text-xs);
+}
+
+.error-banner-close {
+  flex: 0 0 auto;
+  min-height: var(--tap-target);
+  padding: 0 var(--space-3);
+  border: var(--border-width) solid var(--color-danger);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-danger);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  line-height: 1.2;
+}
+
+.error-banner-close:hover {
+  background: var(--color-bg);
+}
+
 /* Header controls */
 
 .lang-toggle {

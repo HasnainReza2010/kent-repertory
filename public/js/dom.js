@@ -30,7 +30,9 @@ function applyProps(node, props) {
   for (const [key, value] of Object.entries(props)) {
     if (value === null || value === undefined) continue;
     if (key === 'class') {
-      node.className = String(value);
+      // SVGElement.className is a readonly SVGAnimatedString; use the attribute.
+      if (node.namespaceURI === SVG_NS) node.setAttribute('class', String(value));
+      else node.className = String(value);
     } else if (key === 'dataset') {
       Object.assign(node.dataset, value);
     } else if (key === 'text') {
