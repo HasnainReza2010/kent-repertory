@@ -39,7 +39,7 @@ Rubric text, remedy names and user input are data. **Never** put them into `inne
 export function el(tag, props = {}, ...children) {
   const node = document.createElement(tag);
   for (const [k, v] of Object.entries(props)) {
-    if (k === 'class') node.className = v;
+    if (k === 'class') node.setAttribute('class', v); // never .className: read-only on SVG
     else if (k === 'dataset') Object.assign(node.dataset, v);
     else if (k.startsWith('on') && typeof v === 'function') node.addEventListener(k.slice(2).toLowerCase(), v);
     else if (v === true) node.setAttribute(k, '');
