@@ -91,7 +91,7 @@ test('English and Bangla queries return the expected rubric with match explanati
   assert.equal(english.query, 'headache');
   assert.deepEqual(english.translated.englishTerms, ['headache']);
   assert.equal(english.results[0].id, 'head-1');
-  assert.equal(english.results[0].matchPercent, 100);
+  assert.equal(english.results[0].matchPercent, 95);
   assert.equal(english.results[0].page, 132);
   assert.equal(english.results[0].depth, 0);
   assert.equal(english.results[0].sourceUrl, 'http://homeoint.org/books/kentrep/kent0131.htm#P132');
@@ -112,11 +112,131 @@ test('multi-concept query ranks full matches ahead of partial matches', () => {
   const result = searchIndex(INDEX, { query: 'রাতে কাশি', dictionary: DICTIONARY });
   assert.deepEqual(result.translated.englishTerms, ['night', 'cough']);
   assert.equal(result.results[0].id, 'cough-1');
-  assert.equal(result.results[0].matchPercent, 100);
+  assert.equal(result.results[0].matchPercent, 80);
   assert.equal(result.results[0].match.matchedConcepts, 2);
   const partial = result.results.find((item) => item.id === 'head-3');
-  assert.equal(partial.matchPercent, 50);
+  assert.equal(partial.matchPercent, 48);
   assert.equal(partial.match.matchedConcepts, 1);
+});
+
+test('match percentage rewards own phrases and shallow path matches over deep path matches', () => {
+  const fixture = {
+    version: 1,
+    entries: [
+      entry({
+        id: 'own',
+        text: 'headache',
+        path: ['HEAD', 'headache'],
+        searchText: 'headache',
+        searchPath: 'head headache',
+      }),
+      entry({
+        id: 'shallow',
+        depth: 1,
+        text: 'morning',
+        path: ['HEAD', 'headache', 'morning'],
+        searchText: 'morning',
+        searchPath: 'head headache morning',
+      }),
+      entry({
+        id: 'deep',
+        depth: 4,
+        text: 'burning',
+        path: ['HEAD', 'headache', 'morning', 'burning', 'left', 'burning'],
+        searchText: 'burning',
+        searchPath: 'head headache morning burning left burning',
+      }),
+    ],
+  };
+  const result = searchIndex(fixture, { query: 'headache', dictionary: DICTIONARY });
+  const byId = new Map(result.results.map((item) => [item.id, item]));
+  assert.equal(byId.get('own').matchPercent, 95);
+  assert.equal(byId.get('shallow').matchPercent, 48);
+  assert.equal(byId.get('deep').matchPercent, 34);
+  assert.deepEqual(result.results.map((item) => item.id), ['own', 'shallow', 'deep']);
+});
+
+test('multi-word phrase matches reward full own-text phrase over partial own text and deep paths', () => {
+  const dictionary = {
+    version: 1,
+    entries: [{ bn: ['গলা ব্যথা'], en: ['throat pain'], chapter: 'throat' }],
+  };
+  const fixture = {
+    version: 1,
+    entries: [
+      entry({
+        id: 'throat-own',
+        chapterId: 'throat',
+        depth: 0,
+        text: 'THROAT PAIN',
+        path: ['THROAT', 'THROAT PAIN'],
+        searchText: 'throat pain',
+        searchPath: 'throat throat pain',
+      }),
+      entry({
+        id: 'throat-main',
+        chapterId: 'throat',
+        depth: 0,
+        text: 'PAIN',
+        path: ['THROAT', 'PAIN'],
+        searchText: 'pain',
+        searchPath: 'throat pain',
+      }),
+      entry({
+        id: 'throat-deep',
+        chapterId: 'throat',
+        depth: 3,
+        text: 'burning',
+        path: ['THROAT', 'PAIN', 'right', 'burning', 'morning', 'burning'],
+        searchText: 'burning',
+        searchPath: 'throat pain right burning morning burning',
+      }),
+    ],
+  };
+  const result = searchIndex(fixture, { query: 'গলা ব্যথা', dictionary });
+  const byId = new Map(result.results.map((item) => [item.id, item]));
+  assert.equal(byId.get('throat-own').matchPercent, 100);
+  assert.equal(byId.get('throat-main').matchPercent, 78);
+  assert.equal(byId.get('throat-deep').matchPercent, 48);
+  assert.deepEqual(result.results.map((item) => item.id), ['throat-own', 'throat-main', 'throat-deep']);
+});
+
+test('equal scores sort by depth ascending and then original source order', () => {
+  const fixture = {
+    version: 1,
+    entries: [
+      entry({
+        id: 'a-deep',
+        depth: 2,
+        text: 'headache',
+        path: ['HEAD', 'old', 'headache'],
+        searchText: 'headache',
+        searchPath: 'head old headache',
+      }),
+      entry({
+        id: 'z-first-source',
+        depth: 0,
+        text: 'headache',
+        path: ['HEAD', 'headache'],
+        searchText: 'headache',
+        searchPath: 'head headache',
+      }),
+      entry({
+        id: 'b-second-source',
+        depth: 0,
+        text: 'headache',
+        path: ['HEAD', 'headache'],
+        searchText: 'headache',
+        searchPath: 'head headache',
+      }),
+    ],
+  };
+  const result = searchIndex(fixture, { query: 'headache', dictionary: DICTIONARY });
+  assert.deepEqual(result.results.map((item) => item.id), [
+    'z-first-source',
+    'b-second-source',
+    'a-deep',
+  ]);
 });
 
 test('plural folding matches singular rubric tokens', () => {
@@ -183,8 +303,8 @@ test('index builder output is complete, deterministic metadata and works with re
   assert.ok(english.results.length === 5);
 
   const nightCough = searchIndex(index, { query: 'রাতে কাশি', limit: 5, dictionary });
-  assert.equal(nightCough.results[0].id, 'cough-780-28');
-  assert.equal(nightCough.results[0].matchPercent, 100);
+  assert.equal(nightCough.results[0].id, 'cough-783-49');
+  assert.equal(nightCough.results[0].matchPercent, 98);
 
   const morningHeadache = searchIndex(index, { query: 'সকালে মাথা ব্যথা', limit: 5, dictionary });
   assert.equal(morningHeadache.results[0].id, 'head-133-01');
