@@ -82,6 +82,20 @@ export class FakeNode {
     return child;
   }
 
+  /**
+   * @param {FakeNode} newNode
+   * @param {FakeNode | null} referenceNode
+   */
+  insertBefore(newNode, referenceNode) {
+    if (!referenceNode) return this.appendChild(newNode);
+    if (newNode.parentNode) newNode.remove();
+    const index = this.children.indexOf(referenceNode);
+    if (index < 0) return this.appendChild(newNode);
+    newNode.parentNode = this;
+    this.children.splice(index, 0, newNode);
+    return newNode;
+  }
+
   /** @param {...any} items */
   append(...items) {
     for (const item of items.flat(Infinity)) {
@@ -123,6 +137,11 @@ export class FakeNode {
   /** @param {string} name */
   hasAttribute(name) {
     return this.getAttribute(name) !== null;
+  }
+
+  /** @param {string} name */
+  removeAttribute(name) {
+    this.attributes.delete(name);
   }
 
   /** @param {string} type @param {Function} fn */
@@ -228,9 +247,13 @@ class FakeFragment extends FakeNode {
 export function installFakeDom() {
   /** @type {FakeNode[]} */
   const created = [];
+  const documentElement = new FakeNode('html');
+  const body = new FakeNode('body');
+  documentElement.appendChild(body);
   const document = {
     activeElement: /** @type {FakeNode | null} */ (null),
-    documentElement: new FakeNode('html'),
+    documentElement,
+    body,
     /** @param {string} tag */
     createElement(tag) {
       const node = new FakeNode(tag);

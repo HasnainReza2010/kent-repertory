@@ -1,8 +1,8 @@
 /* Kent Repertory — components (tabs, cards, badges, buttons, states) */
 
-/* Runtime error banner */
+/* Boot failure banner (created by boot-guard.js) */
 
-.error-banner {
+.boot-banner {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -15,7 +15,7 @@
   line-height: var(--leading-ui);
 }
 
-.error-banner-body {
+.boot-banner-body {
   min-width: 0;
   flex: 1;
   display: flex;
@@ -23,20 +23,20 @@
   gap: 2px;
 }
 
-.error-banner-title {
+.boot-banner-title {
   font-weight: var(--weight-bold);
 }
 
-.error-banner-message,
-.error-banner-location {
+.boot-banner-message,
+.boot-banner-location {
   overflow-wrap: anywhere;
 }
 
-.error-banner-location {
+.boot-banner-location {
   font-size: var(--text-xs);
 }
 
-.error-banner-close {
+.boot-banner-reload {
   flex: 0 0 auto;
   min-height: var(--tap-target);
   padding: 0 var(--space-3);
@@ -49,7 +49,7 @@
   line-height: 1.2;
 }
 
-.error-banner-close:hover {
+.boot-banner-reload:hover {
   background: var(--color-bg);
 }
 
