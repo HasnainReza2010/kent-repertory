@@ -1,7 +1,8 @@
 // @ts-check
-/** Search tab: bilingual query, filters, translated terms, result cards. */
+/** Search tab: bilingual query, compact filters, translated chips, result cards. */
 import { el, replaceChildren } from '../dom.js';
 import { chapterLabel, quickQueries, t } from '../i18n.js';
+import { formatCount } from '../format.js';
 import { searchRubrics, fetchChapters } from '../api.js';
 import { createRubricCard } from '../components/rubric-card.js';
 import { createRemedyBadge } from '../components/remedy-badge.js';
@@ -30,6 +31,7 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
   let debounceTimer = null;
   let composing = false;
   let pendingInputValue = String(store.get().query ?? '');
+  let legendOpen = false;
 
   /** @type {Map<string, { syncAdded: (added: boolean) => void }>} */
   const cards = new Map();
@@ -41,6 +43,7 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
     const lang = store.get().language;
     const currentChapter = store.get().chapter ?? 'all';
     const currentLimit = store.get().limit ?? 20;
+    const filtersOpen = store.get().filtersOpen === true;
     pendingInputValue = shell?.input ? shell.input.value : pendingInputValue;
 
     const searchInput = el('input', {
@@ -106,6 +109,11 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
       ),
     );
     const formWrap = el('div', { class: 'search-form-wrap' }, form);
+    const translationBody = el('section', {
+      class: 'translation-body',
+      'aria-label': t(lang, 'translation.heading'),
+      hidden: true,
+    });
 
     const chapterSelect = el('select', { id: 'search-chapter', class: 'select', name: 'chapter' });
     const limitSelect = el('select', { id: 'search-limit', class: 'select', name: 'limit' });
@@ -121,15 +129,9 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
 
     const chapterStatus = el('div', { class: 'chapter-status', 'aria-live': 'polite' });
 
-    const filtersCard = el(
-      'section',
-      { class: 'rail-card', 'aria-labelledby': 'search-filters-heading' },
-      el(
-        'h3',
-        { id: 'search-filters-heading', class: 'rail-heading' },
-        icon('filter'),
-        t(lang, 'filters.heading'),
-      ),
+    const filtersBody = el(
+      'div',
+      { id: 'search-filters-body', class: 'filters-body', hidden: !filtersOpen },
       el(
         'div',
         { class: 'field' },
@@ -145,19 +147,49 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
       ),
     );
 
-    const translationBody = el('div', { class: 'translation-body' });
-    const translationCard = el(
+    const filtersSummary = el('span', { class: 'filters-summary' });
+    const filtersButton = el(
+      'button',
+      {
+        type: 'button',
+        class: 'filters-toggle',
+        'aria-expanded': filtersOpen ? 'true' : 'false',
+        'aria-controls': 'search-filters-body',
+      },
+      icon('filter'),
+      el('span', { class: 'sr-only', text: `${t(lang, 'filters.heading')}: ` }),
+      filtersSummary,
+      icon('chevronDown', 'filters-chevron'),
+    );
+    const filtersCard = el(
       'section',
-      { class: 'rail-card', 'aria-labelledby': 'translation-heading' },
-      el(
-        'h3',
-        { id: 'translation-heading', class: 'rail-heading' },
-        icon('translate'),
-        t(lang, 'translation.heading'),
-      ),
-      translationBody,
+      { class: 'filters-disclosure', 'aria-label': t(lang, 'filters.heading') },
+      filtersButton,
+      filtersBody,
     );
 
+    const rail = el('aside', { class: 'search-rail' }, filtersCard);
+
+    const resultsCount = el('p', { class: 'results-count', role: 'status', 'aria-live': 'polite' });
+    const resultsQuery = el('p', { class: 'results-query' });
+    const legendToggle = el(
+      'button',
+      {
+        type: 'button',
+        class: 'legend-toggle',
+        'aria-label': t(lang, 'legend.toggle'),
+        'aria-expanded': 'false',
+        'aria-controls': 'grade-legend-panel',
+        title: t(lang, 'legend.toggle'),
+      },
+      icon('info'),
+    );
+    const resultsHeader = el(
+      'div',
+      { class: 'results-header' },
+      el('div', { class: 'results-header-main' }, resultsCount, resultsQuery),
+      legendToggle,
+    );
     const legendRows = [1, 2, 3].map((grade) =>
       el(
         'div',
@@ -166,27 +198,22 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
         el('span', { class: 'legend-desc', text: t(lang, `legend.grade${grade}`) }),
       ),
     );
-    const legendCard = el(
+    const legendPanel = el(
       'section',
-      { class: 'rail-card', 'aria-labelledby': 'legend-heading' },
-      el('h3', { id: 'legend-heading', class: 'rail-heading' }, t(lang, 'legend.heading')),
+      {
+        id: 'grade-legend-panel',
+        class: 'grade-legend-panel',
+        'aria-label': t(lang, 'legend.heading'),
+        hidden: true,
+      },
       el('div', { class: 'grade-legend' }, legendRows),
     );
-
-    const rail = el(
-      'aside',
-      { class: 'search-rail' },
-      el('div', { class: 'rail-stack' }, filtersCard, translationCard, legendCard),
-    );
-
-    const resultsCount = el('p', { class: 'results-count', role: 'status', 'aria-live': 'polite' });
-    const resultsQuery = el('p', { class: 'results-query' });
-    const resultsHeader = el('div', { class: 'results-header' }, resultsCount, resultsQuery);
     const resultsBody = el('div', { class: 'results-body' });
     const resultsRegion = el(
       'section',
       { class: 'results-region', 'aria-label': t(lang, 'results.regionLabel') },
       resultsHeader,
+      legendPanel,
       resultsBody,
     );
 
@@ -195,6 +222,7 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
       { class: 'search-view' },
       heroIntro,
       formWrap,
+      translationBody,
       quickRow,
       el('div', { class: 'search-layout' }, rail, resultsRegion),
     );
@@ -206,10 +234,15 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
       chapterSelect,
       chapterStatus,
       limitSelect,
+      filtersButton,
+      filtersBody,
+      filtersSummary,
       translationBody,
       resultsCount,
       resultsQuery,
       resultsHeader,
+      legendToggle,
+      legendPanel,
       resultsBody,
     };
 
@@ -245,25 +278,62 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
     });
     chapterSelect.addEventListener('change', () => {
       const chapter = chapterSelect.value || 'all';
+      renderFiltersSummary();
       const live = searchInput.value.trim() ? searchInput.value : store.get().query ?? '';
       if (live.trim()) runSearch(live, { chapter });
       else store.set({ chapter });
     });
     limitSelect.addEventListener('change', () => {
       const limit = Number(limitSelect.value) || 20;
+      renderFiltersSummary();
       const live = searchInput.value.trim() ? searchInput.value : store.get().query ?? '';
       if (live.trim()) runSearch(live, { limit });
       else store.set({ limit });
     });
+    filtersButton.addEventListener('click', () => {
+      const nextOpen = !(store.get().filtersOpen === true);
+      store.set({ filtersOpen: nextOpen });
+      applyFiltersDisclosure(nextOpen);
+    });
+    legendToggle.addEventListener('click', () => {
+      legendOpen = !legendOpen;
+      syncLegendVisibility();
+    });
 
     renderChapterOptions();
     renderTranslation();
+    renderFiltersSummary();
     renderResults();
     syncBasket();
   }
 
   function currentValues() {
     return { lang: store.get().language, chapter: store.get().chapter ?? 'all' };
+  }
+
+  /** @param {boolean} open */
+  function applyFiltersDisclosure(open) {
+    if (!shell) return;
+    shell.filtersBody.hidden = !open;
+    shell.filtersButton.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+
+  function renderFiltersSummary() {
+    if (!shell) return;
+    const { lang, chapter } = currentValues();
+    const selectedValue = shell.chapterSelect.value || chapter || 'all';
+    let chapterText = t(lang, 'filters.allChapters');
+    if (selectedValue !== 'all') {
+      const item = chapters.find((entry) => entry.id === selectedValue);
+      chapterText = item
+        ? chapterLabel(lang, item.id, item.name ?? item.id)
+        : chapterLabel(lang, selectedValue, selectedValue);
+    }
+    const limitValue = Number(shell.limitSelect.value) || Number(store.get().limit) || 20;
+    shell.filtersSummary.textContent = t(lang, 'filters.summary', {
+      chapter: chapterText,
+      limit: formatCount(limitValue),
+    });
   }
 
   function renderChapterOptions() {
@@ -308,6 +378,7 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
     } else {
       replaceChildren(shell.chapterStatus);
     }
+    renderFiltersSummary();
   }
 
   async function loadChapters() {
@@ -334,10 +405,8 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
     const translated = store.get().translated;
     const body = shell.translationBody;
     if (!translated) {
-      replaceChildren(
-        body,
-        el('p', { class: 'term-summary-empty', text: t(lang, 'translation.empty') }),
-      );
+      replaceChildren(body);
+      body.hidden = true;
       return;
     }
     const terms = Array.isArray(translated.englishTerms)
@@ -346,32 +415,50 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
     const unmatched = Array.isArray(translated.unmatched)
       ? translated.unmatched.filter((term) => typeof term === 'string')
       : [];
+    if (!terms.length && !unmatched.length) {
+      replaceChildren(body);
+      body.hidden = true;
+      return;
+    }
+    body.hidden = false;
     replaceChildren(body);
     if (terms.length) {
       body.append(
         el(
           'div',
-          { class: 'term-chips' },
+          { class: 'term-chips translation-terms' },
           terms.map((term) => el('span', { class: 'term-chip', lang: 'en', text: term })),
         ),
       );
-    } else if (!unmatched.length) {
-      body.append(el('p', { class: 'term-summary-empty', text: t(lang, 'translation.empty') }));
     }
     if (unmatched.length) {
       body.append(
         el(
           'div',
-          { class: 'warning-box' },
-          el('p', { text: t(lang, 'translation.unmatched') }),
+          { class: 'translation-warning' },
+          el('span', { class: 'translation-warning-label', text: t(lang, 'translation.unmatched') }),
           el(
             'div',
             { class: 'term-chips' },
-            unmatched.map((term) => el('span', { class: 'term-chip', text: term })),
+            unmatched.map((term) => el('span', { class: 'term-chip warning-chip', text: term })),
           ),
         ),
       );
     }
+  }
+
+  function syncLegendVisibility() {
+    if (!shell) return;
+    const visible = legendOpen && !shell.resultsHeader.hidden;
+    shell.legendPanel.hidden = !visible;
+    shell.legendToggle.setAttribute('aria-expanded', visible ? 'true' : 'false');
+  }
+
+  /** @param {boolean} hidden */
+  function setResultsHeaderHidden(hidden) {
+    if (!shell) return;
+    shell.resultsHeader.hidden = hidden;
+    syncLegendVisibility();
   }
 
   function createSkeletonCard() {
@@ -418,7 +505,7 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
     cards.clear();
 
     if (status === 'idle' || (!query && status !== 'error')) {
-      shell.resultsHeader.hidden = true;
+      setResultsHeaderHidden(true);
       shell.resultsBody.setAttribute('aria-busy', 'false');
       replaceChildren(
         shell.resultsBody,
@@ -432,7 +519,7 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
     }
 
     if (status === 'error') {
-      shell.resultsHeader.hidden = true;
+      setResultsHeaderHidden(true);
       shell.resultsBody.setAttribute('aria-busy', 'false');
       replaceChildren(
         shell.resultsBody,
@@ -458,7 +545,7 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
     }
 
     if (status === 'loading' && results.length === 0) {
-      shell.resultsHeader.hidden = false;
+      setResultsHeaderHidden(false);
       shell.resultsCount.textContent = t(lang, 'search.searching');
       shell.resultsQuery.textContent = query ? t(lang, 'results.query', { query }) : '';
       shell.resultsBody.setAttribute('aria-busy', 'true');
@@ -469,9 +556,11 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
       return;
     }
 
-    shell.resultsHeader.hidden = false;
+    setResultsHeaderHidden(false);
     shell.resultsCount.textContent =
-      status === 'loading' ? t(lang, 'search.searching') : t(lang, 'results.count', { count: total });
+      status === 'loading'
+        ? t(lang, 'search.searching')
+        : t(lang, 'results.count', { count: formatCount(total) });
     shell.resultsQuery.textContent = query ? t(lang, 'results.query', { query }) : '';
     shell.resultsBody.setAttribute('aria-busy', status === 'loading' ? 'true' : 'false');
 
@@ -524,7 +613,7 @@ export function mountSearchView({ container, store, addToBasket, clarifyRubric }
               el('button', {
                 type: 'button',
                 class: 'btn btn-secondary',
-                text: t(lang, 'results.loadMoreCount', { count: moreCount }),
+                text: t(lang, 'results.loadMoreCount', { count: formatCount(moreCount) }),
                 onClick: () => runSearch(store.get().query, { limit: nextLimit, keepResults: true }),
               }),
             ),

@@ -10,9 +10,25 @@ export const STORAGE_VERSION = 1;
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MAX_BASKET_ITEMS = 500;
 
-/** @returns {{ v: number, basket: string[], theme: ('light'|'dark'|null), language: ('bn'|'en'|null) }} */
+/**
+ * @returns {{
+ *   v: number,
+ *   basket: string[],
+ *   theme: ('light'|'dark'|null),
+ *   language: ('bn'|'en'|null),
+ *   filtersOpen: boolean,
+ *   disclaimerCollapsed: (boolean|null),
+ * }} `disclaimerCollapsed: null` means the disclaimer has not been seen yet.
+ */
 export function defaultPersistedState() {
-  return { v: STORAGE_VERSION, basket: [], theme: null, language: null };
+  return {
+    v: STORAGE_VERSION,
+    basket: [],
+    theme: null,
+    language: null,
+    filtersOpen: false,
+    disclaimerCollapsed: null,
+  };
 }
 
 /**
@@ -41,7 +57,10 @@ export function normalizePersistedState(raw) {
 
   const theme = value.theme === 'light' || value.theme === 'dark' ? value.theme : null;
   const language = value.language === 'bn' || value.language === 'en' ? value.language : null;
-  return { v: STORAGE_VERSION, basket, theme, language };
+  const filtersOpen = value.filtersOpen === true;
+  const disclaimerCollapsed =
+    typeof value.disclaimerCollapsed === 'boolean' ? value.disclaimerCollapsed : null;
+  return { v: STORAGE_VERSION, basket, theme, language, filtersOpen, disclaimerCollapsed };
 }
 
 /**
@@ -63,7 +82,7 @@ export function createStorage(backend) {
   }
 
   return {
-    /** @returns {{ v: number, basket: string[], theme: ('light'|'dark'|null), language: ('bn'|'en'|null) }} */
+    /** @returns {ReturnType<typeof defaultPersistedState>} */
     load() {
       let raw = memory;
       try {
@@ -81,7 +100,13 @@ export function createStorage(backend) {
     },
 
     /**
-     * @param {{ basket?: string[], theme?: ('light'|'dark'|null), language?: ('bn'|'en'|null) }} state
+     * @param {{
+     *   basket?: string[],
+     *   theme?: ('light'|'dark'|null),
+     *   language?: ('bn'|'en'|null),
+     *   filtersOpen?: boolean,
+     *   disclaimerCollapsed?: (boolean|null),
+     * }} state
      * @returns {boolean} true when written to the real backend, false when only kept in memory.
      */
     save(state) {

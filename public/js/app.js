@@ -5,12 +5,15 @@ import { createStorage } from './storage.js';
 import { createRouter } from './router.js';
 import { t } from './i18n.js';
 import { initTabs } from './components/tabs.js';
+import { createDisclaimer } from './components/disclaimer.js';
 import { mountSearchView } from './views/search.js';
 import { mountClarifyView } from './views/clarify.js';
 import { mountMatrixView } from './views/matrix.js';
 
 const storage = createStorage();
 const persisted = storage.load();
+const firstDisclaimerVisit = persisted.disclaimerCollapsed === null;
+let disclaimerCollapsedDefault = firstDisclaimerVisit ? true : persisted.disclaimerCollapsed;
 
 const darkQuery =
   typeof window.matchMedia === 'function' ? window.matchMedia('(prefers-color-scheme: dark)') : null;
@@ -29,6 +32,7 @@ const store = createStore({
   basket: persisted.basket,
   language: persisted.language ?? 'bn',
   theme: persisted.theme,
+  filtersOpen: persisted.filtersOpen === true,
 });
 
 const liveRegion = document.getElementById('live-region');
@@ -46,7 +50,13 @@ function announce(message) {
 
 function persist() {
   const state = store.get();
-  storage.save({ basket: state.basket, theme: state.theme, language: state.language });
+  storage.save({
+    basket: state.basket,
+    theme: state.theme,
+    language: state.language,
+    filtersOpen: state.filtersOpen === true,
+    disclaimerCollapsed: disclaimerCollapsedDefault,
+  });
 }
 
 function resolvedTheme() {
@@ -104,6 +114,7 @@ function applyLanguage() {
 
   updateBasketBadge();
   applyTheme();
+  if (disclaimerController) disclaimerController.setLanguage(lang);
 }
 
 /** @param {any} rubric */
@@ -138,7 +149,23 @@ const router = createRouter({
 
 const navigate = (tab) => router.navigate(tab);
 
+let disclaimerController = null;
+
+const disclaimer = document.getElementById('disclaimer');
+disclaimerController = createDisclaimer({
+  root: disclaimer,
+  text: document.getElementById('disclaimer-text'),
+  toggle: /** @type {any} */ (document.getElementById('disclaimer-toggle')),
+  lang: store.get().language,
+  open: firstDisclaimerVisit ? true : !persisted.disclaimerCollapsed,
+  onToggle(open) {
+    disclaimerCollapsedDefault = !open;
+    persist();
+  },
+});
+
 applyLanguage();
+if (firstDisclaimerVisit) persist();
 
 mountSearchView({
   container: document.getElementById('panel-search'),
@@ -183,9 +210,14 @@ if (darkQuery) {
   else if (typeof darkQuery.addListener === 'function') darkQuery.addListener(onSchemeChange);
 }
 
-store.subscribe(() => {
+let lastFiltersOpen = store.get().filtersOpen;
+store.subscribe((state) => {
   // updateBasketBadge is cheap and keeps the tab label in sync with language.
   updateBasketBadge();
+  if (state.filtersOpen !== lastFiltersOpen) {
+    lastFiltersOpen = state.filtersOpen;
+    persist();
+  }
 });
 
 router.start();

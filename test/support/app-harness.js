@@ -99,15 +99,36 @@ export function buildShell(document) {
   const title = document.createElement('h1');
   title.setAttribute('data-i18n', 'brand.tagline');
 
+  const disclaimer = document.createElement('aside');
+  disclaimer.setAttribute('id', 'disclaimer');
+  const disclaimerText = document.createElement('p');
+  disclaimerText.setAttribute('id', 'disclaimer-text');
+  disclaimerText.setAttribute('data-i18n', 'disclaimer.text');
+  const disclaimerToggle = document.createElement('button');
+  disclaimerToggle.setAttribute('id', 'disclaimer-toggle');
+  disclaimerToggle.setAttribute('type', 'button');
+
   document.title = '';
-  return { tablist, panels, langButtons, themeToggle, badge, live, title };
+  return {
+    tablist,
+    panels,
+    langButtons,
+    themeToggle,
+    badge,
+    live,
+    title,
+    disclaimer,
+    disclaimerText,
+    disclaimerToggle,
+  };
 }
 
 /**
  * Import public/js/app.js as if index.html just loaded on the given hash.
  * @param {string} hash
+ * @param {{ storage?: Map<string, string> }} [options]
  */
-export async function bootRoute(hash) {
+export async function bootRoute(hash, options = {}) {
   const document = installFakeDom();
   const shell = buildShell(document);
   const win = createFakeWindow(hash);
@@ -117,7 +138,7 @@ export async function bootRoute(hash) {
   const oldFetch = globalThis.fetch;
   const oldLocalStorage = globalThis.localStorage;
 
-  const storage = new Map();
+  const storage = options.storage ?? new Map();
   globalThis.window = /** @type {any} */ (win);
   globalThis.localStorage = /** @type {any} */ ({
     getItem(key) {
@@ -163,5 +184,5 @@ export async function bootRoute(hash) {
     else globalThis.localStorage = oldLocalStorage;
   }
 
-  return { document, shell, win };
+  return { document, shell, win, storage };
 }

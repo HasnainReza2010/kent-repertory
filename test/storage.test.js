@@ -38,13 +38,26 @@ test('persisted state discards unknown versions and bounds/dedupes basket ids', 
     basket: ['head-1', 'head-1', 'bad id', '../x', 42, 'cough-780-28', 'x'.repeat(81)],
     theme: 'neon',
     language: 'fr',
+    filtersOpen: 'yes',
+    disclaimerCollapsed: 'no',
   });
   assert.deepEqual(state, {
     v: 1,
     basket: ['head-1', 'cough-780-28'],
     theme: null,
     language: null,
+    filtersOpen: false,
+    disclaimerCollapsed: null,
   });
+
+  const prefs = normalizePersistedState({
+    v: STORAGE_VERSION,
+    basket: [],
+    filtersOpen: true,
+    disclaimerCollapsed: false,
+  });
+  assert.equal(prefs.filtersOpen, true);
+  assert.equal(prefs.disclaimerCollapsed, false);
 
   const many = normalizePersistedState({
     v: STORAGE_VERSION,
@@ -53,16 +66,27 @@ test('persisted state discards unknown versions and bounds/dedupes basket ids', 
   assert.equal(many.basket.length, 500);
 });
 
-test('storage saves and loads basket, theme and language through the backend', () => {
+test('storage saves and loads basket, theme, language and UI preferences through the backend', () => {
   const backend = memoryBackend();
   const storage = createStorage(backend);
   assert.deepEqual(storage.load(), defaultPersistedState());
-  assert.equal(storage.save({ basket: ['head-132-32'], theme: 'dark', language: 'en' }), true);
+  assert.equal(
+    storage.save({
+      basket: ['head-132-32'],
+      theme: 'dark',
+      language: 'en',
+      filtersOpen: true,
+      disclaimerCollapsed: true,
+    }),
+    true,
+  );
   assert.deepEqual(storage.load(), {
     v: 1,
     basket: ['head-132-32'],
     theme: 'dark',
     language: 'en',
+    filtersOpen: true,
+    disclaimerCollapsed: true,
   });
   assert.match(backend.peek() ?? '', /head-132-32/);
   storage.clear();
@@ -89,6 +113,8 @@ test('storage recovers from corrupt JSON and falls back to memory when storage t
     basket: ['sleep-1251-34'],
     theme: 'light',
     language: 'bn',
+    filtersOpen: false,
+    disclaimerCollapsed: null,
   });
 });
 

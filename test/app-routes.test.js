@@ -58,6 +58,59 @@ test('index.html panels start hidden and base.css enforces [hidden]', async () =
   }
 });
 
+test('disclaimer starts expanded on first visit and remembers collapsed/expanded choice', async () => {
+  const first = await bootRoute('#/search');
+  assert.equal(first.shell.disclaimerText.hidden, false);
+  assert.equal(first.shell.disclaimerToggle.getAttribute('aria-expanded'), 'true');
+  const firstSaved = JSON.parse(first.storage.get('kent-repertory') ?? '{}');
+  assert.equal(firstSaved.disclaimerCollapsed, true);
+  assert.equal(firstSaved.filtersOpen, false);
+
+  const seeded = new Map([
+    [
+      'kent-repertory',
+      JSON.stringify({
+        v: 1,
+        basket: [],
+        theme: null,
+        language: 'bn',
+        filtersOpen: true,
+        disclaimerCollapsed: true,
+      }),
+    ],
+  ]);
+  const second = await bootRoute('#/search', { storage: seeded });
+  assert.equal(second.shell.disclaimerText.hidden, true);
+  assert.equal(second.shell.disclaimerToggle.getAttribute('aria-expanded'), 'false');
+  assert.match(second.shell.disclaimerToggle.textContent, /পড়ুন/);
+  const searchPanel = second.shell.panels.get('search');
+  assert.equal(searchPanel.querySelector('.filters-toggle').getAttribute('aria-expanded'), 'true');
+
+  const previousStorage = globalThis.localStorage;
+  globalThis.localStorage = /** @type {any} */ ({
+    getItem(key) {
+      return seeded.has(key) ? seeded.get(key) : null;
+    },
+    setItem(key, value) {
+      seeded.set(key, String(value));
+    },
+    removeItem(key) {
+      seeded.delete(key);
+    },
+  });
+  try {
+    second.shell.disclaimerToggle.dispatch('click');
+  } finally {
+    if (previousStorage === undefined) delete globalThis.localStorage;
+    else globalThis.localStorage = previousStorage;
+  }
+  assert.equal(second.shell.disclaimerText.hidden, false);
+  assert.equal(second.shell.disclaimerToggle.getAttribute('aria-expanded'), 'true');
+  const expandedSaved = JSON.parse(seeded.get('kent-repertory') ?? '{}');
+  assert.equal(expandedSaved.disclaimerCollapsed, false);
+  assert.equal(expandedSaved.filtersOpen, true);
+});
+
 for (const tab of ['search', 'clarify', 'matrix']) {
   test(`direct first load on #/${tab} mounts non-empty visible content and sets the booted flag`, async () => {
     const { document, shell, win } = await bootRoute(`#/${tab}`);

@@ -308,9 +308,164 @@ test('Search tab shows error with retry, and language toggle rebuilds copy safel
       assert.match(container.querySelector('.card-meta').textContent, /Page 132/);
       assert.match(container.querySelector('.add-btn').textContent, /Add to Case/);
       assert.equal(container.querySelector('.results-count').textContent, 'Rubrics matched: 1');
+      assert.equal(container.querySelector('.filters-summary').textContent, 'All chapters · 20 results');
+      assert.equal(container.querySelector('.disclaimer-toggle'), null);
       assert.equal(container.querySelector('#search-chapter').children[1].textContent, 'Head');
       assert.equal(container.querySelector('#search-chapter').disabled, false);
       input.value = 'headache';
+      view.destroy();
+    },
+  );
+});
+
+test('Search tab uses compact filters, translated chips, a legend toggle and formatted result counts', async () => {
+  const document = installFakeDom();
+  const container = document.createElement('section');
+  const store = createStore(initialState());
+  const sample = makeResult(0);
+  await withMockFetch(
+    (url) => {
+      if (url === '/api/chapters') return okJson({ chapters: CHAPTERS });
+      if (url.startsWith('/api/search')) {
+        return okJson({
+          ...searchPayload('মাথা ব্যথা', 1234, [sample]),
+          translated: {
+            original: 'মাথা ব্যথা অজানা',
+            tokens: ['মাথা', 'ব্যথা', 'অজানা'],
+            englishTerms: ['headache'],
+            concepts: [],
+            unmatched: ['অজানা'],
+          },
+        });
+      }
+      throw new Error(`unexpected ${url}`);
+    },
+    async () => {
+      const view = mountSearchView({
+        container,
+        store,
+        addToBasket: () => {},
+        clarifyRubric: () => {},
+      });
+      await wait();
+
+      const filterToggle = container.querySelector('.filters-toggle');
+      const filtersBody = container.querySelector('#search-filters-body');
+      assert.equal(filterToggle.getAttribute('aria-expanded'), 'false');
+      assert.equal(filtersBody.hidden, true);
+      assert.match(container.querySelector('.filters-summary').textContent, /সব চ্যাপ্টার · 20টি ফলাফল/);
+      assert.equal(container.querySelector('.translation-body').hidden, true);
+      assert.equal(container.querySelector('.grade-legend-panel').hidden, true);
+
+      filterToggle.dispatch('click');
+      assert.equal(store.get().filtersOpen, true);
+      assert.equal(filterToggle.getAttribute('aria-expanded'), 'true');
+      assert.equal(filtersBody.hidden, false);
+
+      const input = container.querySelector('#search-query');
+      input.value = 'মাথা ব্যথা';
+      container.querySelector('form').dispatch('submit');
+      await wait(20);
+
+      const translation = container.querySelector('.translation-body');
+      assert.equal(translation.hidden, false);
+      assert.equal(translation.querySelector('.translation-terms').querySelectorAll('.term-chip').length, 1);
+      assert.equal(translation.querySelectorAll('.warning-chip').length, 1);
+      assert.match(translation.textContent, /অনুবাদ হয়নি/);
+      assert.match(translation.textContent, /অজানা/);
+      assert.equal(container.querySelector('.results-count').textContent, '1,234টি রুব্রিক মিলেছে');
+
+      const legendToggle = container.querySelector('.legend-toggle');
+      const legendPanel = container.querySelector('.grade-legend-panel');
+      assert.ok(legendToggle);
+      assert.equal(legendToggle.getAttribute('aria-expanded'), 'false');
+      legendToggle.dispatch('click');
+      assert.equal(legendToggle.getAttribute('aria-expanded'), 'true');
+      assert.equal(legendPanel.hidden, false);
+      assert.match(legendPanel.textContent, /গ্রেড 3/);
+
+      const chapterSelect = container.querySelector('#search-chapter');
+      chapterSelect.value = 'head';
+      chapterSelect.dispatch('change');
+      await wait(20);
+      const limitSelect = container.querySelector('#search-limit');
+      limitSelect.value = '50';
+      limitSelect.dispatch('change');
+      await wait(20);
+      assert.match(container.querySelector('.filters-summary').textContent, /মাথা — Head · 50টি ফলাফল/);
+      view.destroy();
+    },
+  );
+});
+
+test('Rubric card sorts remedy preview by grade, summarizes grades and toggles full list without mutating data', async () => {
+  const document = installFakeDom();
+  const container = document.createElement('section');
+  const store = createStore(initialState());
+  const remedies = Array.from({ length: 20 }, (_, index) => ({
+    abbr: `S${index + 1}.`,
+    grade: index < 10 ? 1 : index < 15 ? 2 : 3,
+  }));
+  const sourceOrder = remedies.map((remedy) => remedy.abbr);
+  const sample = makeResult(0, { remedies });
+  await withMockFetch(
+    (url) => {
+      if (url === '/api/chapters') return okJson({ chapters: CHAPTERS });
+      if (url.startsWith('/api/search')) return okJson(searchPayload('headache', 1, [sample]));
+      throw new Error(`unexpected ${url}`);
+    },
+    async () => {
+      const view = mountSearchView({
+        container,
+        store,
+        addToBasket: () => {},
+        clarifyRubric: () => {},
+      });
+      await wait();
+      const input = container.querySelector('#search-query');
+      input.value = 'headache';
+      container.querySelector('form').dispatch('submit');
+      await wait(20);
+
+      const card = container.querySelector('.rubric-card');
+      const previewBadges = card.querySelectorAll('.remedy-badge');
+      assert.equal(previewBadges.length, 18);
+      assert.deepEqual(
+        previewBadges.slice(0, 3).map((badge) => badge.querySelector('.remedy-abbr').textContent),
+        ['S16.', 'S17.', 'S18.'],
+      );
+      assert.equal(card.querySelector('.grade-summary').textContent, 'G3: 5 · G2: 5 · G1: 10');
+      assert.match(card.querySelector('.remedy-more').textContent, /2/);
+      assert.deepEqual(sample.remedies.map((remedy) => remedy.abbr), sourceOrder);
+
+      card.querySelector('.remedy-more').dispatch('click');
+      assert.equal(card.querySelector('.remedy-more'), null);
+      assert.equal(card.querySelectorAll('.remedy-badge').length, 20);
+      const orderButtons = card.querySelectorAll('.remedy-order-btn');
+      assert.equal(orderButtons.length, 2);
+      assert.equal(orderButtons[0].getAttribute('aria-pressed'), 'true');
+      assert.equal(orderButtons[1].getAttribute('aria-pressed'), 'false');
+      assert.equal(
+        card.querySelector('.remedy-badge').querySelector('.remedy-abbr').textContent,
+        'S16.',
+      );
+
+      orderButtons[1].dispatch('click');
+      assert.equal(orderButtons[0].getAttribute('aria-pressed'), 'false');
+      assert.equal(orderButtons[1].getAttribute('aria-pressed'), 'true');
+      assert.deepEqual(
+        card
+          .querySelectorAll('.remedy-badge')
+          .map((badge) => badge.querySelector('.remedy-abbr').textContent),
+        sourceOrder,
+      );
+
+      orderButtons[0].dispatch('click');
+      assert.equal(
+        card.querySelector('.remedy-badge').querySelector('.remedy-abbr').textContent,
+        'S16.',
+      );
+      assert.deepEqual(sample.remedies.map((remedy) => remedy.abbr), sourceOrder);
       view.destroy();
     },
   );
