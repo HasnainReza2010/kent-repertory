@@ -13,6 +13,19 @@ node server.js
 
 Then open `http://localhost:3000` on the phone. Check `http://localhost:3000/api/health`.
 
+## UI (Phase 3)
+
+Open `http://localhost:3000` in a browser. The app has three hash-routed tabs
+(`#/search`, `#/clarify`, `#/matrix`), a Bangla/English toggle, light/dark
+themes, and a visible clinical disclaimer. Search accepts Bangla, English or
+mixed queries, supports chapter and limit filters, and adds rubrics to the
+local case basket (persisted in `localStorage` under `kent-repertory`). Clarify
+and Case Matrix are Phase 3 shells/placeholders until Phases 4 and 5.
+
+All UI copy lives in `public/js/i18n.js`; colours, fonts and design tokens live
+in `public/css/tokens.css`. Fonts are self-hosted under `public/fonts/` and
+there are no third-party runtime requests.
+
 ## API (Phase 2)
 
 All endpoints accept `GET` and `HEAD` only and return JSON; other methods return `405` with `Allow: GET, HEAD`.
