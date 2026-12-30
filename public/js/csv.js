@@ -36,7 +36,6 @@ export function csvRow(cells) {
  * @param {{
  *   scoring: any,
  *   notes?: string,
- *   filenameDate?: string,
  * }} options
  * @returns {string}
  */
