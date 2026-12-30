@@ -74,7 +74,7 @@ async function main() {
     const manifest = await readJson(path.join(options.processedDir, 'manifest.json'));
     parseReport = await readJson(path.join(options.processedDir, 'parse-report.json'));
     const entries = await fs.readdir(options.processedDir);
-    const ignored = new Set(['manifest.json', 'parse-report.json']);
+    const ignored = new Set(['manifest.json', 'parse-report.json', 'remedies.json']);
     const chapterFiles = [];
     for (const name of entries.sort()) {
       if (!name.endsWith('.json') || ignored.has(name)) continue;

@@ -1,0 +1,3167 @@
+[
+  {
+    "key": "abies-c",
+    "abbr": "Abies-c.",
+    "name": null
+  },
+  {
+    "key": "abies-n",
+    "abbr": "Abies-n.",
+    "name": null
+  },
+  {
+    "key": "abrot",
+    "abbr": "Abrot.",
+    "name": null
+  },
+  {
+    "key": "absin",
+    "abbr": "Absin.",
+    "name": null
+  },
+  {
+    "key": "acal",
+    "abbr": "Acal.",
+    "name": null
+  },
+  {
+    "key": "acet-ac",
+    "abbr": "Acet-ac.",
+    "name": null
+  },
+  {
+    "key": "acon",
+    "abbr": "Acon.",
+    "name": null
+  },
+  {
+    "key": "acon-c",
+    "abbr": "Acon-c.",
+    "name": null
+  },
+  {
+    "key": "acon-f",
+    "abbr": "Acon-f.",
+    "name": null
+  },
+  {
+    "key": "acon-l",
+    "abbr": "Acon-l.",
+    "name": null
+  },
+  {
+    "key": "act-sp",
+    "abbr": "Act-sp.",
+    "name": null
+  },
+  {
+    "key": "aesc",
+    "abbr": "Aesc.",
+    "name": null
+  },
+  {
+    "key": "aesc-g",
+    "abbr": "Aesc-g.",
+    "name": null
+  },
+  {
+    "key": "aeth",
+    "abbr": "Aeth.",
+    "name": null
+  },
+  {
+    "key": "agar",
+    "abbr": "Agar.",
+    "name": null
+  },
+  {
+    "key": "agar-em",
+    "abbr": "agar-em.",
+    "name": null
+  },
+  {
+    "key": "agar-ph",
+    "abbr": "Agar-ph.",
+    "name": null
+  },
+  {
+    "key": "agn",
+    "abbr": "agn.",
+    "name": null
+  },
+  {
+    "key": "ail",
+    "abbr": "ail.",
+    "name": null
+  },
+  {
+    "key": "alco",
+    "abbr": "Alco.",
+    "name": null
+  },
+  {
+    "key": "alet",
+    "abbr": "alet.",
+    "name": null
+  },
+  {
+    "key": "all-c",
+    "abbr": "all-c.",
+    "name": null
+  },
+  {
+    "key": "all-s",
+    "abbr": "all-s.",
+    "name": null
+  },
+  {
+    "key": "aloe",
+    "abbr": "aloe.",
+    "name": null
+  },
+  {
+    "key": "alst",
+    "abbr": "Alst.",
+    "name": null
+  },
+  {
+    "key": "alum",
+    "abbr": "Alum.",
+    "name": null
+  },
+  {
+    "key": "alum-m",
+    "abbr": "alum-m.",
+    "name": null
+  },
+  {
+    "key": "alum-sil",
+    "abbr": "Alum-sil.",
+    "name": null
+  },
+  {
+    "key": "alumn",
+    "abbr": "alumn.",
+    "name": null
+  },
+  {
+    "key": "am-be",
+    "abbr": "Am-be.",
+    "name": null
+  },
+  {
+    "key": "am-br",
+    "abbr": "am-br.",
+    "name": null
+  },
+  {
+    "key": "am-c",
+    "abbr": "am-c.",
+    "name": null
+  },
+  {
+    "key": "am-caust",
+    "abbr": "am-caust.",
+    "name": null
+  },
+  {
+    "key": "am-m",
+    "abbr": "am-m.",
+    "name": null
+  },
+  {
+    "key": "ambr",
+    "abbr": "ambr.",
+    "name": null
+  },
+  {
+    "key": "aml-n",
+    "abbr": "aml-n.",
+    "name": null
+  },
+  {
+    "key": "ammc",
+    "abbr": "ammc.",
+    "name": null
+  },
+  {
+    "key": "amph",
+    "abbr": "Amph.",
+    "name": null
+  },
+  {
+    "key": "amyg",
+    "abbr": "amyg.",
+    "name": null
+  },
+  {
+    "key": "anac",
+    "abbr": "anac.",
+    "name": null
+  },
+  {
+    "key": "anac-oc",
+    "abbr": "anac-oc.",
+    "name": null
+  },
+  {
+    "key": "anag",
+    "abbr": "anag.",
+    "name": null
+  },
+  {
+    "key": "anan",
+    "abbr": "anan.",
+    "name": null
+  },
+  {
+    "key": "ang",
+    "abbr": "ang.",
+    "name": null
+  },
+  {
+    "key": "anil",
+    "abbr": "Anil.",
+    "name": null
+  },
+  {
+    "key": "ant-a",
+    "abbr": "ant-a.",
+    "name": null
+  },
+  {
+    "key": "ant-c",
+    "abbr": "ant-c.",
+    "name": null
+  },
+  {
+    "key": "ant-chl",
+    "abbr": "Ant-chl.",
+    "name": null
+  },
+  {
+    "key": "ant-ox",
+    "abbr": "ant-ox.",
+    "name": null
+  },
+  {
+    "key": "ant-s",
+    "abbr": "ant-s.",
+    "name": null
+  },
+  {
+    "key": "ant-t",
+    "abbr": "ant-t.",
+    "name": null
+  },
+  {
+    "key": "anth",
+    "abbr": "anth.",
+    "name": null
+  },
+  {
+    "key": "anthr",
+    "abbr": "anthr.",
+    "name": null
+  },
+  {
+    "key": "anthro",
+    "abbr": "anthro.",
+    "name": null
+  },
+  {
+    "key": "ap-g",
+    "abbr": "ap-g.",
+    "name": null
+  },
+  {
+    "key": "aphis",
+    "abbr": "aphis.",
+    "name": null
+  },
+  {
+    "key": "apis",
+    "abbr": "apis.",
+    "name": null
+  },
+  {
+    "key": "apoc",
+    "abbr": "apoc.",
+    "name": null
+  },
+  {
+    "key": "apoc-a",
+    "abbr": "apoc-a.",
+    "name": null
+  },
+  {
+    "key": "apom",
+    "abbr": "Apom.",
+    "name": null
+  },
+  {
+    "key": "aral",
+    "abbr": "aral.",
+    "name": null
+  },
+  {
+    "key": "aran",
+    "abbr": "aran.",
+    "name": null
+  },
+  {
+    "key": "aran-s",
+    "abbr": "aran-s.",
+    "name": null
+  },
+  {
+    "key": "arg-c",
+    "abbr": "arg-c.",
+    "name": null
+  },
+  {
+    "key": "arg-m",
+    "abbr": "arg-m.",
+    "name": null
+  },
+  {
+    "key": "arg-mur",
+    "abbr": "arg-mur.",
+    "name": null
+  },
+  {
+    "key": "arg-n",
+    "abbr": "arg-n.",
+    "name": null
+  },
+  {
+    "key": "arn",
+    "abbr": "arn.",
+    "name": null
+  },
+  {
+    "key": "ars",
+    "abbr": "ars.",
+    "name": null
+  },
+  {
+    "key": "ars-h",
+    "abbr": "ars-h.",
+    "name": null
+  },
+  {
+    "key": "ars-i",
+    "abbr": "ars-i.",
+    "name": null
+  },
+  {
+    "key": "ars-m",
+    "abbr": "ars-m.",
+    "name": null
+  },
+  {
+    "key": "ars-n",
+    "abbr": "ars-n.",
+    "name": null
+  },
+  {
+    "key": "ars-s-f",
+    "abbr": "ars-s-f.",
+    "name": null
+  },
+  {
+    "key": "ars-s-r",
+    "abbr": "ars-s-r.",
+    "name": null
+  },
+  {
+    "key": "art-v",
+    "abbr": "art-v.",
+    "name": null
+  },
+  {
+    "key": "arum-d",
+    "abbr": "arum-d.",
+    "name": null
+  },
+  {
+    "key": "arum-i",
+    "abbr": "arum-i.",
+    "name": null
+  },
+  {
+    "key": "arum-m",
+    "abbr": "arum-m.",
+    "name": null
+  },
+  {
+    "key": "arum-t",
+    "abbr": "arum-t.",
+    "name": null
+  },
+  {
+    "key": "arund",
+    "abbr": "arund.",
+    "name": null
+  },
+  {
+    "key": "arund-d",
+    "abbr": "arund-d.",
+    "name": null
+  },
+  {
+    "key": "asaf",
+    "abbr": "asaf.",
+    "name": null
+  },
+  {
+    "key": "asar",
+    "abbr": "asar.",
+    "name": null
+  },
+  {
+    "key": "asc-c",
+    "abbr": "asc-c.",
+    "name": null
+  },
+  {
+    "key": "asc-t",
+    "abbr": "asc-t.",
+    "name": null
+  },
+  {
+    "key": "asim",
+    "abbr": "asim.",
+    "name": null
+  },
+  {
+    "key": "aspar",
+    "abbr": "aspar.",
+    "name": null
+  },
+  {
+    "key": "astac",
+    "abbr": "astac.",
+    "name": null
+  },
+  {
+    "key": "aster",
+    "abbr": "aster.",
+    "name": null
+  },
+  {
+    "key": "atro",
+    "abbr": "atro.",
+    "name": null
+  },
+  {
+    "key": "atro-s",
+    "abbr": "atro-s.",
+    "name": null
+  },
+  {
+    "key": "aur",
+    "abbr": "aur.",
+    "name": null
+  },
+  {
+    "key": "aur-a",
+    "abbr": "aur-a.",
+    "name": null
+  },
+  {
+    "key": "aur-i",
+    "abbr": "aur-i.",
+    "name": null
+  },
+  {
+    "key": "aur-m",
+    "abbr": "aur-m.",
+    "name": null
+  },
+  {
+    "key": "aur-m-n",
+    "abbr": "aur-m-n.",
+    "name": null
+  },
+  {
+    "key": "aur-s",
+    "abbr": "aur-s.",
+    "name": null
+  },
+  {
+    "key": "bad",
+    "abbr": "bad.",
+    "name": null
+  },
+  {
+    "key": "bals",
+    "abbr": "bals.",
+    "name": null
+  },
+  {
+    "key": "bapt",
+    "abbr": "bapt.",
+    "name": null
+  },
+  {
+    "key": "bar-ac",
+    "abbr": "bar-ac.",
+    "name": null
+  },
+  {
+    "key": "bar-c",
+    "abbr": "bar-c.",
+    "name": null
+  },
+  {
+    "key": "bar-i",
+    "abbr": "bar-i.",
+    "name": null
+  },
+  {
+    "key": "bar-m",
+    "abbr": "bar-m.",
+    "name": null
+  },
+  {
+    "key": "bart",
+    "abbr": "bart.",
+    "name": null
+  },
+  {
+    "key": "bell",
+    "abbr": "bell.",
+    "name": null
+  },
+  {
+    "key": "bell-p",
+    "abbr": "Bell-p.",
+    "name": null
+  },
+  {
+    "key": "benz",
+    "abbr": "benz.",
+    "name": null
+  },
+  {
+    "key": "benz-ac",
+    "abbr": "benz-ac.",
+    "name": null
+  },
+  {
+    "key": "benz-n",
+    "abbr": "benz-n.",
+    "name": null
+  },
+  {
+    "key": "berb",
+    "abbr": "berb.",
+    "name": null
+  },
+  {
+    "key": "bism",
+    "abbr": "bism.",
+    "name": null
+  },
+  {
+    "key": "blatta",
+    "abbr": "blatta.",
+    "name": null
+  },
+  {
+    "key": "bol",
+    "abbr": "bol.",
+    "name": null
+  },
+  {
+    "key": "bor",
+    "abbr": "bor.",
+    "name": null
+  },
+  {
+    "key": "bor-ac",
+    "abbr": "bor-ac.",
+    "name": null
+  },
+  {
+    "key": "both",
+    "abbr": "both.",
+    "name": null
+  },
+  {
+    "key": "bov",
+    "abbr": "bov.",
+    "name": null
+  },
+  {
+    "key": "brach",
+    "abbr": "brach.",
+    "name": null
+  },
+  {
+    "key": "brom",
+    "abbr": "brom.",
+    "name": null
+  },
+  {
+    "key": "bruc",
+    "abbr": "bruc.",
+    "name": null
+  },
+  {
+    "key": "bry",
+    "abbr": "bry.",
+    "name": null
+  },
+  {
+    "key": "bufo",
+    "abbr": "bufo.",
+    "name": null
+  },
+  {
+    "key": "bufo-s",
+    "abbr": "bufo-s.",
+    "name": null
+  },
+  {
+    "key": "cact",
+    "abbr": "cact.",
+    "name": null
+  },
+  {
+    "key": "cadm",
+    "abbr": "cadm.",
+    "name": null
+  },
+  {
+    "key": "cahin",
+    "abbr": "cahin.",
+    "name": null
+  },
+  {
+    "key": "caj",
+    "abbr": "caj.",
+    "name": null
+  },
+  {
+    "key": "calad",
+    "abbr": "calad.",
+    "name": null
+  },
+  {
+    "key": "calc",
+    "abbr": "calc.",
+    "name": null
+  },
+  {
+    "key": "calc-ac",
+    "abbr": "Calc-ac.",
+    "name": null
+  },
+  {
+    "key": "calc-ar",
+    "abbr": "calc-ar.",
+    "name": null
+  },
+  {
+    "key": "calc-caust",
+    "abbr": "calc-caust.",
+    "name": null
+  },
+  {
+    "key": "calc-f",
+    "abbr": "calc-f.",
+    "name": null
+  },
+  {
+    "key": "calc-i",
+    "abbr": "calc-i.",
+    "name": null
+  },
+  {
+    "key": "calc-p",
+    "abbr": "calc-p.",
+    "name": null
+  },
+  {
+    "key": "calc-s",
+    "abbr": "calc-s.",
+    "name": null
+  },
+  {
+    "key": "calc-sil",
+    "abbr": "calc-sil.",
+    "name": null
+  },
+  {
+    "key": "calen",
+    "abbr": "calen.",
+    "name": null
+  },
+  {
+    "key": "calli",
+    "abbr": "Calli.",
+    "name": null
+  },
+  {
+    "key": "calo",
+    "abbr": "calo.",
+    "name": null
+  },
+  {
+    "key": "camph",
+    "abbr": "camph.",
+    "name": null
+  },
+  {
+    "key": "canch",
+    "abbr": "Canch.",
+    "name": null
+  },
+  {
+    "key": "cann-i",
+    "abbr": "cann-i.",
+    "name": null
+  },
+  {
+    "key": "cann-s",
+    "abbr": "cann-s.",
+    "name": null
+  },
+  {
+    "key": "canth",
+    "abbr": "canth.",
+    "name": null
+  },
+  {
+    "key": "caps",
+    "abbr": "caps.",
+    "name": null
+  },
+  {
+    "key": "carb-ac",
+    "abbr": "carb-ac.",
+    "name": null
+  },
+  {
+    "key": "carb-an",
+    "abbr": "carb-an.",
+    "name": null
+  },
+  {
+    "key": "carb-h",
+    "abbr": "carb-h.",
+    "name": null
+  },
+  {
+    "key": "carb-o",
+    "abbr": "carb-o.",
+    "name": null
+  },
+  {
+    "key": "carb-s",
+    "abbr": "carb-s.",
+    "name": null
+  },
+  {
+    "key": "carb-v",
+    "abbr": "carb-v.",
+    "name": null
+  },
+  {
+    "key": "card-b",
+    "abbr": "card-b.",
+    "name": null
+  },
+  {
+    "key": "card-m",
+    "abbr": "card-m.",
+    "name": null
+  },
+  {
+    "key": "carl",
+    "abbr": "carl.",
+    "name": null
+  },
+  {
+    "key": "casc",
+    "abbr": "casc.",
+    "name": null
+  },
+  {
+    "key": "cast",
+    "abbr": "cast.",
+    "name": null
+  },
+  {
+    "key": "cast-eq",
+    "abbr": "cast-eq.",
+    "name": null
+  },
+  {
+    "key": "cast-v",
+    "abbr": "cast-v.",
+    "name": null
+  },
+  {
+    "key": "caul",
+    "abbr": "caul.",
+    "name": null
+  },
+  {
+    "key": "caust",
+    "abbr": "caust.",
+    "name": null
+  },
+  {
+    "key": "cean",
+    "abbr": "cean.",
+    "name": null
+  },
+  {
+    "key": "cedr",
+    "abbr": "cedr.",
+    "name": null
+  },
+  {
+    "key": "cench",
+    "abbr": "cench.",
+    "name": null
+  },
+  {
+    "key": "cent",
+    "abbr": "cent.",
+    "name": null
+  },
+  {
+    "key": "cer-s",
+    "abbr": "Cer-s.",
+    "name": null
+  },
+  {
+    "key": "cere-b",
+    "abbr": "cere-b.",
+    "name": null
+  },
+  {
+    "key": "cham",
+    "abbr": "cham.",
+    "name": null
+  },
+  {
+    "key": "chel",
+    "abbr": "chel.",
+    "name": null
+  },
+  {
+    "key": "chen",
+    "abbr": "chen.",
+    "name": null
+  },
+  {
+    "key": "chen-a",
+    "abbr": "chen-a.",
+    "name": null
+  },
+  {
+    "key": "chen-v",
+    "abbr": "chen-v.",
+    "name": null
+  },
+  {
+    "key": "chim",
+    "abbr": "chim.",
+    "name": null
+  },
+  {
+    "key": "chim-m",
+    "abbr": "chim-m.",
+    "name": null
+  },
+  {
+    "key": "chin",
+    "abbr": "chin.",
+    "name": null
+  },
+  {
+    "key": "chin-a",
+    "abbr": "chin-a.",
+    "name": null
+  },
+  {
+    "key": "chin-b",
+    "abbr": "Chin-b.",
+    "name": null
+  },
+  {
+    "key": "chin-s",
+    "abbr": "chin-s.",
+    "name": null
+  },
+  {
+    "key": "chion",
+    "abbr": "chion.",
+    "name": null
+  },
+  {
+    "key": "chlf",
+    "abbr": "chlf.",
+    "name": null
+  },
+  {
+    "key": "chlol",
+    "abbr": "chlol.",
+    "name": null
+  },
+  {
+    "key": "chlor",
+    "abbr": "chlor.",
+    "name": null
+  },
+  {
+    "key": "chol",
+    "abbr": "chol.",
+    "name": null
+  },
+  {
+    "key": "chr-ac",
+    "abbr": "chr-ac.",
+    "name": null
+  },
+  {
+    "key": "chr-ox",
+    "abbr": "Chr-ox.",
+    "name": null
+  },
+  {
+    "key": "cic",
+    "abbr": "cic.",
+    "name": null
+  },
+  {
+    "key": "cimic",
+    "abbr": "cimic.",
+    "name": null
+  },
+  {
+    "key": "cimx",
+    "abbr": "cimx.",
+    "name": null
+  },
+  {
+    "key": "cina",
+    "abbr": "cina.",
+    "name": null
+  },
+  {
+    "key": "cinch",
+    "abbr": "Cinch.",
+    "name": null
+  },
+  {
+    "key": "cinch-b",
+    "abbr": "cinch-b.",
+    "name": null
+  },
+  {
+    "key": "cinnam",
+    "abbr": "cinnam.",
+    "name": null
+  },
+  {
+    "key": "cinnb",
+    "abbr": "cinnb.",
+    "name": null
+  },
+  {
+    "key": "cist",
+    "abbr": "cist.",
+    "name": null
+  },
+  {
+    "key": "cit-ac",
+    "abbr": "Cit-ac.",
+    "name": null
+  },
+  {
+    "key": "cit-v",
+    "abbr": "cit-v.",
+    "name": null
+  },
+  {
+    "key": "clem",
+    "abbr": "clem.",
+    "name": null
+  },
+  {
+    "key": "cob",
+    "abbr": "cob.",
+    "name": null
+  },
+  {
+    "key": "coc-c",
+    "abbr": "coc-c.",
+    "name": null
+  },
+  {
+    "key": "coca",
+    "abbr": "coca.",
+    "name": null
+  },
+  {
+    "key": "cocaine",
+    "abbr": "Cocaine.",
+    "name": null
+  },
+  {
+    "key": "cocc",
+    "abbr": "cocc.",
+    "name": null
+  },
+  {
+    "key": "cocc-s",
+    "abbr": "cocc-s.",
+    "name": null
+  },
+  {
+    "key": "coch",
+    "abbr": "coch.",
+    "name": null
+  },
+  {
+    "key": "cod",
+    "abbr": "cod.",
+    "name": null
+  },
+  {
+    "key": "coff",
+    "abbr": "coff.",
+    "name": null
+  },
+  {
+    "key": "coff-t",
+    "abbr": "coff-t.",
+    "name": null
+  },
+  {
+    "key": "colch",
+    "abbr": "colch.",
+    "name": null
+  },
+  {
+    "key": "coll",
+    "abbr": "coll.",
+    "name": null
+  },
+  {
+    "key": "coloc",
+    "abbr": "coloc.",
+    "name": null
+  },
+  {
+    "key": "colos",
+    "abbr": "colos.",
+    "name": null
+  },
+  {
+    "key": "com",
+    "abbr": "com.",
+    "name": null
+  },
+  {
+    "key": "con",
+    "abbr": "con.",
+    "name": null
+  },
+  {
+    "key": "conv",
+    "abbr": "conv.",
+    "name": null
+  },
+  {
+    "key": "conv-d",
+    "abbr": "conv-d.",
+    "name": null
+  },
+  {
+    "key": "cop",
+    "abbr": "cop.",
+    "name": null
+  },
+  {
+    "key": "cor-r",
+    "abbr": "cor-r.",
+    "name": null
+  },
+  {
+    "key": "cori-r",
+    "abbr": "cori-r.",
+    "name": null
+  },
+  {
+    "key": "corn",
+    "abbr": "corn.",
+    "name": null
+  },
+  {
+    "key": "corn-f",
+    "abbr": "corn-f.",
+    "name": null
+  },
+  {
+    "key": "corn-s",
+    "abbr": "Corn-s.",
+    "name": null
+  },
+  {
+    "key": "cot",
+    "abbr": "cot.",
+    "name": null
+  },
+  {
+    "key": "croc",
+    "abbr": "croc.",
+    "name": null
+  },
+  {
+    "key": "crot-c",
+    "abbr": "crot-c.",
+    "name": null
+  },
+  {
+    "key": "crot-h",
+    "abbr": "crot-h.",
+    "name": null
+  },
+  {
+    "key": "crot-t",
+    "abbr": "crot-t.",
+    "name": null
+  },
+  {
+    "key": "cub",
+    "abbr": "cub.",
+    "name": null
+  },
+  {
+    "key": "culx",
+    "abbr": "culx.",
+    "name": null
+  },
+  {
+    "key": "cund",
+    "abbr": "cund.",
+    "name": null
+  },
+  {
+    "key": "cupr",
+    "abbr": "cupr.",
+    "name": null
+  },
+  {
+    "key": "cupr-ac",
+    "abbr": "cupr-ac.",
+    "name": null
+  },
+  {
+    "key": "cupr-ar",
+    "abbr": "cupr-ar.",
+    "name": null
+  },
+  {
+    "key": "cupr-n",
+    "abbr": "cupr-n.",
+    "name": null
+  },
+  {
+    "key": "cupr-s",
+    "abbr": "cupr-s.",
+    "name": null
+  },
+  {
+    "key": "cur",
+    "abbr": "cur.",
+    "name": null
+  },
+  {
+    "key": "cycl",
+    "abbr": "cycl.",
+    "name": null
+  },
+  {
+    "key": "cypr",
+    "abbr": "cypr.",
+    "name": null
+  },
+  {
+    "key": "daph",
+    "abbr": "daph.",
+    "name": null
+  },
+  {
+    "key": "der",
+    "abbr": "der.",
+    "name": null
+  },
+  {
+    "key": "dig",
+    "abbr": "dig.",
+    "name": null
+  },
+  {
+    "key": "dios",
+    "abbr": "dios.",
+    "name": null
+  },
+  {
+    "key": "dirc",
+    "abbr": "dirc.",
+    "name": null
+  },
+  {
+    "key": "dol",
+    "abbr": "dol.",
+    "name": null
+  },
+  {
+    "key": "dor",
+    "abbr": "dor.",
+    "name": null
+  },
+  {
+    "key": "dros",
+    "abbr": "dros.",
+    "name": null
+  },
+  {
+    "key": "dub",
+    "abbr": "dub.",
+    "name": null
+  },
+  {
+    "key": "dulc",
+    "abbr": "dulc.",
+    "name": null
+  },
+  {
+    "key": "echi",
+    "abbr": "echi.",
+    "name": null
+  },
+  {
+    "key": "elaps",
+    "abbr": "elaps.",
+    "name": null
+  },
+  {
+    "key": "elat",
+    "abbr": "elat.",
+    "name": null
+  },
+  {
+    "key": "epig",
+    "abbr": "epig.",
+    "name": null
+  },
+  {
+    "key": "equis",
+    "abbr": "equis.",
+    "name": null
+  },
+  {
+    "key": "erech",
+    "abbr": "Erech.",
+    "name": null
+  },
+  {
+    "key": "erig",
+    "abbr": "erig.",
+    "name": null
+  },
+  {
+    "key": "ery-a",
+    "abbr": "ery-a.",
+    "name": null
+  },
+  {
+    "key": "ether",
+    "abbr": "ether.",
+    "name": null
+  },
+  {
+    "key": "eucal",
+    "abbr": "eucal.",
+    "name": null
+  },
+  {
+    "key": "eug",
+    "abbr": "eug.",
+    "name": null
+  },
+  {
+    "key": "euon",
+    "abbr": "euon.",
+    "name": null
+  },
+  {
+    "key": "eup-per",
+    "abbr": "eup-per.",
+    "name": null
+  },
+  {
+    "key": "eup-pur",
+    "abbr": "eup-pur.",
+    "name": null
+  },
+  {
+    "key": "eupho",
+    "abbr": "eupho.",
+    "name": null
+  },
+  {
+    "key": "euphr",
+    "abbr": "euphr.",
+    "name": null
+  },
+  {
+    "key": "eupi",
+    "abbr": "eupi.",
+    "name": null
+  },
+  {
+    "key": "fago",
+    "abbr": "fago.",
+    "name": null
+  },
+  {
+    "key": "ferr",
+    "abbr": "ferr.",
+    "name": null
+  },
+  {
+    "key": "ferr-ac",
+    "abbr": "ferr-ac.",
+    "name": null
+  },
+  {
+    "key": "ferr-ar",
+    "abbr": "ferr-ar.",
+    "name": null
+  },
+  {
+    "key": "ferr-i",
+    "abbr": "ferr-i.",
+    "name": null
+  },
+  {
+    "key": "ferr-m",
+    "abbr": "ferr-m.",
+    "name": null
+  },
+  {
+    "key": "ferr-ma",
+    "abbr": "ferr-ma.",
+    "name": null
+  },
+  {
+    "key": "ferr-p",
+    "abbr": "ferr-p.",
+    "name": null
+  },
+  {
+    "key": "ferr-pic",
+    "abbr": "ferr-pic.",
+    "name": null
+  },
+  {
+    "key": "ferr-s",
+    "abbr": "ferr-s.",
+    "name": null
+  },
+  {
+    "key": "fil",
+    "abbr": "fil.",
+    "name": null
+  },
+  {
+    "key": "fl-ac",
+    "abbr": "fl-ac.",
+    "name": null
+  },
+  {
+    "key": "form",
+    "abbr": "form.",
+    "name": null
+  },
+  {
+    "key": "frag-v",
+    "abbr": "frag-v.",
+    "name": null
+  },
+  {
+    "key": "gad",
+    "abbr": "gad.",
+    "name": null
+  },
+  {
+    "key": "gall-ac",
+    "abbr": "gall-ac.",
+    "name": null
+  },
+  {
+    "key": "gamb",
+    "abbr": "gamb.",
+    "name": null
+  },
+  {
+    "key": "gels",
+    "abbr": "gels.",
+    "name": null
+  },
+  {
+    "key": "genist",
+    "abbr": "genist.",
+    "name": null
+  },
+  {
+    "key": "gent",
+    "abbr": "gent.",
+    "name": null
+  },
+  {
+    "key": "gent-c",
+    "abbr": "gent-c.",
+    "name": null
+  },
+  {
+    "key": "gent-l",
+    "abbr": "gent-l.",
+    "name": null
+  },
+  {
+    "key": "ger",
+    "abbr": "ger.",
+    "name": null
+  },
+  {
+    "key": "get",
+    "abbr": "Get.",
+    "name": null
+  },
+  {
+    "key": "gins",
+    "abbr": "gins.",
+    "name": null
+  },
+  {
+    "key": "glon",
+    "abbr": "glon.",
+    "name": null
+  },
+  {
+    "key": "gnaph",
+    "abbr": "gnaph.",
+    "name": null
+  },
+  {
+    "key": "goss",
+    "abbr": "goss.",
+    "name": null
+  },
+  {
+    "key": "gran",
+    "abbr": "gran.",
+    "name": null
+  },
+  {
+    "key": "graph",
+    "abbr": "graph.",
+    "name": null
+  },
+  {
+    "key": "grat",
+    "abbr": "grat.",
+    "name": null
+  },
+  {
+    "key": "grin",
+    "abbr": "grin.",
+    "name": null
+  },
+  {
+    "key": "guai",
+    "abbr": "guai.",
+    "name": null
+  },
+  {
+    "key": "guano",
+    "abbr": "guano.",
+    "name": null
+  },
+  {
+    "key": "guar",
+    "abbr": "guar.",
+    "name": null
+  },
+  {
+    "key": "guare",
+    "abbr": "guare.",
+    "name": null
+  },
+  {
+    "key": "gymn",
+    "abbr": "gymn.",
+    "name": null
+  },
+  {
+    "key": "haem",
+    "abbr": "haem.",
+    "name": null
+  },
+  {
+    "key": "ham",
+    "abbr": "ham.",
+    "name": null
+  },
+  {
+    "key": "hecla",
+    "abbr": "hecla.",
+    "name": null
+  },
+  {
+    "key": "hedeo",
+    "abbr": "hedeo.",
+    "name": null
+  },
+  {
+    "key": "hell",
+    "abbr": "hell.",
+    "name": null
+  },
+  {
+    "key": "helod",
+    "abbr": "helod.",
+    "name": null
+  },
+  {
+    "key": "helon",
+    "abbr": "helon.",
+    "name": null
+  },
+  {
+    "key": "hep",
+    "abbr": "hep.",
+    "name": null
+  },
+  {
+    "key": "hipp",
+    "abbr": "hipp.",
+    "name": null
+  },
+  {
+    "key": "hippoz",
+    "abbr": "hippoz.",
+    "name": null
+  },
+  {
+    "key": "hom",
+    "abbr": "hom.",
+    "name": null
+  },
+  {
+    "key": "hura",
+    "abbr": "hura.",
+    "name": null
+  },
+  {
+    "key": "hydr",
+    "abbr": "hydr.",
+    "name": null
+  },
+  {
+    "key": "hydr-ac",
+    "abbr": "hydr-ac.",
+    "name": null
+  },
+  {
+    "key": "hydrang",
+    "abbr": "hydrang.",
+    "name": null
+  },
+  {
+    "key": "hydrc",
+    "abbr": "hydrc.",
+    "name": null
+  },
+  {
+    "key": "hyos",
+    "abbr": "hyos.",
+    "name": null
+  },
+  {
+    "key": "hyper",
+    "abbr": "hyper.",
+    "name": null
+  },
+  {
+    "key": "iber",
+    "abbr": "iber.",
+    "name": null
+  },
+  {
+    "key": "ign",
+    "abbr": "ign.",
+    "name": null
+  },
+  {
+    "key": "ill",
+    "abbr": "ill.",
+    "name": null
+  },
+  {
+    "key": "ind",
+    "abbr": "Ind.",
+    "name": null
+  },
+  {
+    "key": "indg",
+    "abbr": "indg.",
+    "name": null
+  },
+  {
+    "key": "ing",
+    "abbr": "Ing.",
+    "name": null
+  },
+  {
+    "key": "inul",
+    "abbr": "inul.",
+    "name": null
+  },
+  {
+    "key": "iod",
+    "abbr": "iod.",
+    "name": null
+  },
+  {
+    "key": "iodof",
+    "abbr": "iodof.",
+    "name": null
+  },
+  {
+    "key": "ip",
+    "abbr": "ip.",
+    "name": null
+  },
+  {
+    "key": "ipom",
+    "abbr": "ipom.",
+    "name": null
+  },
+  {
+    "key": "ir-f",
+    "abbr": "ir-f.",
+    "name": null
+  },
+  {
+    "key": "ir-fl",
+    "abbr": "ir-fl.",
+    "name": null
+  },
+  {
+    "key": "ir-foe",
+    "abbr": "ir-foe.",
+    "name": null
+  },
+  {
+    "key": "iridium",
+    "abbr": "iridium",
+    "name": null
+  },
+  {
+    "key": "iris",
+    "abbr": "iris.",
+    "name": null
+  },
+  {
+    "key": "jab",
+    "abbr": "jab.",
+    "name": null
+  },
+  {
+    "key": "jac",
+    "abbr": "jac.",
+    "name": null
+  },
+  {
+    "key": "jac-c",
+    "abbr": "jac-c.",
+    "name": null
+  },
+  {
+    "key": "jal",
+    "abbr": "jal.",
+    "name": null
+  },
+  {
+    "key": "jatr",
+    "abbr": "jatr.",
+    "name": null
+  },
+  {
+    "key": "jug-c",
+    "abbr": "jug-c.",
+    "name": null
+  },
+  {
+    "key": "jug-r",
+    "abbr": "jug-r.",
+    "name": null
+  },
+  {
+    "key": "junc",
+    "abbr": "junc.",
+    "name": null
+  },
+  {
+    "key": "juni",
+    "abbr": "juni.",
+    "name": null
+  },
+  {
+    "key": "kali-a",
+    "abbr": "kali-a.",
+    "name": null
+  },
+  {
+    "key": "kali-ar",
+    "abbr": "kali-ar.",
+    "name": null
+  },
+  {
+    "key": "kali-bi",
+    "abbr": "kali-bi.",
+    "name": null
+  },
+  {
+    "key": "kali-br",
+    "abbr": "kali-br.",
+    "name": null
+  },
+  {
+    "key": "kali-c",
+    "abbr": "kali-c.",
+    "name": null
+  },
+  {
+    "key": "kali-chl",
+    "abbr": "kali-chl.",
+    "name": null
+  },
+  {
+    "key": "kali-cy",
+    "abbr": "kali-cy.",
+    "name": null
+  },
+  {
+    "key": "kali-fer",
+    "abbr": "kali-fer.",
+    "name": null
+  },
+  {
+    "key": "kali-i",
+    "abbr": "kali-i.",
+    "name": null
+  },
+  {
+    "key": "kali-m",
+    "abbr": "kali-m.",
+    "name": null
+  },
+  {
+    "key": "kali-ma",
+    "abbr": "kali-ma.",
+    "name": null
+  },
+  {
+    "key": "kali-n",
+    "abbr": "kali-n.",
+    "name": null
+  },
+  {
+    "key": "kali-ox",
+    "abbr": "kali-ox.",
+    "name": null
+  },
+  {
+    "key": "kali-p",
+    "abbr": "kali-p.",
+    "name": null
+  },
+  {
+    "key": "kali-s",
+    "abbr": "kali-s.",
+    "name": null
+  },
+  {
+    "key": "kalm",
+    "abbr": "kalm.",
+    "name": null
+  },
+  {
+    "key": "kaol",
+    "abbr": "kaol.",
+    "name": null
+  },
+  {
+    "key": "kino",
+    "abbr": "kino.",
+    "name": null
+  },
+  {
+    "key": "kiss",
+    "abbr": "kiss.",
+    "name": null
+  },
+  {
+    "key": "kreos",
+    "abbr": "kreos.",
+    "name": null
+  },
+  {
+    "key": "lac-c",
+    "abbr": "lac-c.",
+    "name": null
+  },
+  {
+    "key": "lac-d",
+    "abbr": "lac-d.",
+    "name": null
+  },
+  {
+    "key": "lac-f",
+    "abbr": "lac-f.",
+    "name": null
+  },
+  {
+    "key": "lach",
+    "abbr": "lach.",
+    "name": null
+  },
+  {
+    "key": "lachn",
+    "abbr": "lachn.",
+    "name": null
+  },
+  {
+    "key": "lact",
+    "abbr": "lact.",
+    "name": null
+  },
+  {
+    "key": "lact-ac",
+    "abbr": "lact-ac.",
+    "name": null
+  },
+  {
+    "key": "lam",
+    "abbr": "lam.",
+    "name": null
+  },
+  {
+    "key": "lap-a",
+    "abbr": "lap-a.",
+    "name": null
+  },
+  {
+    "key": "lappa-a",
+    "abbr": "lappa-a.",
+    "name": null
+  },
+  {
+    "key": "lappa-m",
+    "abbr": "Lappa-m.",
+    "name": null
+  },
+  {
+    "key": "lat-m",
+    "abbr": "lat-m.",
+    "name": null
+  },
+  {
+    "key": "lath",
+    "abbr": "lath.",
+    "name": null
+  },
+  {
+    "key": "laur",
+    "abbr": "laur.",
+    "name": null
+  },
+  {
+    "key": "lec",
+    "abbr": "lec.",
+    "name": null
+  },
+  {
+    "key": "led",
+    "abbr": "led.",
+    "name": null
+  },
+  {
+    "key": "lem-m",
+    "abbr": "lem-m.",
+    "name": null
+  },
+  {
+    "key": "lepi",
+    "abbr": "lepi.",
+    "name": null
+  },
+  {
+    "key": "lept",
+    "abbr": "lept.",
+    "name": null
+  },
+  {
+    "key": "lil-t",
+    "abbr": "lil-t.",
+    "name": null
+  },
+  {
+    "key": "linu-c",
+    "abbr": "Linu-c.",
+    "name": null
+  },
+  {
+    "key": "lith",
+    "abbr": "lith.",
+    "name": null
+  },
+  {
+    "key": "lith-m",
+    "abbr": "Lith-m.",
+    "name": null
+  },
+  {
+    "key": "lob",
+    "abbr": "lob.",
+    "name": null
+  },
+  {
+    "key": "lob-c",
+    "abbr": "lob-c.",
+    "name": null
+  },
+  {
+    "key": "lob-s",
+    "abbr": "lob-s.",
+    "name": null
+  },
+  {
+    "key": "lup",
+    "abbr": "lup.",
+    "name": null
+  },
+  {
+    "key": "lyc",
+    "abbr": "lyc.",
+    "name": null
+  },
+  {
+    "key": "lycpr",
+    "abbr": "lycpr.",
+    "name": null
+  },
+  {
+    "key": "lycps",
+    "abbr": "lycps.",
+    "name": null
+  },
+  {
+    "key": "lyss",
+    "abbr": "lyss.",
+    "name": null
+  },
+  {
+    "key": "mag-arct",
+    "abbr": "mag-arct.",
+    "name": null
+  },
+  {
+    "key": "mag-aust",
+    "abbr": "mag-aust.",
+    "name": null
+  },
+  {
+    "key": "mag-c",
+    "abbr": "mag-c.",
+    "name": null
+  },
+  {
+    "key": "mag-m",
+    "abbr": "mag-m.",
+    "name": null
+  },
+  {
+    "key": "mag-p",
+    "abbr": "mag-p.",
+    "name": null
+  },
+  {
+    "key": "mag-s",
+    "abbr": "mag-s.",
+    "name": null
+  },
+  {
+    "key": "maland",
+    "abbr": "maland.",
+    "name": null
+  },
+  {
+    "key": "malar",
+    "abbr": "malar.",
+    "name": null
+  },
+  {
+    "key": "manc",
+    "abbr": "manc.",
+    "name": null
+  },
+  {
+    "key": "mang",
+    "abbr": "mang.",
+    "name": null
+  },
+  {
+    "key": "mang-m",
+    "abbr": "mang-m.",
+    "name": null
+  },
+  {
+    "key": "med",
+    "abbr": "med.",
+    "name": null
+  },
+  {
+    "key": "meli",
+    "abbr": "meli.",
+    "name": null
+  },
+  {
+    "key": "menis",
+    "abbr": "menis.",
+    "name": null
+  },
+  {
+    "key": "ment",
+    "abbr": "ment.",
+    "name": null
+  },
+  {
+    "key": "meny",
+    "abbr": "meny.",
+    "name": null
+  },
+  {
+    "key": "meph",
+    "abbr": "meph.",
+    "name": null
+  },
+  {
+    "key": "merc",
+    "abbr": "merc.",
+    "name": null
+  },
+  {
+    "key": "merc-ac",
+    "abbr": "merc-ac.",
+    "name": null
+  },
+  {
+    "key": "merc-c",
+    "abbr": "merc-c.",
+    "name": null
+  },
+  {
+    "key": "merc-cy",
+    "abbr": "merc-cy.",
+    "name": null
+  },
+  {
+    "key": "merc-d",
+    "abbr": "merc-d.",
+    "name": null
+  },
+  {
+    "key": "merc-i-f",
+    "abbr": "merc-i-f.",
+    "name": null
+  },
+  {
+    "key": "merc-i-r",
+    "abbr": "merc-i-r.",
+    "name": null
+  },
+  {
+    "key": "merc-n",
+    "abbr": "merc-n.",
+    "name": null
+  },
+  {
+    "key": "merc-p-r",
+    "abbr": "merc-p-r.",
+    "name": null
+  },
+  {
+    "key": "merc-sul",
+    "abbr": "merc-sul.",
+    "name": null
+  },
+  {
+    "key": "merl",
+    "abbr": "merl.",
+    "name": null
+  },
+  {
+    "key": "mez",
+    "abbr": "mez.",
+    "name": null
+  },
+  {
+    "key": "mill",
+    "abbr": "mill.",
+    "name": null
+  },
+  {
+    "key": "mit",
+    "abbr": "mit.",
+    "name": null
+  },
+  {
+    "key": "morph",
+    "abbr": "morph.",
+    "name": null
+  },
+  {
+    "key": "mosch",
+    "abbr": "mosch.",
+    "name": null
+  },
+  {
+    "key": "mur-ac",
+    "abbr": "mur-ac.",
+    "name": null
+  },
+  {
+    "key": "murx",
+    "abbr": "murx.",
+    "name": null
+  },
+  {
+    "key": "mygal",
+    "abbr": "mygal.",
+    "name": null
+  },
+  {
+    "key": "myos",
+    "abbr": "myos.",
+    "name": null
+  },
+  {
+    "key": "myric",
+    "abbr": "myric.",
+    "name": null
+  },
+  {
+    "key": "myris",
+    "abbr": "myris.",
+    "name": null
+  },
+  {
+    "key": "myrt",
+    "abbr": "myrt.",
+    "name": null
+  },
+  {
+    "key": "naja",
+    "abbr": "naja.",
+    "name": null
+  },
+  {
+    "key": "naph",
+    "abbr": "naph.",
+    "name": null
+  },
+  {
+    "key": "narcot",
+    "abbr": "narcot.",
+    "name": null
+  },
+  {
+    "key": "nat-a",
+    "abbr": "nat-a.",
+    "name": null
+  },
+  {
+    "key": "nat-ac",
+    "abbr": "nat-ac.",
+    "name": null
+  },
+  {
+    "key": "nat-c",
+    "abbr": "nat-c.",
+    "name": null
+  },
+  {
+    "key": "nat-h",
+    "abbr": "nat-h.",
+    "name": null
+  },
+  {
+    "key": "nat-m",
+    "abbr": "nat-m.",
+    "name": null
+  },
+  {
+    "key": "nat-n",
+    "abbr": "nat-n.",
+    "name": null
+  },
+  {
+    "key": "nat-p",
+    "abbr": "nat-p.",
+    "name": null
+  },
+  {
+    "key": "nat-s",
+    "abbr": "nat-s.",
+    "name": null
+  },
+  {
+    "key": "nicc",
+    "abbr": "nicc.",
+    "name": null
+  },
+  {
+    "key": "nicc-s",
+    "abbr": "nicc-s.",
+    "name": null
+  },
+  {
+    "key": "nit-ac",
+    "abbr": "nit-ac.",
+    "name": null
+  },
+  {
+    "key": "nit-m-ac",
+    "abbr": "nit-m-ac.",
+    "name": null
+  },
+  {
+    "key": "nit-s-d",
+    "abbr": "nit-s-d.",
+    "name": null
+  },
+  {
+    "key": "nitro-o",
+    "abbr": "Nitro-o.",
+    "name": null
+  },
+  {
+    "key": "nuph",
+    "abbr": "nuph.",
+    "name": null
+  },
+  {
+    "key": "nux-j",
+    "abbr": "nux-j.",
+    "name": null
+  },
+  {
+    "key": "nux-m",
+    "abbr": "nux-m.",
+    "name": null
+  },
+  {
+    "key": "nux-v",
+    "abbr": "nux-v.",
+    "name": null
+  },
+  {
+    "key": "nym",
+    "abbr": "nym.",
+    "name": null
+  },
+  {
+    "key": "oci",
+    "abbr": "oci.",
+    "name": null
+  },
+  {
+    "key": "oena",
+    "abbr": "oena.",
+    "name": null
+  },
+  {
+    "key": "ol-an",
+    "abbr": "ol-an.",
+    "name": null
+  },
+  {
+    "key": "ol-j",
+    "abbr": "ol-j.",
+    "name": null
+  },
+  {
+    "key": "olnd",
+    "abbr": "olnd.",
+    "name": null
+  },
+  {
+    "key": "onos",
+    "abbr": "onos.",
+    "name": null
+  },
+  {
+    "key": "op",
+    "abbr": "op.",
+    "name": null
+  },
+  {
+    "key": "orig",
+    "abbr": "orig.",
+    "name": null
+  },
+  {
+    "key": "osm",
+    "abbr": "osm.",
+    "name": null
+  },
+  {
+    "key": "ov",
+    "abbr": "Ov.",
+    "name": null
+  },
+  {
+    "key": "ox-ac",
+    "abbr": "ox-ac.",
+    "name": null
+  },
+  {
+    "key": "oxyt",
+    "abbr": "oxyt.",
+    "name": null
+  },
+  {
+    "key": "ozone",
+    "abbr": "ozone.",
+    "name": null
+  },
+  {
+    "key": "paeon",
+    "abbr": "paeon.",
+    "name": null
+  },
+  {
+    "key": "pall",
+    "abbr": "pall.",
+    "name": null
+  },
+  {
+    "key": "par",
+    "abbr": "par.",
+    "name": null
+  },
+  {
+    "key": "pareir",
+    "abbr": "pareir.",
+    "name": null
+  },
+  {
+    "key": "paull",
+    "abbr": "paull.",
+    "name": null
+  },
+  {
+    "key": "ped",
+    "abbr": "ped.",
+    "name": null
+  },
+  {
+    "key": "pen",
+    "abbr": "pen.",
+    "name": null
+  },
+  {
+    "key": "per",
+    "abbr": "per.",
+    "name": null
+  },
+  {
+    "key": "peti",
+    "abbr": "peti.",
+    "name": null
+  },
+  {
+    "key": "petr",
+    "abbr": "petr.",
+    "name": null
+  },
+  {
+    "key": "petros",
+    "abbr": "petros.",
+    "name": null
+  },
+  {
+    "key": "ph-ac",
+    "abbr": "ph-ac.",
+    "name": null
+  },
+  {
+    "key": "phal",
+    "abbr": "phal.",
+    "name": null
+  },
+  {
+    "key": "phel",
+    "abbr": "phel.",
+    "name": null
+  },
+  {
+    "key": "phos",
+    "abbr": "phos.",
+    "name": null
+  },
+  {
+    "key": "phys",
+    "abbr": "phys.",
+    "name": null
+  },
+  {
+    "key": "phyt",
+    "abbr": "phyt.",
+    "name": null
+  },
+  {
+    "key": "pic-ac",
+    "abbr": "pic-ac.",
+    "name": null
+  },
+  {
+    "key": "pin-s",
+    "abbr": "pin-s.",
+    "name": null
+  },
+  {
+    "key": "pip-m",
+    "abbr": "pip-m.",
+    "name": null
+  },
+  {
+    "key": "pip-n",
+    "abbr": "pip-n.",
+    "name": null
+  },
+  {
+    "key": "plan",
+    "abbr": "plan.",
+    "name": null
+  },
+  {
+    "key": "plat",
+    "abbr": "plat.",
+    "name": null
+  },
+  {
+    "key": "plat-m",
+    "abbr": "plat-m.",
+    "name": null
+  },
+  {
+    "key": "plb",
+    "abbr": "plb.",
+    "name": null
+  },
+  {
+    "key": "plect",
+    "abbr": "plect.",
+    "name": null
+  },
+  {
+    "key": "plumbg",
+    "abbr": "plumbg.",
+    "name": null
+  },
+  {
+    "key": "podo",
+    "abbr": "podo.",
+    "name": null
+  },
+  {
+    "key": "polyg-h",
+    "abbr": "polyg-h.",
+    "name": null
+  },
+  {
+    "key": "pop-t",
+    "abbr": "pop-t.",
+    "name": null
+  },
+  {
+    "key": "poth",
+    "abbr": "poth.",
+    "name": null
+  },
+  {
+    "key": "prun-p",
+    "abbr": "Prun-p.",
+    "name": null
+  },
+  {
+    "key": "prun-s",
+    "abbr": "prun-s.",
+    "name": null
+  },
+  {
+    "key": "psor",
+    "abbr": "psor.",
+    "name": null
+  },
+  {
+    "key": "ptel",
+    "abbr": "ptel.",
+    "name": null
+  },
+  {
+    "key": "puls",
+    "abbr": "puls.",
+    "name": null
+  },
+  {
+    "key": "puls-n",
+    "abbr": "puls-n.",
+    "name": null
+  },
+  {
+    "key": "pulx",
+    "abbr": "pulx.",
+    "name": null
+  },
+  {
+    "key": "pyrog",
+    "abbr": "pyrog.",
+    "name": null
+  },
+  {
+    "key": "pyrus",
+    "abbr": "pyrus.",
+    "name": null
+  },
+  {
+    "key": "rad",
+    "abbr": "rad.",
+    "name": null
+  },
+  {
+    "key": "ran-a",
+    "abbr": "ran-a.",
+    "name": null
+  },
+  {
+    "key": "ran-b",
+    "abbr": "ran-b.",
+    "name": null
+  },
+  {
+    "key": "ran-s",
+    "abbr": "ran-s.",
+    "name": null
+  },
+  {
+    "key": "raph",
+    "abbr": "raph.",
+    "name": null
+  },
+  {
+    "key": "rat",
+    "abbr": "rat.",
+    "name": null
+  },
+  {
+    "key": "rheum",
+    "abbr": "rheum.",
+    "name": null
+  },
+  {
+    "key": "rhod",
+    "abbr": "rhod.",
+    "name": null
+  },
+  {
+    "key": "rhus-a",
+    "abbr": "rhus-a.",
+    "name": null
+  },
+  {
+    "key": "rhus-g",
+    "abbr": "rhus-g.",
+    "name": null
+  },
+  {
+    "key": "rhus-r",
+    "abbr": "rhus-r.",
+    "name": null
+  },
+  {
+    "key": "rhus-t",
+    "abbr": "rhus-t.",
+    "name": null
+  },
+  {
+    "key": "rhus-v",
+    "abbr": "rhus-v.",
+    "name": null
+  },
+  {
+    "key": "rob",
+    "abbr": "rob.",
+    "name": null
+  },
+  {
+    "key": "rumx",
+    "abbr": "rumx.",
+    "name": null
+  },
+  {
+    "key": "ruta",
+    "abbr": "ruta.",
+    "name": null
+  },
+  {
+    "key": "sabad",
+    "abbr": "sabad.",
+    "name": null
+  },
+  {
+    "key": "sabal",
+    "abbr": "sabal.",
+    "name": null
+  },
+  {
+    "key": "sabin",
+    "abbr": "sabin.",
+    "name": null
+  },
+  {
+    "key": "sac-l",
+    "abbr": "sac-l.",
+    "name": null
+  },
+  {
+    "key": "sacc",
+    "abbr": "sacc.",
+    "name": null
+  },
+  {
+    "key": "sal-ac",
+    "abbr": "sal-ac.",
+    "name": null
+  },
+  {
+    "key": "sal-n",
+    "abbr": "sal-n.",
+    "name": null
+  },
+  {
+    "key": "salam",
+    "abbr": "Salam.",
+    "name": null
+  },
+  {
+    "key": "samb",
+    "abbr": "samb.",
+    "name": null
+  },
+  {
+    "key": "sang",
+    "abbr": "sang.",
+    "name": null
+  },
+  {
+    "key": "sang-n",
+    "abbr": "sang-n.",
+    "name": null
+  },
+  {
+    "key": "sanic",
+    "abbr": "sanic.",
+    "name": null
+  },
+  {
+    "key": "sant",
+    "abbr": "sant.",
+    "name": null
+  },
+  {
+    "key": "sarr",
+    "abbr": "sarr.",
+    "name": null
+  },
+  {
+    "key": "sars",
+    "abbr": "sars.",
+    "name": null
+  },
+  {
+    "key": "scut",
+    "abbr": "scut.",
+    "name": null
+  },
+  {
+    "key": "sec",
+    "abbr": "sec.",
+    "name": null
+  },
+  {
+    "key": "sel",
+    "abbr": "sel.",
+    "name": null
+  },
+  {
+    "key": "senec",
+    "abbr": "senec.",
+    "name": null
+  },
+  {
+    "key": "seneg",
+    "abbr": "seneg.",
+    "name": null
+  },
+  {
+    "key": "senn",
+    "abbr": "senn.",
+    "name": null
+  },
+  {
+    "key": "sep",
+    "abbr": "sep.",
+    "name": null
+  },
+  {
+    "key": "serp",
+    "abbr": "serp.",
+    "name": null
+  },
+  {
+    "key": "sil",
+    "abbr": "sil.",
+    "name": null
+  },
+  {
+    "key": "sin-a",
+    "abbr": "sin-a.",
+    "name": null
+  },
+  {
+    "key": "sin-n",
+    "abbr": "sin-n.",
+    "name": null
+  },
+  {
+    "key": "sol-m",
+    "abbr": "sol-m.",
+    "name": null
+  },
+  {
+    "key": "sol-n",
+    "abbr": "sol-n.",
+    "name": null
+  },
+  {
+    "key": "sol-t-ae",
+    "abbr": "sol-t-ae.",
+    "name": null
+  },
+  {
+    "key": "sol-v",
+    "abbr": "Sol-v.",
+    "name": null
+  },
+  {
+    "key": "spig",
+    "abbr": "spig.",
+    "name": null
+  },
+  {
+    "key": "spig-m",
+    "abbr": "spig-m.",
+    "name": null
+  },
+  {
+    "key": "spira",
+    "abbr": "spira.",
+    "name": null
+  },
+  {
+    "key": "spong",
+    "abbr": "spong.",
+    "name": null
+  },
+  {
+    "key": "squil",
+    "abbr": "squil.",
+    "name": null
+  },
+  {
+    "key": "stann",
+    "abbr": "stann.",
+    "name": null
+  },
+  {
+    "key": "staph",
+    "abbr": "staph.",
+    "name": null
+  },
+  {
+    "key": "stel",
+    "abbr": "stel.",
+    "name": null
+  },
+  {
+    "key": "stict",
+    "abbr": "stict.",
+    "name": null
+  },
+  {
+    "key": "still",
+    "abbr": "still.",
+    "name": null
+  },
+  {
+    "key": "stram",
+    "abbr": "stram.",
+    "name": null
+  },
+  {
+    "key": "stront",
+    "abbr": "stront.",
+    "name": null
+  },
+  {
+    "key": "stroph",
+    "abbr": "stroph.",
+    "name": null
+  },
+  {
+    "key": "stry",
+    "abbr": "stry.",
+    "name": null
+  },
+  {
+    "key": "sul-ac",
+    "abbr": "sul-ac.",
+    "name": null
+  },
+  {
+    "key": "sul-i",
+    "abbr": "sul-i.",
+    "name": null
+  },
+  {
+    "key": "sulph",
+    "abbr": "sulph.",
+    "name": null
+  },
+  {
+    "key": "sumb",
+    "abbr": "sumb.",
+    "name": null
+  },
+  {
+    "key": "sym-r",
+    "abbr": "sym-r.",
+    "name": null
+  },
+  {
+    "key": "symph",
+    "abbr": "symph.",
+    "name": null
+  },
+  {
+    "key": "syph",
+    "abbr": "syph.",
+    "name": null
+  },
+  {
+    "key": "tab",
+    "abbr": "tab.",
+    "name": null
+  },
+  {
+    "key": "tanac",
+    "abbr": "tanac.",
+    "name": null
+  },
+  {
+    "key": "tarax",
+    "abbr": "tarax.",
+    "name": null
+  },
+  {
+    "key": "tarent",
+    "abbr": "tarent.",
+    "name": null
+  },
+  {
+    "key": "tarent-c",
+    "abbr": "tarent-c.",
+    "name": null
+  },
+  {
+    "key": "tart-ac",
+    "abbr": "tart-ac.",
+    "name": null
+  },
+  {
+    "key": "tax",
+    "abbr": "tax.",
+    "name": null
+  },
+  {
+    "key": "tell",
+    "abbr": "tell.",
+    "name": null
+  },
+  {
+    "key": "tep",
+    "abbr": "tep.",
+    "name": null
+  },
+  {
+    "key": "ter",
+    "abbr": "ter.",
+    "name": null
+  },
+  {
+    "key": "teucr",
+    "abbr": "teucr.",
+    "name": null
+  },
+  {
+    "key": "thal",
+    "abbr": "thal.",
+    "name": null
+  },
+  {
+    "key": "thea",
+    "abbr": "thea.",
+    "name": null
+  },
+  {
+    "key": "ther",
+    "abbr": "ther.",
+    "name": null
+  },
+  {
+    "key": "thlaspi",
+    "abbr": "thlaspi.",
+    "name": null
+  },
+  {
+    "key": "thuj",
+    "abbr": "thuj.",
+    "name": null
+  },
+  {
+    "key": "til",
+    "abbr": "til.",
+    "name": null
+  },
+  {
+    "key": "tong",
+    "abbr": "tong.",
+    "name": null
+  },
+  {
+    "key": "trif-p",
+    "abbr": "trif-p.",
+    "name": null
+  },
+  {
+    "key": "tril",
+    "abbr": "tril.",
+    "name": null
+  },
+  {
+    "key": "trio",
+    "abbr": "Trio.",
+    "name": null
+  },
+  {
+    "key": "trom",
+    "abbr": "trom.",
+    "name": null
+  },
+  {
+    "key": "tub",
+    "abbr": "tub.",
+    "name": null
+  },
+  {
+    "key": "tus-p",
+    "abbr": "tus-p.",
+    "name": null
+  },
+  {
+    "key": "upa",
+    "abbr": "upa.",
+    "name": null
+  },
+  {
+    "key": "uran",
+    "abbr": "uran.",
+    "name": null
+  },
+  {
+    "key": "urt-u",
+    "abbr": "urt-u.",
+    "name": null
+  },
+  {
+    "key": "ust",
+    "abbr": "ust.",
+    "name": null
+  },
+  {
+    "key": "uva",
+    "abbr": "uva.",
+    "name": null
+  },
+  {
+    "key": "vac",
+    "abbr": "vac.",
+    "name": null
+  },
+  {
+    "key": "valer",
+    "abbr": "valer.",
+    "name": null
+  },
+  {
+    "key": "vario",
+    "abbr": "vario.",
+    "name": null
+  },
+  {
+    "key": "verat",
+    "abbr": "verat.",
+    "name": null
+  },
+  {
+    "key": "verat-v",
+    "abbr": "verat-v.",
+    "name": null
+  },
+  {
+    "key": "verb",
+    "abbr": "verb.",
+    "name": null
+  },
+  {
+    "key": "vesp",
+    "abbr": "vesp.",
+    "name": null
+  },
+  {
+    "key": "vib",
+    "abbr": "vib.",
+    "name": null
+  },
+  {
+    "key": "vinc",
+    "abbr": "vinc.",
+    "name": null
+  },
+  {
+    "key": "viol-o",
+    "abbr": "viol-o.",
+    "name": null
+  },
+  {
+    "key": "viol-t",
+    "abbr": "viol-t.",
+    "name": null
+  },
+  {
+    "key": "vip",
+    "abbr": "vip.",
+    "name": null
+  },
+  {
+    "key": "visc",
+    "abbr": "visc.",
+    "name": null
+  },
+  {
+    "key": "wies",
+    "abbr": "wies.",
+    "name": null
+  },
+  {
+    "key": "wild",
+    "abbr": "wild.",
+    "name": null
+  },
+  {
+    "key": "wye",
+    "abbr": "wye.",
+    "name": null
+  },
+  {
+    "key": "xan",
+    "abbr": "xan.",
+    "name": null
+  },
+  {
+    "key": "yuc",
+    "abbr": "yuc.",
+    "name": null
+  },
+  {
+    "key": "zinc",
+    "abbr": "zinc.",
+    "name": null
+  },
+  {
+    "key": "zinc-ac",
+    "abbr": "zinc-ac.",
+    "name": null
+  },
+  {
+    "key": "zinc-m",
+    "abbr": "zinc-m.",
+    "name": null
+  },
+  {
+    "key": "zinc-ox",
+    "abbr": "zinc-ox.",
+    "name": null
+  },
+  {
+    "key": "zinc-s",
+    "abbr": "zinc-s.",
+    "name": null
+  },
+  {
+    "key": "zing",
+    "abbr": "zing.",
+    "name": null
+  },
+  {
+    "key": "ziz",
+    "abbr": "ziz.",
+    "name": null
+  }
+]
