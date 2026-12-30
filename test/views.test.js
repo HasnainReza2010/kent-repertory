@@ -570,7 +570,7 @@ test('Search tab sends chapter and limit filters to the API and clears on empty 
   );
 });
 
-test('Clarify and Case Matrix shells render empty, selected and basket states in both languages', async () => {
+test('Clarify and Case Matrix shells render empty and selected states in both languages', async () => {
   const document = installFakeDom();
   const clarifyContainer = document.createElement('section');
   const matrixContainer = document.createElement('section');
@@ -591,19 +591,22 @@ test('Clarify and Case Matrix shells render empty, selected and basket states in
   clarifyContainer.querySelector('.state-actions').querySelector('button').dispatch('click');
   assert.deepEqual(navigated, ['search']);
 
-  assert.equal(matrixContainer.querySelector('.state-title').textContent, 'কেস ম্যাট্রিক্স পরবর্তী ফেজে যুক্ত হবে');
-  assert.match(matrixContainer.querySelector('.state-text').textContent, /কোনো রুব্রিক নেই/);
+  assert.equal(
+    matrixContainer.querySelector('.state-title').textContent,
+    'কেসে এখনো কোনো রুব্রিক নেই। Search ট্যাব থেকে রুব্রিক যোগ করুন।',
+  );
+  assert.match(matrixContainer.querySelector('.state-text').textContent, /গ্রেডভিত্তিক/);
 
   const sample = makeResult(0);
-  store.set({ selectedRubric: sample, basket: [sample.id, 'cough-780-28'] });
+  store.set({ selectedRubric: sample });
   assert.equal(clarifyContainer.querySelector('.rubric-text').textContent, sample.text);
   assert.match(clarifyContainer.querySelector('.selected-rubric').textContent, /পৃষ্ঠা 132/);
-  assert.match(matrixContainer.querySelector('.state-text').textContent, /2টি রুব্রিক/);
 
   store.set({ language: 'en' });
   assert.equal(clarifyContainer.querySelector('.state-title').textContent, 'Modalities and questions arrive soon');
   assert.match(clarifyContainer.querySelector('.selected-rubric').textContent, /Page 132/);
-  assert.match(matrixContainer.querySelector('.state-text').textContent, /basket: 2/);
+  assert.equal(matrixContainer.querySelector('h2').textContent, 'Case Matrix');
+  assert.match(matrixContainer.querySelector('.state-title').textContent, /No rubrics in the case yet/);
   clarifyView.destroy();
   matrixView.destroy();
 });

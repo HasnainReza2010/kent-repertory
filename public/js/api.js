@@ -73,3 +73,16 @@ export function fetchChapters(options = {}) {
 export function fetchRubric(id, options = {}) {
   return requestJson(`/api/rubric/${encodeURIComponent(id)}`, { signal: options.signal });
 }
+
+/**
+ * Fetch a batch of rubrics by deterministic id. When `score` is true the
+ * server also returns the deterministic Case Matrix scoring result.
+ * @param {string[]} ids
+ * @param {{ score?: boolean, signal?: AbortSignal }} [options]
+ */
+export function fetchRubrics(ids, options = {}) {
+  const params = new URLSearchParams();
+  params.set('ids', ids.join(','));
+  if (options.score) params.set('score', '1');
+  return requestJson(`/api/rubrics?${params.toString()}`, { signal: options.signal });
+}

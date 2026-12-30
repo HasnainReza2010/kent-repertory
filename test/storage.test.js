@@ -40,6 +40,7 @@ test('persisted state discards unknown versions and bounds/dedupes basket ids', 
     language: 'fr',
     filtersOpen: 'yes',
     disclaimerCollapsed: 'no',
+    caseNotes: 42,
   });
   assert.deepEqual(state, {
     v: 1,
@@ -48,6 +49,7 @@ test('persisted state discards unknown versions and bounds/dedupes basket ids', 
     language: null,
     filtersOpen: false,
     disclaimerCollapsed: null,
+    caseNotes: '',
   });
 
   const prefs = normalizePersistedState({
@@ -62,8 +64,10 @@ test('persisted state discards unknown versions and bounds/dedupes basket ids', 
   const many = normalizePersistedState({
     v: STORAGE_VERSION,
     basket: Array.from({ length: 510 }, (_, index) => `head-${index}`),
+    caseNotes: 'নোট'.repeat(3000),
   });
   assert.equal(many.basket.length, 500);
+  assert.equal(many.caseNotes.length, 5000);
 });
 
 test('storage saves and loads basket, theme, language and UI preferences through the backend', () => {
@@ -77,6 +81,7 @@ test('storage saves and loads basket, theme, language and UI preferences through
       language: 'en',
       filtersOpen: true,
       disclaimerCollapsed: true,
+      caseNotes: 'রাতে কাশি বেশি।\nThirst low.',
     }),
     true,
   );
@@ -87,6 +92,7 @@ test('storage saves and loads basket, theme, language and UI preferences through
     language: 'en',
     filtersOpen: true,
     disclaimerCollapsed: true,
+    caseNotes: 'রাতে কাশি বেশি।\nThirst low.',
   });
   assert.match(backend.peek() ?? '', /head-132-32/);
   storage.clear();
@@ -115,6 +121,7 @@ test('storage recovers from corrupt JSON and falls back to memory when storage t
     language: 'bn',
     filtersOpen: false,
     disclaimerCollapsed: null,
+    caseNotes: '',
   });
 });
 

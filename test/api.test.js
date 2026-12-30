@@ -258,3 +258,19 @@ test('rubrics batch handler supports HEAD without a body and 500 without leaking
     console.error = originalError;
   }
 });
+
+test('rubrics batch handler adds deterministic scoring only when score=1 is requested', async () => {
+  const ids = ['cough-780-28', 'head-132-32'];
+  const plain = await call(rubricsHandler, createFakeReq('GET', `/api/rubrics?ids=${ids.join(',')}`));
+  assert.equal(plain.status, 200);
+  assert.equal('scoring' in plain.body, false);
+
+  const scored = await call(rubricsHandler, createFakeReq('GET', `/api/rubrics?ids=${ids.join(',')}&score=1`));
+  assert.equal(scored.status, 200);
+  const { scoreCase } = await import('../lib/scoring.js');
+  assert.deepEqual(scored.body.scoring, scoreCase(scored.body.rubrics));
+  assert.equal(scored.body.scoring.basketSize, 2);
+  assert.deepEqual(scored.body.scoring.rubrics.map((rubric) => rubric.code), ['R1', 'R2']);
+  assert.ok(scored.body.scoring.entries.length > 0);
+  assert.equal(scored.res.getHeader('cache-control'), 'no-store');
+});

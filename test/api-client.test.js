@@ -87,3 +87,16 @@ test('aborted searches rethrow AbortError so the view can ignore stale responses
     },
   );
 });
+
+test('fetchRubrics encodes the batch ids and optional score flag', async () => {
+  await withFetch(
+    async () => ({ ok: true, status: 200, json: async () => ({ rubrics: [], missing: [] }) }),
+    async (urls) => {
+      const { fetchRubrics } = await import('../public/js/api.js');
+      await fetchRubrics(['head-132-32', 'cough-780-28']);
+      await fetchRubrics(['head-132-32', 'cough-780-28'], { score: true });
+      assert.equal(urls[0], '/api/rubrics?ids=head-132-32%2Ccough-780-28');
+      assert.equal(urls[1], '/api/rubrics?ids=head-132-32%2Ccough-780-28&score=1');
+    },
+  );
+});

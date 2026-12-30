@@ -2,9 +2,11 @@
 /**
  * GET /api/rubrics?ids=a,b,c — batch fetch of up to 50 rubrics with remedies.
  * Preserves requested order (duplicate ids are returned once) and reports
- * valid-but-missing ids in `missing`.
+ * valid-but-missing ids in `missing`. With `score=1`, also returns the
+ * deterministic Case Matrix scoring result under `scoring`.
  */
 import { getRubrics } from '../store.js';
+import { scoreCase } from '../lib/scoring.js';
 
 const MAX_IDS = 50;
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -58,7 +60,11 @@ export default async function handler(req, res) {
     const found = await getRubrics(uniqueIds);
     const foundIds = new Set(found.map((rubric) => rubric.id));
     const missing = uniqueIds.filter((id) => !foundIds.has(id));
-    sendJson(req, res, 200, { rubrics: found, missing });
+    const includeScore = url.searchParams.get('score') === '1';
+    const payload = includeScore
+      ? { rubrics: found, missing, scoring: scoreCase(found) }
+      : { rubrics: found, missing };
+    sendJson(req, res, 200, payload);
   } catch (err) {
     console.error(err);
     if (!res.headersSent) {

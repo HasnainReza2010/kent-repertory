@@ -30,6 +30,7 @@ const store = createStore({
   searchError: null,
   selectedRubric: null,
   basket: persisted.basket,
+  caseNotes: persisted.caseNotes,
   language: persisted.language ?? 'bn',
   theme: persisted.theme,
   filtersOpen: persisted.filtersOpen === true,
@@ -56,6 +57,7 @@ function persist() {
     language: state.language,
     filtersOpen: state.filtersOpen === true,
     disclaimerCollapsed: disclaimerCollapsedDefault,
+    caseNotes: state.caseNotes,
   });
 }
 
@@ -134,6 +136,32 @@ function clarifyRubric(rubric) {
   router.navigate('clarify');
 }
 
+/** @param {string} id */
+function removeFromBasket(id) {
+  const state = store.get();
+  if (!Array.isArray(state.basket) || !state.basket.includes(id)) return;
+  const basket = state.basket.filter((item) => item !== id);
+  store.set({ basket });
+  persist();
+  announce(t(state.language, 'matrix.removed', { count: basket.length }));
+}
+
+function clearBasket() {
+  const state = store.get();
+  if (!Array.isArray(state.basket) || state.basket.length === 0) return;
+  store.set({ basket: [] });
+  persist();
+  announce(t(state.language, 'matrix.cleared'));
+}
+
+/** @param {string} notes */
+function updateCaseNotes(notes) {
+  const value = typeof notes === 'string' ? notes : '';
+  if (store.get().caseNotes === value) return;
+  store.set({ caseNotes: value });
+  persist();
+}
+
 const tablist = document.querySelector('[role="tablist"]');
 const tabs = initTabs({
   tablist,
@@ -182,6 +210,10 @@ mountMatrixView({
   container: document.getElementById('panel-matrix'),
   store,
   navigate,
+  removeFromBasket,
+  clearBasket,
+  updateCaseNotes,
+  announce,
 });
 
 const themeToggle = document.getElementById('theme-toggle');

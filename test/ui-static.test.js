@@ -138,3 +138,14 @@ test('browser modules are syntax-valid and avoid unsafe DOM/network patterns', a
     assert.doesNotMatch(source, /fonts\.googleapis|cdnjs|unpkg|jsdelivr/i, `${file} must not use a CDN`);
   }
 });
+
+test('Case Matrix CSS keeps table scroll contained, sticky header/first column and tabular numbers', async () => {
+  const css = await readFile(path.join(PUBLIC, 'css', 'components.css'), 'utf8');
+  assert.match(css, /\.matrix-table-wrap\s*\{[^}]*overflow-x:\s*auto/s);
+  assert.match(css, /\.matrix-table thead th\s*\{[^}]*position:\s*sticky[^}]*top:\s*0/s);
+  assert.match(css, /\.matrix-table \.matrix-rank-cell\s*\{[^}]*position:\s*sticky[^}]*left:\s*0/s);
+  assert.match(css, /\.matrix-table[\s\S]*font-variant-numeric:\s*tabular-nums/);
+  assert.match(css, /\.matrix-row\.winner-row/);
+  assert.match(css, /\.coverage-meter/);
+  assert.match(css, /\.clear-confirm/);
+});

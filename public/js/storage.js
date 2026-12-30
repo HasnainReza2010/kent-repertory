@@ -9,6 +9,7 @@ export const STORAGE_VERSION = 1;
 
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MAX_BASKET_ITEMS = 500;
+const MAX_CASE_NOTES_LENGTH = 5000;
 
 /**
  * @returns {{
@@ -18,6 +19,7 @@ const MAX_BASKET_ITEMS = 500;
  *   language: ('bn'|'en'|null),
  *   filtersOpen: boolean,
  *   disclaimerCollapsed: (boolean|null),
+ *   caseNotes: string,
  * }} `disclaimerCollapsed: null` means the disclaimer has not been seen yet.
  */
 export function defaultPersistedState() {
@@ -28,6 +30,7 @@ export function defaultPersistedState() {
     language: null,
     filtersOpen: false,
     disclaimerCollapsed: null,
+    caseNotes: '',
   };
 }
 
@@ -60,7 +63,9 @@ export function normalizePersistedState(raw) {
   const filtersOpen = value.filtersOpen === true;
   const disclaimerCollapsed =
     typeof value.disclaimerCollapsed === 'boolean' ? value.disclaimerCollapsed : null;
-  return { v: STORAGE_VERSION, basket, theme, language, filtersOpen, disclaimerCollapsed };
+  const caseNotes =
+    typeof value.caseNotes === 'string' ? value.caseNotes.slice(0, MAX_CASE_NOTES_LENGTH) : '';
+  return { v: STORAGE_VERSION, basket, theme, language, filtersOpen, disclaimerCollapsed, caseNotes };
 }
 
 /**
@@ -106,6 +111,7 @@ export function createStorage(backend) {
      *   language?: ('bn'|'en'|null),
      *   filtersOpen?: boolean,
      *   disclaimerCollapsed?: (boolean|null),
+     *   caseNotes?: string,
      * }} state
      * @returns {boolean} true when written to the real backend, false when only kept in memory.
      */

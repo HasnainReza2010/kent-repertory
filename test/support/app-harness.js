@@ -3,6 +3,7 @@
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { installFakeDom } from './fake-dom.js';
+import { scoreCase } from '../../lib/scoring.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const APP_URL = pathToFileURL(path.join(ROOT, 'public/js/app.js'));
@@ -164,6 +165,29 @@ export async function bootRoute(hash, options = {}) {
           totals: {},
           parserVersion: '0.1.0',
         }),
+      };
+    }
+    if (String(url).startsWith('/api/rubrics?')) {
+      const parsed = new URL(String(url), 'http://localhost');
+      const ids = (parsed.searchParams.get('ids') ?? '').split(',').filter(Boolean);
+      const rubrics = ids.map((id) => {
+        const chapterId = id.replace(/-\d+-\d+$/, '');
+        const text = `RUBRIC ${id}`;
+        return {
+          id,
+          chapterId,
+          depth: 0,
+          path: [chapterId.toUpperCase(), text],
+          text,
+          page: 132,
+          sourceUrl: 'http://homeoint.org/books/kentrep/kent0132.htm#P132',
+          remedies: [{ abbr: 'Acon.', grade: 3 }, { abbr: 'Bell.', grade: 1 }],
+        };
+      });
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({ rubrics, missing: [], scoring: scoreCase(rubrics) }),
       };
     }
     throw new Error(`unexpected fetch ${url}`);

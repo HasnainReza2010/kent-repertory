@@ -5,6 +5,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bootRoute } from './support/app-harness.js';
+import { scoreCase } from '../lib/scoring.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CSS_FILES = ['tokens.css', 'base.css', 'components.css'];
@@ -142,8 +143,85 @@ for (const tab of ['search', 'clarify', 'matrix']) {
       assert.ok(panel.querySelector('.state-actions')?.querySelector('button'));
     } else {
       assert.equal(panel.querySelector('h2')?.textContent, 'কেস ম্যাট্রিক্স');
-      assert.equal(panel.querySelector('.state-title')?.textContent, 'কেস ম্যাট্রিক্স পরবর্তী ফেজে যুক্ত হবে');
+      assert.equal(
+        panel.querySelector('.state-title')?.textContent,
+        'কেসে এখনো কোনো রুব্রিক নেই। Search ট্যাব থেকে রুব্রিক যোগ করুন।',
+      );
       assert.match(panel.textContent, /কোনো রুব্রিক নেই/);
     }
   });
 }
+
+
+test('Case notes and basket persist together and the live badge follows removals', async () => {
+  const seeded = new Map([
+    [
+      'kent-repertory',
+      JSON.stringify({
+        v: 1,
+        basket: ['head-132-32', 'cough-780-28'],
+        theme: null,
+        language: 'bn',
+        filtersOpen: false,
+        disclaimerCollapsed: true,
+        caseNotes: 'পুরোনো নোট',
+      }),
+    ],
+  ]);
+  const booted = await bootRoute('#/matrix', { storage: seeded });
+  assert.equal(booted.shell.badge.textContent, '2');
+  const panel = booted.shell.panels.get('matrix');
+  assert.equal(panel.querySelector('#case-notes').value, 'পুরোনো নোট');
+  assert.equal(panel.querySelectorAll('.matrix-row').length, 2);
+
+  const oldDocument = globalThis.document;
+  const oldWindow = globalThis.window;
+  const oldStorage = globalThis.localStorage;
+  const oldFetch = globalThis.fetch;
+  globalThis.document = booted.document;
+  globalThis.window = /** @type {any} */ ({
+    setTimeout: globalThis.setTimeout,
+    clearTimeout: globalThis.clearTimeout,
+  });
+  globalThis.localStorage = /** @type {any} */ ({
+    getItem: (key) => (seeded.has(key) ? seeded.get(key) : null),
+    setItem: (key, value) => seeded.set(key, String(value)),
+    removeItem: (key) => seeded.delete(key),
+  });
+  globalThis.fetch = /** @type {any} */ (async (url) => {
+    const parsed = new URL(String(url), 'http://localhost');
+    const ids = (parsed.searchParams.get('ids') ?? '').split(',').filter(Boolean);
+    const rubrics = ids.map((id) => ({
+      id,
+      chapterId: id.replace(/-\d+-\d+$/, ''),
+      depth: 0,
+      path: ['CHAPTER', `RUBRIC ${id}`],
+      text: `RUBRIC ${id}`,
+      page: 132,
+      sourceUrl: 'http://homeoint.org/books/kentrep/kent0132.htm#P132',
+      remedies: [{ abbr: 'Acon.', grade: 3 }],
+    }));
+    return { ok: true, status: 200, json: async () => ({ rubrics, missing: [], scoring: scoreCase(rubrics) }) };
+  });
+  try {
+    const notes = panel.querySelector('#case-notes');
+    notes.value = 'নতুন নোট';
+    notes.dispatch('input');
+    let saved = JSON.parse(seeded.get('kent-repertory') ?? '{}');
+    assert.equal(saved.caseNotes, 'নতুন নোট');
+    assert.deepEqual(saved.basket, ['head-132-32', 'cough-780-28']);
+
+    panel.querySelector('.tag-remove-btn').dispatch('click');
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    assert.equal(booted.shell.badge.textContent, '1');
+    saved = JSON.parse(seeded.get('kent-repertory') ?? '{}');
+    assert.deepEqual(saved.basket, ['cough-780-28']);
+    assert.equal(saved.caseNotes, 'নতুন নোট');
+    assert.equal(panel.querySelectorAll('.matrix-row').length, 1);
+  } finally {
+    globalThis.document = oldDocument;
+    globalThis.window = oldWindow;
+    globalThis.localStorage = oldStorage;
+    globalThis.fetch = oldFetch;
+  }
+});

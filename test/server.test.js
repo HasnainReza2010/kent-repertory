@@ -218,3 +218,13 @@ test('GET /api/rubrics returns batched rubrics and validates ids', async () => {
   assert.equal(bad.status, 400);
   assert.deepEqual(await bad.json(), { error: 'invalid_id' });
 });
+
+test('GET /api/rubrics?score=1 returns the scored Case Matrix payload', async () => {
+  const res = await fetch(`${baseUrl}/api/rubrics?ids=head-132-32,cough-780-28&score=1`);
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.scoring.basketSize, 2);
+  assert.deepEqual(body.scoring.rubrics.map((rubric) => rubric.code), ['R1', 'R2']);
+  assert.ok(body.scoring.entries.length > 0);
+  assert.equal(body.scoring.entries[0].winner, true);
+});
