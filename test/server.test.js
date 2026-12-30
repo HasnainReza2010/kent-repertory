@@ -204,3 +204,17 @@ test('vercel.json bundles search, dictionary and processed data but not raw HTML
   assert.ok(!ignoredLines.includes('data/index'));
   assert.ok(!ignoredLines.includes('data/processed'));
 });
+
+test('GET /api/rubrics returns batched rubrics and validates ids', async () => {
+  const res = await fetch(`${baseUrl}/api/rubrics?ids=head-132-32,cough-780-28`);
+  assert.equal(res.status, 200);
+  assert.equal(res.headers.get('cache-control'), 'no-store');
+  const body = await res.json();
+  assert.deepEqual(body.rubrics.map((rubric) => rubric.id), ['head-132-32', 'cough-780-28']);
+  assert.deepEqual(body.missing, []);
+  assert.ok(body.rubrics.every((rubric) => Array.isArray(rubric.remedies) && rubric.remedies.length > 0));
+
+  const bad = await fetch(`${baseUrl}/api/rubrics?ids=../x`);
+  assert.equal(bad.status, 400);
+  assert.deepEqual(await bad.json(), { error: 'invalid_id' });
+});

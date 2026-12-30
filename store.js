@@ -102,6 +102,48 @@ export async function getRubric(rubricId) {
   return null;
 }
 
+/**
+ * Find several rubrics by deterministic ids, loading each needed chapter once.
+ * Returns found rubrics in the order of the requested ids (unknown ids omitted).
+ * @param {string[]} rubricIds
+ * @returns {Promise<any[]>}
+ */
+export async function getRubrics(rubricIds) {
+  const manifest = await getManifest();
+  if (!Array.isArray(manifest?.chapters)) return [];
+  const chapters = manifest.chapters
+    .filter((chapter) => typeof chapter?.id === 'string')
+    .slice()
+    .sort((a, b) => b.id.length - a.id.length || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  const wantedByChapter = new Map();
+  for (const id of rubricIds) {
+    if (typeof id !== 'string') continue;
+    const chapter = chapters.find((candidate) => id.startsWith(`${candidate.id}-`));
+    if (!chapter) continue;
+    if (!wantedByChapter.has(chapter.id)) wantedByChapter.set(chapter.id, new Set());
+    wantedByChapter.get(chapter.id).add(id);
+  }
+  const byId = new Map();
+  for (const [chapterId, wanted] of wantedByChapter) {
+    const data = await getChapter(chapterId);
+    if (!Array.isArray(data?.rubrics)) continue;
+    for (const rubric of data.rubrics) {
+      if (wanted.has(rubric?.id)) byId.set(rubric.id, rubric);
+    }
+  }
+  const result = [];
+  const emitted = new Set();
+  for (const id of rubricIds) {
+    if (emitted.has(id)) continue;
+    const rubric = byId.get(id);
+    if (rubric) {
+      result.push(rubric);
+      emitted.add(id);
+    }
+  }
+  return result;
+}
+
 /** Clear module-level caches (used by tests). */
 export function resetStoreForTests() {
   dictionaryPromise = undefined;

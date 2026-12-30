@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import searchHandler from '../api/search.js';
 import chaptersHandler from '../api/chapters.js';
 import rubricHandler from '../api/rubric/[id].js';
+import rubricsHandler from '../api/rubrics.js';
 import { getRubric, resetStoreForTests } from '../store.js';
 
 /** Minimal fake ServerResponse recording status, headers and body. */
@@ -175,4 +176,85 @@ test('store resolves rubric chapter metadata and resets caches cleanly', async (
   assert.equal(await getRubric('missing-1-01'), null);
   resetStoreForTests();
   assert.ok(await getRubric('head-132-32'));
+});
+
+test('rubrics batch handler returns requested rubrics in order with remedies and cache headers', async () => {
+  const ids = ['cough-780-28', 'head-132-32', 'genitalia-female-733-41'];
+  const { res, status, body } = await call(
+    rubricsHandler,
+    createFakeReq('GET', `/api/rubrics?ids=${ids.join(',')}`),
+  );
+  assert.equal(status, 200);
+  assert.equal(res.getHeader('content-type'), 'application/json; charset=utf-8');
+  assert.equal(res.getHeader('cache-control'), 'no-store');
+  assert.deepEqual(body.rubrics.map((rubric) => rubric.id), ids);
+  assert.deepEqual(body.missing, []);
+  for (const rubric of body.rubrics) {
+    assert.ok(Array.isArray(rubric.remedies) && rubric.remedies.length > 0);
+    assert.ok(rubric.remedies.every((remedy) => typeof remedy.abbr === 'string' && [1, 2, 3].includes(remedy.grade)));
+    assert.match(rubric.sourceUrl, /#P\d+$/);
+    assert.equal(rubric.chapterId, rubric.id.slice(0, rubric.id.lastIndexOf('-', rubric.id.lastIndexOf('-') - 1)));
+  }
+});
+
+test('rubrics batch handler dedupes ids and reports valid missing ids in order', async () => {
+  const { status, body } = await call(
+    rubricsHandler,
+    createFakeReq('GET', '/api/rubrics?ids=head-132-32,head-999-99,head-132-32,missing-1-01'),
+  );
+  assert.equal(status, 200);
+  assert.deepEqual(body.rubrics.map((rubric) => rubric.id), ['head-132-32']);
+  assert.deepEqual(body.missing, ['head-999-99', 'missing-1-01']);
+});
+
+test('rubrics batch handler validates method, missing ids, count and id format', async () => {
+  const post = await call(rubricsHandler, createFakeReq('POST', '/api/rubrics?ids=head-132-32'));
+  assert.equal(post.status, 405);
+  assert.equal(post.res.getHeader('allow'), 'GET, HEAD');
+  assert.deepEqual(post.body, { error: 'method_not_allowed' });
+
+  for (const url of [
+    '/api/rubrics',
+    '/api/rubrics?ids=',
+    '/api/rubrics?ids=%20%20',
+  ]) {
+    const { status, body } = await call(rubricsHandler, createFakeReq('GET', url));
+    assert.equal(status, 400, url);
+    assert.deepEqual(body, { error: 'missing_ids' }, url);
+  }
+
+  const invalidUrls = [
+    ['/api/rubrics?ids=head-132-32,', 'invalid_id'],
+    ['/api/rubrics?ids=%20,%20', 'invalid_id'],
+    ['/api/rubrics?ids=../etc/passwd', 'invalid_id'],
+    ['/api/rubrics?ids=HEAD-132-32', 'invalid_id'],
+    [`/api/rubrics?ids=${Array(51).fill('head-132-32').join(',')}`, 'too_many_ids'],
+  ];
+  for (const [url, expected] of invalidUrls) {
+    const { status, body } = await call(rubricsHandler, createFakeReq('GET', url));
+    assert.equal(status, 400, url);
+    assert.equal(body.error, expected, url);
+  }
+
+  const fifty = await call(rubricsHandler, createFakeReq('GET', `/api/rubrics?ids=${Array(50).fill('head-132-32').join(',')}`));
+  assert.equal(fifty.status, 200);
+  assert.deepEqual(fifty.body.rubrics.map((rubric) => rubric.id), ['head-132-32']);
+});
+
+test('rubrics batch handler supports HEAD without a body and 500 without leaking details', async () => {
+  const headRes = createFakeRes();
+  await rubricsHandler(createFakeReq('HEAD', '/api/rubrics?ids=head-132-32'), headRes);
+  assert.equal(headRes.statusCode, 200);
+  assert.equal(headRes.getHeader('cache-control'), 'no-store');
+  assert.equal(headRes.getBody(), undefined);
+
+  const originalError = console.error;
+  console.error = () => {};
+  try {
+    const { status, body } = await call(rubricsHandler, createFakeReq('GET', 'http://['));
+    assert.equal(status, 500);
+    assert.deepEqual(body, { error: 'internal_error' });
+  } finally {
+    console.error = originalError;
+  }
 });
