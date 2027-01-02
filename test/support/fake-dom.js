@@ -181,6 +181,7 @@ export class FakeNode {
   /** @param {string} selector */
   matches(selector) {
     selector = selector.trim();
+    if (selector === '*') return true;
     if (selector.startsWith('.')) {
       return (this.getAttribute('class') ?? '').split(/\s+/).includes(selector.slice(1));
     }

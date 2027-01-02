@@ -9,6 +9,7 @@ import { createDisclaimer } from './components/disclaimer.js';
 import { mountSearchView } from './views/search.js';
 import { mountClarifyView } from './views/clarify.js';
 import { mountMatrixView } from './views/matrix.js';
+import { initOverflowDebug } from './debug-overflow.js';
 
 const storage = createStorage();
 const persisted = storage.load();
@@ -253,4 +254,5 @@ store.subscribe((state) => {
 });
 
 router.start();
+initOverflowDebug();
 window.__kentBooted = true;
