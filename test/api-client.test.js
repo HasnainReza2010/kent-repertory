@@ -42,6 +42,20 @@ test('fetchChapters and fetchRubric call the expected endpoints', async () => {
   );
 });
 
+test('fetchRubric adds bounded children paging parameters when supplied', async () => {
+  await withFetch(
+    async () => ({ ok: true, status: 200, json: async () => ({ rubric: {}, children: { items: [] } }) }),
+    async (urls) => {
+      await fetchRubric('head-132-32', { childrenLimit: 24 });
+      await fetchRubric('head-132-32', { childrenLimit: 5, childrenOffset: 10 });
+      assert.deepEqual(urls, [
+        '/api/rubric/head-132-32?childrenLimit=24',
+        '/api/rubric/head-132-32?childrenLimit=5&childrenOffset=10',
+      ]);
+    },
+  );
+});
+
 test('API errors carry status and server error code without exposing internals', async () => {
   await withFetch(
     async () => ({ ok: false, status: 400, json: async () => ({ error: 'invalid_limit' }) }),

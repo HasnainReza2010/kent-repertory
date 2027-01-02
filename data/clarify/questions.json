@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "amelioration",
+      "label": { "bn": "উপশম", "en": "Amelioration" },
+      "keywords": ["amel", "amel.", "amelioration", "relieved", "relief", "better"],
+      "question": {
+        "bn": "কী করলে বা কোন পরিস্থিতিতে লক্ষণটি কমে — {options}?",
+        "en": "What relieves the symptom or makes it better — {options}?"
+      }
+    },
+    {
+      "id": "periodicity",
+      "label": { "bn": "পুনরাবৃত্তি ও সময়কাল", "en": "Periodicity / duration" },
+      "keywords": [
+        "periodic",
+        "periodically",
+        "periodicity",
+        "recurring",
+        "recurrence",
+        "recurrent",
+        "alternating",
+        "alternate",
+        "every",
+        "paroxysmal",
+        "paroxysm",
+        "daily",
+        "weekly",
+        "monthly",
+        "yearly",
+        "annual",
+        "constant",
+        "continued",
+        "lasting",
+        "duration",
+        "intermittent",
+        "intermittently"
+      ],
+      "question": {
+        "bn": "লক্ষণটি কত সময় পরপর বা কখন কখন ফিরে আসে — {options}?",
+        "en": "How often or at what intervals does the symptom recur — {options}?"
+      }
+    },
+    {
+      "id": "side",
+      "label": { "bn": "পাশ", "en": "Side" },
+      "keywords": ["right", "left", "one-sided", "both sides", "side"],
+      "question": {
+        "bn": "শরীরের কোন পাশে লক্ষণটি বেশি থাকে — {options}?",
+        "en": "Which side of the body is affected — {options}?"
+      }
+    },
+    {
+      "id": "time",
+      "label": { "bn": "সময়", "en": "Time of day" },
+      "keywords": [
+        "morning",
+        "forenoon",
+        "noon",
+        "afternoon",
+        "evening",
+        "night",
+        "midnight",
+        "daytime",
+        "day",
+        "daybreak",
+        "sunrise",
+        "sunset",
+        "waking",
+        "bed",
+        "bedtime"
+      ],
+      "question": {
+        "bn": "লক্ষণটি দিনের কোন সময়ে বা কখন বেশি হয় — {options}?",
+        "en": "At what time of day or when does the symptom occur or worsen — {options}?"
+      }
+    },
+    {
+      "id": "location",
+      "label": { "bn": "স্থান ও বিস্তার", "en": "Location / extension" },
+      "keywords": [
+        "extending",
+        "extends",
+        "extension",
+        "radiating",
+        "radiates",
+        "radiate",
+        "upward",
+        "downward",
+        "outward",
+        "inward",
+        "across",
+        "through"
+      ],
+      "question": {
+        "bn": "লক্ষণটি কোথায় থাকে এবং কোথায় ছড়ায় — {options}?",
+        "en": "Where is the symptom located and where does it spread — {options}?"
+      }
+    },
+    {
+      "id": "sensation",
+      "label": { "bn": "অনুভূতি ও প্রকৃতি", "en": "Sensation / character" },
+      "keywords": [
+        "burning",
+        "stitching",
+        "stitch",
+        "throbbing",
+        "throb",
+        "tearing",
+        "pressing",
+        "drawing",
+        "cutting",
+        "boring",
+        "digging",
+        "gnawing",
+        "cramping",
+        "cramp",
+        "pulsating",
+        "pulsation",
+        "shooting",
+        "lancinating",
+        "jerking",
+        "jerks",
+        "itching",
+        "tingling",
+        "numbness",
+        "numb",
+        "heaviness",
+        "heavy",
+        "soreness",
+        "tenderness",
+        "bursting",
+        "aching",
+        "sharp",
+        "dull",
+        "squeezing",
+        "constriction",
+        "wandering",
+        "formication",
+        "crawling",
+        "stinging",
+        "smarting",
+        "raw",
+        "sore"
+      ],
+      "question": {
+        "bn": "লক্ষণটি কেমন অনুভূত হয় বা তার ধরন কী — {options}?",
+        "en": "What is the sensation or character of the symptom — {options}?"
+      }
+    },
+    {
+      "id": "concomitant",
+      "label": { "bn": "সঙ্গের উপসর্গ", "en": "Concomitant symptoms" },
+      "keywords": ["with", "accompanied", "accompanying", "together with", "attended with"],
+      "question": {
+        "bn": "এই লক্ষণের সঙ্গে আর কী কী উপসর্গ থাকে — {options}?",
+        "en": "What other symptoms occur together with it — {options}?"
+      }
+    },
+    {
+      "id": "cause",
+      "label": { "bn": "কারণ ও শুরু", "en": "Cause / onset" },
+      "keywords": [
+        "injury",
+        "injuries",
+        "fall",
+        "falls",
+        "shock",
+        "grief",
+        "fright",
+        "anger",
+        "emotional",
+        "strain",
+        "overexertion",
+        "lifting",
+        "operation",
+        "dentition",
+        "pregnancy",
+        "childbirth",
+        "concussion",
+        "blows",
+        "blow",
+        "wounds",
+        "wound",
+        "burn",
+        "burns",
+        "loss",
+        "disappointed",
+        "disappointment",
+        "vexation",
+        "mental exertion",
+        "exposure",
+        "suppressed",
+        "suppression"
+      ],
+      "question": {
+        "bn": "কোন আঘাত, ঘটনা বা কারণের পর লক্ষণটি শুরু হয় — {options}?",
+        "en": "What injury, event or cause preceded the symptom — {options}?"
+      }
+    },
+    {
+      "id": "aggravation",
+      "label": { "bn": "বৃদ্ধি", "en": "Aggravation" },
+      "keywords": [
+        "agg",
+        "agg.",
+        "worse",
+        "worsens",
+        "motion",
+        "walking",
+        "walk",
+        "cold",
+        "heat",
+        "touch",
+        "eating",
+        "drinking",
+        "lying",
+        "sitting",
+        "standing",
+        "rising",
+        "pressure",
+        "riding",
+        "washing",
+        "bathing",
+        "undressing",
+        "menses",
+        "urination",
+        "stool",
+        "coughing",
+        "swallowing",
+        "breathing",
+        "talking",
+        "reading",
+        "writing",
+        "bending",
+        "stooping",
+        "ascending",
+        "descending",
+        "exertion",
+        "during",
+        "after",
+        "from",
+        "while",
+        "when",
+        "before",
+        "on",
+        "air",
+        "warmth",
+        "food",
+        "sleep"
+      ],
+      "question": {
+        "bn": "কোন কাজ, খাবার বা পরিস্থিতিতে লক্ষণটি বাড়ে — {options}?",
+        "en": "Which activity, food or circumstance makes the symptom worse — {options}?"
+      }
+    },
+    {
+      "id": "other",
+      "label": { "bn": "অন্যান্য", "en": "Other modalities" },
+      "keywords": [],
+      "question": null
+    }
+  ],
+  "genericLabel": { "bn": "সাধারণ প্রশ্ন", "en": "General question" },
+  "generic": [
+    {
+      "id": "onset",
+      "bn": "লক্ষণটি প্রথম কখন শুরু হয়েছিল, আর কী কারণে বা কোন ঘটনার পর শুরু হয়েছিল?",
+      "en": "When did the symptom first start, and what brought it on or came before it?"
+    },
+    {
+      "id": "duration",
+      "bn": "লক্ষণটি কত দিন ধরে আছে, আর প্রতিবার কতক্ষণ ধরে থাকে?",
+      "en": "How long has the symptom been present, and how long does each episode last?"
+    },
+    {
+      "id": "better-worse",
+      "bn": "কী করলে বা কোন পরিস্থিতিতে লক্ষণটি বাড়ে বা কমে?",
+      "en": "What makes the symptom better or worse?"
+    }
+  ]
+}

@@ -128,6 +128,106 @@ test('chapters handler returns all chapters and totals', async () => {
   assert.equal(badMethod.res.getHeader('allow'), 'GET, HEAD');
 });
 
+test('rubric handler returns Clarify detail with paged direct children, summaries and questions', async () => {
+  const full = await call(rubricHandler, createFakeReq('GET', '/api/rubric/head-132-32'));
+  assert.equal(full.status, 200);
+  assert.equal(full.body.chapter.id, 'head');
+  assert.equal(full.body.rubric.id, 'head-132-32');
+  assert.equal(full.body.rubric.text, 'PAIN, headache in general');
+  assert.equal(full.body.parent, null);
+  assert.equal(full.body.children.total, 314);
+  assert.equal(full.body.children.limit, 24);
+  assert.equal(full.body.children.offset, 0);
+  assert.equal(full.body.children.hasMore, true);
+  assert.equal(full.body.children.items.length, 24);
+  for (const child of full.body.children.items) {
+    assert.equal(typeof child.id, 'string');
+    assert.equal(typeof child.text, 'string');
+    assert.ok(Number.isInteger(child.childCount) && child.childCount >= 0);
+    assert.equal(child.grades[1] + child.grades[2] + child.grades[3], child.remedyCount);
+    assert.ok(full.body.categories.some((category) => category.id === child.category));
+  }
+  assert.ok(full.body.questions.items.length >= 1);
+  assert.equal(full.body.questions.generic.length, 3);
+  for (const question of full.body.questions.items) {
+    assert.ok(question.options.length > 0);
+    assert.ok(question.text.en.includes(question.options[0].text));
+    assert.ok(!question.text.en.includes('{options}'));
+  }
+  assert.ok(full.body.categories.some((category) => category.id === 'other'));
+
+  const paged = await call(
+    rubricHandler,
+    createFakeReq('GET', '/api/rubric/head-132-32?childrenLimit=5&childrenOffset=5'),
+  );
+  assert.equal(paged.status, 200);
+  assert.equal(paged.body.children.total, 314);
+  assert.equal(paged.body.children.limit, 5);
+  assert.equal(paged.body.children.offset, 5);
+  assert.equal(paged.body.children.items.length, 5);
+  assert.equal(paged.body.children.hasMore, true);
+  const firstIds = new Set(full.body.children.items.slice(0, 5).map((child) => child.id));
+  assert.ok(paged.body.children.items.every((child) => !firstIds.has(child.id)));
+
+  const tail = await call(
+    rubricHandler,
+    createFakeReq('GET', '/api/rubric/head-132-32?childrenLimit=100&childrenOffset=300'),
+  );
+  assert.equal(tail.status, 200);
+  assert.equal(tail.body.children.items.length, 14);
+  assert.equal(tail.body.children.hasMore, false);
+});
+
+test('rubric handler serves leaf, small, child and orphan rubrics without breaking', async () => {
+  const leaf = await call(rubricHandler, createFakeReq('GET', '/api/rubric/mind-1-01'));
+  assert.equal(leaf.status, 200);
+  assert.equal(leaf.body.children.total, 0);
+  assert.deepEqual(leaf.body.children.items, []);
+  assert.equal(leaf.body.questions.items.length, 0);
+  assert.equal(leaf.body.questions.generic.length, 3);
+
+  const small = await call(rubricHandler, createFakeReq('GET', '/api/rubric/cough-780-28'));
+  assert.equal(small.status, 200);
+  assert.equal(small.body.children.total, 5);
+  assert.equal(small.body.children.hasMore, false);
+
+  const child = await call(rubricHandler, createFakeReq('GET', '/api/rubric/head-132-33'));
+  assert.equal(child.status, 200);
+  assert.equal(child.body.parent.id, 'head-132-32');
+  assert.equal(child.body.children.total, 0);
+
+  const orphan = await call(rubricHandler, createFakeReq('GET', '/api/rubric/ear-286-01'));
+  assert.equal(orphan.status, 200);
+  assert.equal(orphan.body.rubric.depth, 0);
+  assert.equal(orphan.body.parent, null);
+  assert.equal(orphan.body.children.total, 0);
+});
+
+test('rubric handler validates childrenLimit and childrenOffset bounds', async () => {
+  for (const query of [
+    'childrenLimit=0',
+    'childrenLimit=101',
+    'childrenLimit=abc',
+    'childrenLimit=-1',
+    'childrenLimit=1.5',
+  ]) {
+    const { status, body } = await call(
+      rubricHandler,
+      createFakeReq('GET', `/api/rubric/head-132-32?${query}`),
+    );
+    assert.equal(status, 400, query);
+    assert.deepEqual(body, { error: 'invalid_children_limit' }, query);
+  }
+  for (const query of ['childrenOffset=-1', 'childrenOffset=abc', 'childrenOffset=100001']) {
+    const { status, body } = await call(
+      rubricHandler,
+      createFakeReq('GET', `/api/rubric/head-132-32?${query}`),
+    );
+    assert.equal(status, 400, query);
+    assert.deepEqual(body, { error: 'invalid_children_offset' }, query);
+  }
+});
+
 test('rubric handler returns rubric by req.query.id and by path fallback', async () => {
   const viaQuery = await call(
     rubricHandler,

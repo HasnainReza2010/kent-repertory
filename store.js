@@ -14,6 +14,7 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PROCESSED_DIR = path.join(ROOT, 'data', 'processed');
 const DICTIONARY_PATH = path.join(ROOT, 'data', 'dictionary', 'bn-en.json');
 const INDEX_PATH = path.join(ROOT, 'data', 'index', 'search-index.json');
+const CLARIFY_CONFIG_PATH = path.join(ROOT, 'data', 'clarify', 'questions.json');
 
 /**
  * @template T
@@ -31,6 +32,8 @@ let dictionaryPromise;
 let indexPromise;
 /** @type {Promise<any> | undefined} */
 let manifestPromise;
+/** @type {Promise<any> | undefined} */
+let clarifyConfigPromise;
 /** @type {Map<string, Promise<any>>} */
 const chapterPromises = new Map();
 
@@ -59,6 +62,15 @@ export function getManifest() {
     throw err;
   });
   return manifestPromise;
+}
+
+/** @returns {Promise<any>} */
+export function getClarifyConfig() {
+  clarifyConfigPromise ??= readJson(CLARIFY_CONFIG_PATH).catch((err) => {
+    clarifyConfigPromise = undefined;
+    throw err;
+  });
+  return clarifyConfigPromise;
 }
 
 /**
@@ -149,5 +161,6 @@ export function resetStoreForTests() {
   dictionaryPromise = undefined;
   indexPromise = undefined;
   manifestPromise = undefined;
+  clarifyConfigPromise = undefined;
   chapterPromises.clear();
 }

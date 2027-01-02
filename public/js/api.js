@@ -68,10 +68,16 @@ export function fetchChapters(options = {}) {
 
 /**
  * @param {string} id
- * @param {{ signal?: AbortSignal }} [options]
+ * @param {{ signal?: AbortSignal, childrenLimit?: number, childrenOffset?: number }} [options]
  */
 export function fetchRubric(id, options = {}) {
-  return requestJson(`/api/rubric/${encodeURIComponent(id)}`, { signal: options.signal });
+  const params = new URLSearchParams();
+  if (options.childrenLimit !== undefined) params.set('childrenLimit', String(options.childrenLimit));
+  if (options.childrenOffset !== undefined) params.set('childrenOffset', String(options.childrenOffset));
+  const query = params.toString();
+  return requestJson(`/api/rubric/${encodeURIComponent(id)}${query ? `?${query}` : ''}`, {
+    signal: options.signal,
+  });
 }
 
 /**

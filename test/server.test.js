@@ -194,12 +194,13 @@ test('vercel.json bundles search, dictionary and processed data but not raw HTML
   const vercel = JSON.parse(await readFile(path.join(ROOT, 'vercel.json'), 'utf8'));
   const fn = vercel.functions?.['api/**/*.js'];
   assert.ok(fn, 'vercel.json must configure api functions');
-  assert.match(fn.includeFiles, /data\/\{dictionary,index,processed\}/);
+  assert.match(fn.includeFiles, /data\/\{clarify,dictionary,index,processed\}/);
 
   const ignore = await readFile(path.join(ROOT, '.vercelignore'), 'utf8');
   const ignoredLines = ignore.split(/\r?\n/).map((line) => line.trim());
   assert.ok(ignoredLines.includes('data/raw'));
   assert.ok(ignoredLines.includes('data/fixtures'));
+  assert.ok(!ignoredLines.includes('data/clarify'));
   assert.ok(!ignoredLines.includes('data/dictionary'));
   assert.ok(!ignoredLines.includes('data/index'));
   assert.ok(!ignoredLines.includes('data/processed'));
