@@ -12,10 +12,21 @@ let importCounter = 0;
 export function createFakeWindow(hash = '#/search') {
   const listeners = new Map();
   let reloads = 0;
+  let currentHash = hash;
   const win = {
     location: {
-      hash,
-      href: `http://localhost:3000/${hash}`,
+      get hash() {
+        return currentHash;
+      },
+      set hash(next) {
+        const value = String(next);
+        if (value === currentHash) return;
+        currentHash = value;
+        win.emit('hashchange', { type: 'hashchange' });
+      },
+      get href() {
+        return `http://localhost:3000/${currentHash}`;
+      },
       origin: 'http://localhost:3000',
       reload() {
         reloads += 1;
@@ -23,8 +34,7 @@ export function createFakeWindow(hash = '#/search') {
     },
     history: {
       replaceState(_state, _title, next) {
-        win.location.hash = next;
-        win.location.href = `http://localhost:3000/${next}`;
+        currentHash = String(next);
       },
     },
     matchMedia() {
@@ -152,8 +162,115 @@ export async function bootRoute(hash, options = {}) {
       storage.delete(key);
     },
   });
-  globalThis.fetch = /** @type {any} */ (async (url) => {
-    if (String(url) === '/api/chapters') {
+  const requests = [];
+  const mockFetch = /** @type {any} */ (async (url) => {
+    const href = String(url);
+    requests.push(href);
+    if (href.startsWith('/api/rubric/')) {
+      const id = decodeURIComponent(href.split('?')[0].slice('/api/rubric/'.length));
+      const chapterId = id.replace(/-\d+-\d+$/, '');
+      const text = `RUBRIC ${id}`;
+      const childId = `${chapterId}-999-1`;
+      const rubric = {
+        id,
+        chapterId,
+        depth: 0,
+        path: [chapterId.toUpperCase(), text],
+        text,
+        page: 132,
+        sourceUrl: 'http://homeoint.org/books/kentrep/kent0132.htm#P132',
+        parentId: null,
+        remedies: [{ abbr: 'Acon.', grade: 3 }, { abbr: 'Bell.', grade: 1 }],
+      };
+      const child = {
+        id: childId,
+        chapterId,
+        depth: 1,
+        path: [chapterId.toUpperCase(), text, 'morning'],
+        text: 'morning',
+        page: 132,
+        sourceUrl: 'http://homeoint.org/books/kentrep/kent0132.htm#P132',
+        parentId: id,
+        remedyCount: 1,
+        grades: { 1: 1, 2: 0, 3: 0 },
+        childCount: 0,
+        category: 'time',
+        bn: 'সকাল',
+      };
+      const childVariant = id === 'cough-780-28';
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          chapter: { id: chapterId, name: chapterId === 'head' ? 'Head' : chapterId },
+          rubric,
+          parent: null,
+          children: {
+            items: childVariant ? [] : [child],
+            total: childVariant ? 0 : 1,
+            limit: 24,
+            offset: 0,
+            hasMore: false,
+          },
+          questions: {
+            items: childVariant
+              ? []
+              : [
+                  {
+                    id: 'time',
+                    label: { bn: 'সময়', en: 'Time of day' },
+                    text: { bn: 'কখন বেশি হয় — morning?', en: 'When does it worsen — morning?' },
+                    options: [{ text: 'morning', bn: 'সকাল' }],
+                    matchedCount: 1,
+                  },
+                ],
+            generic: [
+              { id: 'onset', text: { bn: 'কখন শুরু হয়েছিল?', en: 'When did it start?' } },
+            ],
+            genericLabel: { bn: 'সাধারণ প্রশ্ন', en: 'General question' },
+          },
+          categories: [
+            { id: 'time', label: { bn: 'সময়', en: 'Time of day' } },
+            { id: 'other', label: { bn: 'অন্যান্য', en: 'Other modalities' } },
+          ],
+        }),
+      };
+    }
+    if (href.startsWith('/api/search?')) {
+      const parsed = new URL(href, 'http://localhost');
+      const query = parsed.searchParams.get('q') ?? '';
+      const result = {
+        id: 'head-132-32',
+        chapterId: 'head',
+        depth: 0,
+        path: ['HEAD', 'PAIN, headache in general'],
+        text: 'PAIN, headache in general',
+        page: 132,
+        sourceUrl: 'http://homeoint.org/books/kentrep/kent0132.htm#P132',
+        parentId: null,
+        remedies: [{ abbr: 'Acon.', grade: 3 }, { abbr: 'Bell.', grade: 1 }],
+        matchPercent: 100,
+      };
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          query,
+          chapter: null,
+          limit: 20,
+          translated: {
+            original: query,
+            tokens: [],
+            englishTerms: ['headache'],
+            concepts: [],
+            unmatched: [],
+          },
+          total: 1,
+          results: [result],
+        }),
+      };
+    }
+    if (href === '/api/chapters') {
       return {
         ok: true,
         status: 200,
@@ -167,8 +284,8 @@ export async function bootRoute(hash, options = {}) {
         }),
       };
     }
-    if (String(url).startsWith('/api/rubrics?')) {
-      const parsed = new URL(String(url), 'http://localhost');
+    if (href.startsWith('/api/rubrics?')) {
+      const parsed = new URL(href, 'http://localhost');
       const ids = (parsed.searchParams.get('ids') ?? '').split(',').filter(Boolean);
       const rubrics = ids.map((id) => {
         const chapterId = id.replace(/-\d+-\d+$/, '');
@@ -190,8 +307,9 @@ export async function bootRoute(hash, options = {}) {
         json: async () => ({ rubrics, missing: [], scoring: scoreCase(rubrics) }),
       };
     }
-    throw new Error(`unexpected fetch ${url}`);
+    throw new Error(`unexpected fetch ${href}`);
   });
+  globalThis.fetch = mockFetch;
 
   try {
     importCounter += 1;
@@ -208,5 +326,5 @@ export async function bootRoute(hash, options = {}) {
     else globalThis.localStorage = oldLocalStorage;
   }
 
-  return { document, shell, win, storage };
+  return { document, shell, win, storage, requests, fetch: mockFetch };
 }

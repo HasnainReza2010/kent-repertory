@@ -14,7 +14,8 @@ const TOP_LIMIT = 30;
 /**
  * @param {{ container: HTMLElement, store: any, navigate: (tab: string) => void,
  *   removeFromBasket?: (id: string) => void, clearBasket?: () => void,
- *   updateCaseNotes?: (notes: string) => void, announce?: (message: string) => void }} options
+ *   updateCaseNotes?: (notes: string) => void, announce?: (message: string) => void,
+ *   clarifyRubric?: (rubric: any) => void }} options
  */
 export function mountMatrixView({
   container,
@@ -24,6 +25,7 @@ export function mountMatrixView({
   clearBasket,
   updateCaseNotes,
   announce,
+  clarifyRubric,
 }) {
   let status = /** @type {'idle'|'loading'|'success'|'error'} */ ('idle');
   let data = /** @type {{ rubrics: any[], scoring: any } | null} */ (null);
@@ -149,7 +151,20 @@ export function mountMatrixView({
                     text: path.slice(0, -1).join(' › '),
                   })
                 : null,
-              el('p', { class: 'rubric-path-text', lang: 'en', text }),
+              typeof clarifyRubric === 'function'
+                ? el(
+                    'button',
+                    {
+                      type: 'button',
+                      class: 'rubric-path-text rubric-path-open',
+                      lang: 'en',
+                      'aria-label': t(lang, 'matrix.openClarifyAria', { code, text }),
+                      onClick: () => clarifyRubric(rubric),
+                    },
+                    icon('sparkle'),
+                    el('span', { text }),
+                  )
+                : el('p', { class: 'rubric-path-text', lang: 'en', text }),
             )
           : el('p', { class: 'rubric-path-missing', text: t(lang, 'matrix.pathUnavailable') }),
       );

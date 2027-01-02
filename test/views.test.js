@@ -603,7 +603,7 @@ test('Clarify and Case Matrix shells render empty and selected states in both la
   assert.match(clarifyContainer.querySelector('.selected-rubric').textContent, /পৃষ্ঠা 132/);
 
   store.set({ language: 'en' });
-  assert.equal(clarifyContainer.querySelector('.state-title').textContent, 'Modalities and questions arrive soon');
+  assert.equal(clarifyContainer.querySelector('.state-title').textContent, 'Loading rubric and modalities…');
   assert.match(clarifyContainer.querySelector('.selected-rubric').textContent, /Page 132/);
   assert.equal(matrixContainer.querySelector('h2').textContent, 'Case Matrix');
   assert.match(matrixContainer.querySelector('.state-title').textContent, /No rubrics in the case yet/);

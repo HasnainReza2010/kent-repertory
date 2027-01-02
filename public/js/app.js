@@ -13,6 +13,7 @@ import { initOverflowDebug } from './debug-overflow.js';
 
 const storage = createStorage();
 const persisted = storage.load();
+const RUBRIC_ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const firstDisclaimerVisit = persisted.disclaimerCollapsed === null;
 let disclaimerCollapsedDefault = firstDisclaimerVisit ? true : persisted.disclaimerCollapsed;
 
@@ -30,6 +31,7 @@ const store = createStore({
   searchStatus: 'idle',
   searchError: null,
   selectedRubric: null,
+  selectedRubricId: persisted.selectedRubricId ?? null,
   basket: persisted.basket,
   caseNotes: persisted.caseNotes,
   language: persisted.language ?? 'bn',
@@ -59,6 +61,7 @@ function persist() {
     filtersOpen: state.filtersOpen === true,
     disclaimerCollapsed: disclaimerCollapsedDefault,
     caseNotes: state.caseNotes,
+    selectedRubricId: state.selectedRubricId ?? null,
   });
 }
 
@@ -131,9 +134,24 @@ function addToBasket(rubric) {
   announce(t(state.language, 'announce.added', { text: rubric.text ?? id, count: basket.length }));
 }
 
+/** @param {unknown} id */
+function validRubricId(id) {
+  return typeof id === 'string' && id.length <= 80 && RUBRIC_ID_PATTERN.test(id) ? id : null;
+}
+
+/** @param {any} rubric */
+function selectClarifyRubric(rubric) {
+  const id = rubric && typeof rubric === 'object' ? validRubricId(rubric.id) : null;
+  store.set({
+    selectedRubric: id ? rubric : null,
+    selectedRubricId: id,
+  });
+  persist();
+}
+
 /** @param {any} rubric */
 function clarifyRubric(rubric) {
-  store.set({ selectedRubric: rubric });
+  selectClarifyRubric(rubric);
   router.navigate('clarify');
 }
 
@@ -206,6 +224,8 @@ mountClarifyView({
   container: document.getElementById('panel-clarify'),
   store,
   navigate,
+  addToBasket,
+  selectRubric: selectClarifyRubric,
 });
 mountMatrixView({
   container: document.getElementById('panel-matrix'),
@@ -215,6 +235,7 @@ mountMatrixView({
   clearBasket,
   updateCaseNotes,
   announce,
+  clarifyRubric,
 });
 
 const themeToggle = document.getElementById('theme-toggle');

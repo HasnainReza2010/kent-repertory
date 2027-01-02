@@ -5,6 +5,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bootRoute } from './support/app-harness.js';
+import { FakeNode } from './support/fake-dom.js';
 import { scoreCase } from '../lib/scoring.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -224,4 +225,178 @@ test('Case notes and basket persist together and the live badge follows removals
     globalThis.localStorage = oldStorage;
     globalThis.fetch = oldFetch;
   }
+});
+
+
+async function withBootedGlobals(booted, run) {
+  const previous = {
+    document: globalThis.document,
+    window: globalThis.window,
+    Node: globalThis.Node,
+    fetch: globalThis.fetch,
+    localStorage: globalThis.localStorage,
+  };
+  globalThis.document = booted.document;
+  globalThis.window = /** @type {any} */ (booted.win);
+  globalThis.Node = FakeNode;
+  globalThis.fetch = booted.fetch;
+  globalThis.localStorage = /** @type {any} */ ({
+    getItem(key) {
+      return booted.storage.has(key) ? booted.storage.get(key) : null;
+    },
+    setItem(key, value) {
+      booted.storage.set(key, String(value));
+    },
+    removeItem(key) {
+      booted.storage.delete(key);
+    },
+  });
+  try {
+    await run();
+  } finally {
+    if (previous.document === undefined) delete globalThis.document;
+    else globalThis.document = previous.document;
+    if (previous.window === undefined) delete globalThis.window;
+    else globalThis.window = previous.window;
+    if (previous.Node === undefined) delete globalThis.Node;
+    else globalThis.Node = previous.Node;
+    if (previous.fetch === undefined) delete globalThis.fetch;
+    else globalThis.fetch = previous.fetch;
+    if (previous.localStorage === undefined) delete globalThis.localStorage;
+    else globalThis.localStorage = previous.localStorage;
+  }
+}
+
+function wait(ms = 25) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+test('Clarify restores the persisted rubric on reload and clearing persists the empty selection', async () => {
+  const seeded = new Map([
+    [
+      'kent-repertory',
+      JSON.stringify({
+        v: 1,
+        basket: [],
+        theme: null,
+        language: 'bn',
+        filtersOpen: false,
+        disclaimerCollapsed: true,
+        caseNotes: '',
+        selectedRubricId: 'head-132-32',
+      }),
+    ],
+  ]);
+  const booted = await bootRoute('#/clarify', { storage: seeded });
+  const panel = booted.shell.panels.get('clarify');
+  assert.equal(panel.hidden, false);
+  assert.ok(booted.requests.includes('/api/rubric/head-132-32?childrenLimit=24'));
+  assert.equal(panel.querySelector('.rubric-text').textContent, 'RUBRIC head-132-32');
+  assert.match(panel.querySelector('.selected-rubric').textContent, /Page\s*132|পৃষ্ঠা 132/);
+  assert.equal(panel.querySelectorAll('.modality-chip').length, 1);
+  assert.equal(panel.querySelector('.modality-chip').querySelector('.modality-chip-label').textContent, 'সকাল');
+  assert.match(panel.querySelector('.question-text').textContent, /morning/);
+  assert.match(panel.querySelector('.clarify-questions').textContent, /রোগ নির্ণয় বা চিকিৎসা পরামর্শ নয়/);
+
+  await withBootedGlobals(booted, async () => {
+    panel.querySelector('.clarify-clear-btn').dispatch('click');
+    assert.equal(
+      panel.querySelector('.state-title').textContent,
+      'কোনো রুব্রিক নির্বাচিত হয়নি',
+    );
+    const saved = JSON.parse(booted.storage.get('kent-repertory') ?? '{}');
+    assert.equal(saved.selectedRubricId, null);
+  });
+
+  const reloaded = await bootRoute('#/clarify', { storage: seeded });
+  assert.equal(
+    reloaded.shell.panels.get('clarify').querySelector('.state-title').textContent,
+    'কোনো রুব্রিক নির্বাচিত হয়নি',
+  );
+  assert.ok(!reloaded.requests.some((url) => url.startsWith('/api/rubric/')));
+});
+
+test('Clarify ignores an invalid persisted rubric id', async () => {
+  const seeded = new Map([
+    [
+      'kent-repertory',
+      JSON.stringify({
+        v: 1,
+        basket: [],
+        theme: null,
+        language: 'bn',
+        filtersOpen: false,
+        disclaimerCollapsed: true,
+        caseNotes: '',
+        selectedRubricId: '../head-132-32',
+      }),
+    ],
+  ]);
+  const booted = await bootRoute('#/clarify', { storage: seeded });
+  const panel = booted.shell.panels.get('clarify');
+  assert.equal(panel.querySelector('.state-title').textContent, 'কোনো রুব্রিক নির্বাচিত হয়নি');
+  assert.ok(!booted.requests.some((url) => url.startsWith('/api/rubric/')));
+});
+
+test('Search card Clarify button opens Clarify, loads the rubric and persists the id', async () => {
+  const booted = await bootRoute('#/search');
+  const searchPanel = booted.shell.panels.get('search');
+  await withBootedGlobals(booted, async () => {
+    const input = searchPanel.querySelector('#search-query');
+    input.value = 'মাথা ব্যথা';
+    searchPanel.querySelector('form').dispatch('submit');
+    await wait(40);
+    assert.equal(searchPanel.querySelectorAll('.rubric-card').length, 1);
+    const clarifyButton = searchPanel.querySelector('.clarify-btn');
+    assert.ok(clarifyButton);
+    clarifyButton.dispatch('click');
+    await wait(40);
+
+    assert.equal(booted.win.location.hash, '#/clarify');
+    const clarifyPanel = booted.shell.panels.get('clarify');
+    assert.equal(clarifyPanel.hidden, false);
+    assert.equal(searchPanel.hidden, true);
+    assert.ok(booted.requests.includes('/api/rubric/head-132-32?childrenLimit=24'));
+    assert.equal(clarifyPanel.querySelector('.rubric-text').textContent, 'RUBRIC head-132-32');
+    assert.ok(clarifyPanel.querySelector('.modality-chip'));
+    const saved = JSON.parse(booted.storage.get('kent-repertory') ?? '{}');
+    assert.equal(saved.selectedRubricId, 'head-132-32');
+  });
+});
+
+test('Case Matrix basket rubric tap opens Clarify with the selected rubric', async () => {
+  const seeded = new Map([
+    [
+      'kent-repertory',
+      JSON.stringify({
+        v: 1,
+        basket: ['head-132-32'],
+        theme: null,
+        language: 'bn',
+        filtersOpen: false,
+        disclaimerCollapsed: true,
+        caseNotes: '',
+        selectedRubricId: null,
+      }),
+    ],
+  ]);
+  const booted = await bootRoute('#/matrix', { storage: seeded });
+  const matrixPanel = booted.shell.panels.get('matrix');
+  await withBootedGlobals(booted, async () => {
+    matrixPanel.querySelector('.tag-code-btn').dispatch('click');
+    const openButton = matrixPanel.querySelector('.rubric-path-open');
+    assert.ok(openButton);
+    assert.equal(openButton.tagName, 'BUTTON');
+    assert.match(openButton.getAttribute('aria-label'), /R1 — RUBRIC head-132-32: স্পষ্ট করুন/);
+    openButton.dispatch('click');
+    await wait(40);
+
+    assert.equal(booted.win.location.hash, '#/clarify');
+    const clarifyPanel = booted.shell.panels.get('clarify');
+    assert.equal(clarifyPanel.hidden, false);
+    assert.ok(booted.requests.includes('/api/rubric/head-132-32?childrenLimit=24'));
+    assert.equal(clarifyPanel.querySelector('.rubric-text').textContent, 'RUBRIC head-132-32');
+    const saved = JSON.parse(booted.storage.get('kent-repertory') ?? '{}');
+    assert.equal(saved.selectedRubricId, 'head-132-32');
+  });
 });

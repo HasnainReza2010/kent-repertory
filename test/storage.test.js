@@ -41,6 +41,7 @@ test('persisted state discards unknown versions and bounds/dedupes basket ids', 
     filtersOpen: 'yes',
     disclaimerCollapsed: 'no',
     caseNotes: 42,
+    selectedRubricId: '../x',
   });
   assert.deepEqual(state, {
     v: 1,
@@ -50,6 +51,7 @@ test('persisted state discards unknown versions and bounds/dedupes basket ids', 
     filtersOpen: false,
     disclaimerCollapsed: null,
     caseNotes: '',
+    selectedRubricId: null,
   });
 
   const prefs = normalizePersistedState({
@@ -57,9 +59,19 @@ test('persisted state discards unknown versions and bounds/dedupes basket ids', 
     basket: [],
     filtersOpen: true,
     disclaimerCollapsed: false,
+    selectedRubricId: 'cough-780-28',
   });
   assert.equal(prefs.filtersOpen, true);
   assert.equal(prefs.disclaimerCollapsed, false);
+  assert.equal(prefs.selectedRubricId, 'cough-780-28');
+  assert.equal(
+    normalizePersistedState({ v: STORAGE_VERSION, selectedRubricId: 'HEAD-1' }).selectedRubricId,
+    null,
+  );
+  assert.equal(
+    normalizePersistedState({ v: STORAGE_VERSION, selectedRubricId: 'x'.repeat(81) }).selectedRubricId,
+    null,
+  );
 
   const many = normalizePersistedState({
     v: STORAGE_VERSION,
@@ -82,6 +94,7 @@ test('storage saves and loads basket, theme, language and UI preferences through
       filtersOpen: true,
       disclaimerCollapsed: true,
       caseNotes: 'রাতে কাশি বেশি।\nThirst low.',
+      selectedRubricId: 'head-132-32',
     }),
     true,
   );
@@ -93,6 +106,7 @@ test('storage saves and loads basket, theme, language and UI preferences through
     filtersOpen: true,
     disclaimerCollapsed: true,
     caseNotes: 'রাতে কাশি বেশি।\nThirst low.',
+    selectedRubricId: 'head-132-32',
   });
   assert.match(backend.peek() ?? '', /head-132-32/);
   storage.clear();
@@ -122,6 +136,7 @@ test('storage recovers from corrupt JSON and falls back to memory when storage t
     filtersOpen: false,
     disclaimerCollapsed: null,
     caseNotes: '',
+    selectedRubricId: null,
   });
 });
 

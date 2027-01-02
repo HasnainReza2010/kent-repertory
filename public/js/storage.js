@@ -20,6 +20,7 @@ const MAX_CASE_NOTES_LENGTH = 5000;
  *   filtersOpen: boolean,
  *   disclaimerCollapsed: (boolean|null),
  *   caseNotes: string,
+ *   selectedRubricId: (string|null),
  * }} `disclaimerCollapsed: null` means the disclaimer has not been seen yet.
  */
 export function defaultPersistedState() {
@@ -31,6 +32,7 @@ export function defaultPersistedState() {
     filtersOpen: false,
     disclaimerCollapsed: null,
     caseNotes: '',
+    selectedRubricId: null,
   };
 }
 
@@ -65,7 +67,22 @@ export function normalizePersistedState(raw) {
     typeof value.disclaimerCollapsed === 'boolean' ? value.disclaimerCollapsed : null;
   const caseNotes =
     typeof value.caseNotes === 'string' ? value.caseNotes.slice(0, MAX_CASE_NOTES_LENGTH) : '';
-  return { v: STORAGE_VERSION, basket, theme, language, filtersOpen, disclaimerCollapsed, caseNotes };
+  const selectedRubricId =
+    typeof value.selectedRubricId === 'string' &&
+    value.selectedRubricId.length <= 80 &&
+    ID_PATTERN.test(value.selectedRubricId)
+      ? value.selectedRubricId
+      : null;
+  return {
+    v: STORAGE_VERSION,
+    basket,
+    theme,
+    language,
+    filtersOpen,
+    disclaimerCollapsed,
+    caseNotes,
+    selectedRubricId,
+  };
 }
 
 /**
@@ -112,6 +129,7 @@ export function createStorage(backend) {
      *   filtersOpen?: boolean,
      *   disclaimerCollapsed?: (boolean|null),
      *   caseNotes?: string,
+     *   selectedRubricId?: (string|null),
      * }} state
      * @returns {boolean} true when written to the real backend, false when only kept in memory.
      */
