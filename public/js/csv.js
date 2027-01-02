@@ -4,6 +4,7 @@
  * Pure string builder: no DOM, no network and no hidden state.
  */
 import { STRINGS } from './i18n.js';
+import { hasRemedyNames, remedyDisplayName } from './remedy-display.js';
 
 export const UTF8_BOM = '\uFEFF';
 
@@ -59,10 +60,11 @@ export function buildMatrixCsv({ scoring, notes = '' }) {
     lines.push(csvRow([rubric.code, path.join(' > '), chapter, rubric.page ?? '']));
   }
   lines.push('');
+  const showNameColumn = hasRemedyNames(scoring.entries);
   const header = [
     'Rank',
     'Remedy',
-    'Abbr',
+    ...(showNameColumn ? ['Abbr'] : []),
     'Coverage',
     'Score',
     ...rubrics.map((rubric) => rubric.code),
@@ -72,8 +74,8 @@ export function buildMatrixCsv({ scoring, notes = '' }) {
     const grades = Array.isArray(entry.grades) ? entry.grades : [];
     const row = [
       entry.rank,
-      entry.name ?? entry.abbr,
-      entry.abbr,
+      remedyDisplayName(entry),
+      ...(showNameColumn ? [entry.abbr] : []),
       `${entry.coverage}/${scoring.basketSize}`,
       entry.score,
       ...rubrics.map((_, index) => (grades[index] === null || grades[index] === undefined ? '' : grades[index])),

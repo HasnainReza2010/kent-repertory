@@ -144,11 +144,12 @@ test('buildMatrixCsv includes BOM, verbatim bilingual disclaimers, R-code legend
 
   const headerIndex = rows.findIndex((row) => row[0] === 'Rank');
   assert.ok(headerIndex > legendTitleIndex);
-  assert.deepEqual(rows[headerIndex], ['Rank', 'Remedy', 'Abbr', 'Coverage', 'Score', 'R1', 'R2']);
+  // No glossary names: one Remedy column carrying the source abbreviation.
+  assert.deepEqual(rows[headerIndex], ['Rank', 'Remedy', 'Coverage', 'Score', 'R1', 'R2']);
   // Hand arithmetic: Acon. 3+2=5 coverage 2/2; Bell. 2 coverage 1/2; Calc. 1 coverage 1/2.
-  assert.deepEqual(rows[headerIndex + 1], ['1', 'Acon.', 'Acon.', '2/2', '5', '3', '2']);
-  assert.deepEqual(rows[headerIndex + 2], ['2', 'Bell.', 'Bell.', '1/2', '2', '2', '']);
-  assert.deepEqual(rows[headerIndex + 3], ['3', 'Calc.', 'Calc.', '1/2', '1', '', '1']);
+  assert.deepEqual(rows[headerIndex + 1], ['1', 'Acon.', '2/2', '5', '3', '2']);
+  assert.deepEqual(rows[headerIndex + 2], ['2', 'Bell.', '1/2', '2', '2', '']);
+  assert.deepEqual(rows[headerIndex + 3], ['3', 'Calc.', '1/2', '1', '', '1']);
 
   // Deterministic: building twice gives byte-identical output.
   assert.equal(buildMatrixCsv({ scoring, notes: 'রাতে কাশি বেশি।' }), csv);
@@ -174,6 +175,8 @@ test('buildMatrixCsv protects formula-like names and notes while keeping Bangla,
   assert.equal(notesRow[1], `'${notes}`);
 
   const headerIndex = rows.findIndex((row) => row[0] === 'Rank');
+  // Glossary names exist, so the separate Abbr column is present.
+  assert.equal(rows[headerIndex][2], 'Abbr');
   const first = rows[headerIndex + 1];
   const second = rows[headerIndex + 2];
   assert.equal(first[1], `'=HYPERLINK("http://evil","click")`);

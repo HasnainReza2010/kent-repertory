@@ -2,6 +2,7 @@
 /** Ranked Case Matrix table built with safe DOM APIs only. */
 import { el, svgEl } from '../dom.js';
 import { t } from '../i18n.js';
+import { hasRemedyNames, remedyDisplayName } from '../remedy-display.js';
 import { icon } from './icons.js';
 
 /**
@@ -30,8 +31,9 @@ function gradeCell(grade, lang) {
  * @param {any} entry
  * @param {any} rubric
  * @param {string} lang
+ * @param {boolean} showNameColumn
  */
-function matrixRow(entry, rubric, lang) {
+function matrixRow(entry, rubric, lang, showNameColumn) {
   const grades = Array.isArray(entry.grades) ? entry.grades : [];
   const percent = Math.round((Number(entry.coverageRatio) || 0) * 100);
   const coverageLabel = t(lang, 'matrix.coverageAria', {
@@ -45,15 +47,19 @@ function matrixRow(entry, rubric, lang) {
       scope: 'row',
       class: entry.winner ? 'matrix-rank-cell winner-rank' : 'matrix-rank-cell',
     },
-    el('span', { class: 'rank-number', text: String(entry.rank) }),
-    entry.winner
-      ? el(
-          'span',
-          { class: 'winner-badge' },
-          icon('crown', 'winner-crown'),
-          el('span', { text: t(lang, 'matrix.winner') }),
-        )
-      : null,
+    el(
+      'span',
+      { class: 'rank-stack' },
+      el('span', { class: 'rank-number', text: String(entry.rank) }),
+      entry.winner
+        ? el(
+            'span',
+            { class: 'winner-badge' },
+            icon('crown', 'winner-crown'),
+            el('span', { text: t(lang, 'matrix.winner') }),
+          )
+        : null,
+    ),
   );
   return el(
     'tr',
@@ -65,9 +71,11 @@ function matrixRow(entry, rubric, lang) {
     el(
       'td',
       { class: 'matrix-remedy-cell' },
-      el('span', { lang: 'en', text: entry.name ?? entry.abbr }),
+      el('span', { lang: 'en', text: remedyDisplayName(entry) }),
     ),
-    el('td', { class: 'matrix-abbr-cell' }, el('span', { lang: 'en', text: entry.abbr })),
+    ...(showNameColumn
+      ? [el('td', { class: 'matrix-abbr-cell' }, el('span', { lang: 'en', text: entry.abbr }))]
+      : []),
     el(
       'td',
       { class: 'matrix-coverage-cell' },
@@ -122,12 +130,15 @@ function matrixRow(entry, rubric, lang) {
  */
 export function createMatrixTable({ scoring, visibleEntries, lang }) {
   const rubrics = scoring.rubrics;
+  const showNameColumn = hasRemedyNames(scoring.entries);
   const headRow = el(
     'tr',
     {},
     el('th', { scope: 'col', class: 'matrix-rank-cell', text: t(lang, 'matrix.colRank') }),
     el('th', { scope: 'col', class: 'matrix-remedy-cell', text: t(lang, 'matrix.colRemedy') }),
-    el('th', { scope: 'col', class: 'matrix-abbr-cell', text: t(lang, 'matrix.colAbbr') }),
+    ...(showNameColumn
+      ? [el('th', { scope: 'col', class: 'matrix-abbr-cell', text: t(lang, 'matrix.colAbbr') })]
+      : []),
     el('th', { scope: 'col', class: 'matrix-coverage-cell', text: t(lang, 'matrix.colCoverage') }),
     el('th', { scope: 'col', class: 'matrix-score-cell', text: t(lang, 'matrix.colScore') }),
     ...rubrics.map((rubric) =>
@@ -148,7 +159,7 @@ export function createMatrixTable({ scoring, visibleEntries, lang }) {
   for (let start = 0; start < visibleEntries.length; start += chunkSize) {
     const fragment = document.createDocumentFragment();
     for (const entry of visibleEntries.slice(start, start + chunkSize)) {
-      fragment.appendChild(matrixRow(entry, { rubrics, basketSize: scoring.basketSize }, lang));
+      fragment.appendChild(matrixRow(entry, { rubrics, basketSize: scoring.basketSize }, lang, showNameColumn));
     }
     body.appendChild(fragment);
   }

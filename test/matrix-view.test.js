@@ -163,9 +163,9 @@ test('Case Matrix renders loading, tags, paths, ranked table with Winner, grades
       assert.match(pathAfter.textContent, /PAIN, headache in general/);
       assert.match(pathAfter.textContent, /পৃষ্ঠা 101/);
 
-      // Table structure: Rank, Remedy, Abbr, Coverage, Score and one column per R.
+      // Table structure without glossary names: Rank, Remedy (abbr), Coverage, Score and one column per R.
       const headers = container.querySelector('.matrix-table').querySelector('thead').querySelectorAll('th').map((th) => th.textContent);
-      assert.deepEqual(headers, ['র‍্যাংক', 'রেমিডি', 'সংক্ষেপ', 'কভারেজ', 'স্কোর', 'R1', 'R2', 'R3']);
+      assert.deepEqual(headers, ['র‍্যাংক', 'রেমিডি', 'কভারেজ', 'স্কোর', 'R1', 'R2', 'R3']);
       assert.equal(container.querySelector('.matrix-showing').textContent, 'দেখানো হচ্ছে 30 / 35টি রেমিডি');
       let rows = container.querySelectorAll('.matrix-row');
       assert.equal(rows.length, 30);
@@ -176,7 +176,7 @@ test('Case Matrix renders loading, tags, paths, ranked table with Winner, grades
       assert.equal(rows[0].querySelector('.winner-badge').textContent, 'বিজয়ী');
       assert.ok(rows[0].querySelector('.winner-badge').querySelector('svg'));
       assert.equal(rows[0].querySelector('.matrix-remedy-cell').textContent, 'Acon.');
-      assert.equal(rows[0].querySelector('.matrix-abbr-cell').textContent, 'Acon.');
+      assert.equal(rows[0].querySelector('.matrix-abbr-cell'), null);
       assert.equal(rows[0].querySelector('.matrix-score-cell').textContent, '5');
       assert.equal(rows[0].querySelector('.coverage-text').textContent, '2/3');
       const progress = rows[0].querySelector('.coverage-meter');
@@ -190,7 +190,7 @@ test('Case Matrix renders loading, tags, paths, ranked table with Winner, grades
       assert.equal(firstRowGradeCells[1].querySelector('.matrix-grade').textContent, '2');
       assert.ok(firstRowGradeCells[1].querySelector('.matrix-grade').matches('.grade-2'));
       assert.equal(firstRowGradeCells[2].querySelector('.matrix-none').textContent, '-');
-      assert.equal(rows[1].querySelector('.matrix-abbr-cell').textContent, 'Bell.');
+      assert.equal(rows[1].querySelector('.matrix-remedy-cell').textContent, 'Bell.');
       assert.equal(rows[1].querySelector('.matrix-score-cell').textContent, '5');
 
       // Show All reveals the remaining 5 remedies.
@@ -208,7 +208,7 @@ test('Case Matrix renders loading, tags, paths, ranked table with Winner, grades
       filter.dispatch('input');
       assert.equal(container.querySelector('#matrix-remedy-filter'), filter);
       assert.equal(container.querySelectorAll('.matrix-row').length, 1);
-      assert.equal(container.querySelector('.matrix-row').querySelector('.matrix-abbr-cell').textContent, 'Acon.');
+      assert.equal(container.querySelector('.matrix-row').querySelector('.matrix-remedy-cell').textContent, 'Acon.');
       assert.equal(container.querySelector('.matrix-showing').textContent, 'দেখানো হচ্ছে 1 / 35টি রেমিডি');
       filter.value = '';
       filter.dispatch('input');
@@ -293,6 +293,40 @@ test('Case Matrix shows an error with retry, handles missing ids and keeps tags 
   );
 });
 
+test('Case Matrix shows separate Remedy and Abbr columns only when a glossary name exists', async () => {
+  const document = installFakeDom();
+  const container = document.createElement('section');
+  const store = createStore(initialState({ basket: ['head-101-1'] }));
+  const rubric = makeRubric('head-101-1', {
+    remedies: [
+      { abbr: 'Acon.', grade: 3 },
+      { abbr: 'Bell.', grade: 1 },
+    ],
+  });
+  const scoring = scoreCase([rubric], {
+    remedies: [{ key: 'acon', abbr: 'Acon.', name: 'Aconitum napellus' }],
+  });
+
+  await withMockFetch(
+    () => okJson({ rubrics: [rubric], missing: [], scoring }),
+    async () => {
+      const view = mountMatrixView({ container, store, navigate: () => {} });
+      await wait();
+      assert.deepEqual(
+        container.querySelector('.matrix-table').querySelector('thead').querySelectorAll('th').map((th) => th.textContent),
+        ['র‍্যাংক', 'রেমিডি', 'সংক্ষেপ', 'কভারেজ', 'স্কোর', 'R1'],
+      );
+      const rows = container.querySelectorAll('.matrix-row');
+      assert.equal(rows[0].querySelector('.matrix-remedy-cell').textContent, 'Aconitum napellus');
+      assert.equal(rows[0].querySelector('.matrix-abbr-cell').textContent, 'Acon.');
+      // Bell. has no glossary name: fall back to its abbreviation in the Remedy column.
+      assert.equal(rows[1].querySelector('.matrix-remedy-cell').textContent, 'Bell.');
+      assert.equal(rows[1].querySelector('.matrix-abbr-cell').textContent, 'Bell.');
+      view.destroy();
+    },
+  );
+});
+
 test('Case Matrix renders hostile rubric text safely, switches language and exports CSV with disclaimer', async () => {
   const document = installFakeDom();
   const container = document.createElement('section');
@@ -328,7 +362,7 @@ test('Case Matrix renders hostile rubric text safely, switches language and expo
         assert.equal(container.querySelector('.rubric-text, .matrix-remedy-cell').querySelector('img'), null);
         const hostileRow = container.querySelector('.matrix-row');
         assert.equal(hostileRow.querySelector('.matrix-remedy-cell').textContent, hostile);
-        assert.equal(hostileRow.querySelector('.matrix-abbr-cell').textContent, hostile);
+        assert.equal(hostileRow.querySelector('.matrix-abbr-cell'), null);
         assert.equal(container.querySelectorAll('img').length, 0);
 
         const exportButton = container.querySelector('.matrix-result-actions').querySelectorAll('button').at(-1);
@@ -346,7 +380,7 @@ test('Case Matrix renders hostile rubric text safely, switches language and expo
         assert.equal(container.querySelector('.matrix-showing').textContent, 'Showing 1 of 1 remedies');
         assert.deepEqual(
           container.querySelector('.matrix-table').querySelector('thead').querySelectorAll('th').map((th) => th.textContent),
-          ['Rank', 'Remedy', 'Abbr', 'Coverage', 'Score', 'R1'],
+          ['Rank', 'Remedy', 'Coverage', 'Score', 'R1'],
         );
         assert.equal(container.querySelector('.winner-badge').textContent, 'Winner');
         assert.equal(container.querySelector('.btn-danger-outline').textContent, 'Clear All');
